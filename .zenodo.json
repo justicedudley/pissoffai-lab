@@ -1,0 +1,28 @@
+{
+  "title": "pissoffAI lab: What reaches AI training data from creators' websites",
+  "version": "1.0.0",
+  "publication_date": "2026-11-29",
+  "upload_type": "dataset",
+  "description": "999 artist, photography and writing pages from Common Crawl (CC-MAIN-2026-43), run through open-source replicas of eight AI training-data pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style, a reader-mode tool and HTML-to-markdown with and without filters), with and without pissoffAI's protection engine. Measures how much of each page's own text reaches training text, with sample sizes and 95% confidence intervals. No page HTML or extracted text is included. Every published number can be recomputed with python lab/reproduce.py verify.",
+  "creators": [
+    {
+      "name": "McCracken, Justice",
+      "affiliation": "pissoffAI"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["AI training data", "web scraping", "Common Crawl", "data filtering", "FineWeb", "creators"],
+  "related_identifiers": [
+    {
+      "identifier": "https://pissoffai.com/research",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://github.com/justicedudley/pissoffai-lab",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Data under CC BY 4.0; code under the MIT licence. Contact: hello@pissoffai.com."
+}

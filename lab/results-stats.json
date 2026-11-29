@@ -1,0 +1,1362 @@
+{
+ "cells": {
+  "new/c4/L0": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "new/c4/L2-browser": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 0.999832,
+   "real_text_ci": [
+    0.99942,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "new/c4/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.006447
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 592,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 531114
+  },
+  "new/c4/L3-search": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "new/c4/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.006447
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 592,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 531114
+  },
+  "new/dclm/L0": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "new/dclm/L2-browser": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "new/dclm/L3-browser": {
+   "leak_ci": [
+    0.000405,
+    0.012876
+   ],
+   "leak_rate": 0.002294,
+   "leaks": 1,
+   "n": 436,
+   "real_text": 0.002864,
+   "real_text_ci": [
+    0.0,
+    0.010129
+   ],
+   "real_words": 797753
+  },
+  "new/dclm/L3-search": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "new/dclm/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.008734
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 436,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 797753
+  },
+  "new/fineweb/L0": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "new/fineweb/L2-browser": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "new/fineweb/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.009465
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 402,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 599877
+  },
+  "new/fineweb/L3-search": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "new/fineweb/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.009465
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 402,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 599877
+  },
+  "new/markdown+filters/L0": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "new/markdown+filters/L2-browser": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "new/markdown+filters/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.041377
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 89,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 309747
+  },
+  "new/markdown+filters/L3-search": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "new/markdown+filters/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.041377
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 89,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 309747
+  },
+  "new/markdown/L0": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999992,
+   "real_text_ci": [
+    0.999984,
+    0.999998
+   ],
+   "real_words": 2167423
+  },
+  "new/markdown/L2-browser": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999989,
+   "real_text_ci": [
+    0.999979,
+    0.999997
+   ],
+   "real_words": 2167423
+  },
+  "new/markdown/L3-browser": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.997652,
+   "real_text_ci": [
+    0.997155,
+    0.998045
+   ],
+   "real_words": 2167423
+  },
+  "new/markdown/L3-search": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999992,
+   "real_text_ci": [
+    0.999984,
+    0.999998
+   ],
+   "real_words": 2167423
+  },
+  "new/markdown/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.003842
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 996,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2167423
+  },
+  "new/nemotron/L0": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "new/nemotron/L2-browser": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "new/nemotron/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.007923
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 481,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 822017
+  },
+  "new/nemotron/L3-search": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "new/nemotron/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.007923
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 481,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 822017
+  },
+  "new/pilecc/L0": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "new/pilecc/L2-browser": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "new/pilecc/L3-browser": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 0.999448,
+   "real_text_ci": [
+    0.999233,
+    0.999604
+   ],
+   "real_words": 1068584
+  },
+  "new/pilecc/L3-search": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "new/pilecc/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.005752
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 664,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 1068584
+  },
+  "new/reader/L0": {
+   "leak_ci": [
+    0.955137,
+    0.977721
+   ],
+   "leak_rate": 0.968321,
+   "leaks": 917,
+   "n": 947,
+   "real_text": 0.999621,
+   "real_text_ci": [
+    0.998965,
+    0.999921
+   ],
+   "real_words": 998521
+  },
+  "new/reader/L2-browser": {
+   "leak_ci": [
+    0.953911,
+    0.976844
+   ],
+   "leak_rate": 0.967265,
+   "leaks": 916,
+   "n": 947,
+   "real_text": 0.999607,
+   "real_text_ci": [
+    0.998969,
+    0.999911
+   ],
+   "real_words": 998521
+  },
+  "new/reader/L3-browser": {
+   "leak_ci": [
+    0.003585,
+    0.015179
+   ],
+   "leak_rate": 0.007392,
+   "leaks": 7,
+   "n": 947,
+   "real_text": 0.000132,
+   "real_text_ci": [
+    1.9e-05,
+    0.000351
+   ],
+   "real_words": 998521
+  },
+  "new/reader/L3-search": {
+   "leak_ci": [
+    0.955137,
+    0.977721
+   ],
+   "leak_rate": 0.968321,
+   "leaks": 917,
+   "n": 947,
+   "real_text": 0.999621,
+   "real_text_ci": [
+    0.99897,
+    0.999921
+   ],
+   "real_words": 998521
+  },
+  "new/reader/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.00404
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 947,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 998521
+  },
+  "new/trafilatura-default/L0": {
+   "leak_ci": [
+    0.990672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 408,
+   "n": 408,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 641254
+  },
+  "new/trafilatura-default/L2-browser": {
+   "leak_ci": [
+    0.990672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 408,
+   "n": 408,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 641254
+  },
+  "new/trafilatura-default/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.009328
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 408,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 641254
+  },
+  "new/trafilatura-default/L3-search": {
+   "leak_ci": [
+    0.990672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 408,
+   "n": 408,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 641254
+  },
+  "new/trafilatura-default/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.009328
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 408,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 641254
+  },
+  "new/trafilatura-recall/L0": {
+   "leak_ci": [
+    0.99044,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 398,
+   "n": 398,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 582150
+  },
+  "new/trafilatura-recall/L2-browser": {
+   "leak_ci": [
+    0.99044,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 398,
+   "n": 398,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 582150
+  },
+  "new/trafilatura-recall/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.00956
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 398,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 582150
+  },
+  "new/trafilatura-recall/L3-search": {
+   "leak_ci": [
+    0.99044,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 398,
+   "n": 398,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 582150
+  },
+  "new/trafilatura-recall/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.00956
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 398,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 582150
+  },
+  "old/c4/L0": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "old/c4/L2-browser": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 0.999832,
+   "real_text_ci": [
+    0.999421,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "old/c4/L3-browser": {
+   "leak_ci": [
+    0.441419,
+    0.521658
+   ],
+   "leak_rate": 0.481419,
+   "leaks": 285,
+   "n": 592,
+   "real_text": 0.545498,
+   "real_text_ci": [
+    0.386311,
+    0.673441
+   ],
+   "real_words": 531114
+  },
+  "old/c4/L3-search": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 0.999832,
+   "real_text_ci": [
+    0.999419,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "old/c4/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.006447
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 592,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 531114
+  },
+  "old/dclm/L0": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "old/dclm/L2-browser": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "old/dclm/L3-browser": {
+   "leak_ci": [
+    0.088077,
+    0.148012
+   ],
+   "leak_rate": 0.114679,
+   "leaks": 50,
+   "n": 436,
+   "real_text": 0.05169,
+   "real_text_ci": [
+    0.030846,
+    0.081447
+   ],
+   "real_words": 797753
+  },
+  "old/dclm/L3-search": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "old/dclm/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.008734
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 436,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 797753
+  },
+  "old/fineweb/L0": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "old/fineweb/L2-browser": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "old/fineweb/L3-browser": {
+   "leak_ci": [
+    0.144713,
+    0.21957
+   ],
+   "leak_rate": 0.179104,
+   "leaks": 72,
+   "n": 402,
+   "real_text": 0.156805,
+   "real_text_ci": [
+    0.087944,
+    0.255588
+   ],
+   "real_words": 599877
+  },
+  "old/fineweb/L3-search": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "old/fineweb/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.009465
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 402,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 599877
+  },
+  "old/markdown+filters/L0": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "old/markdown+filters/L2-browser": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "old/markdown+filters/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.041377
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 89,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 309747
+  },
+  "old/markdown+filters/L3-search": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "old/markdown+filters/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.041377
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 89,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 309747
+  },
+  "old/markdown/L0": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999992,
+   "real_text_ci": [
+    0.999984,
+    0.999998
+   ],
+   "real_words": 2167423
+  },
+  "old/markdown/L2-browser": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999989,
+   "real_text_ci": [
+    0.999979,
+    0.999997
+   ],
+   "real_words": 2167423
+  },
+  "old/markdown/L3-browser": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.998859,
+   "real_text_ci": [
+    0.998619,
+    0.999053
+   ],
+   "real_words": 2167423
+  },
+  "old/markdown/L3-search": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999989,
+   "real_text_ci": [
+    0.999979,
+    0.999997
+   ],
+   "real_words": 2167423
+  },
+  "old/markdown/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.003842
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 996,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2167423
+  },
+  "old/nemotron/L0": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "old/nemotron/L2-browser": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "old/nemotron/L3-browser": {
+   "leak_ci": [
+    0.984968,
+    0.998859
+   ],
+   "leak_rate": 0.995842,
+   "leaks": 479,
+   "n": 481,
+   "real_text": 0.99316,
+   "real_text_ci": [
+    0.976375,
+    0.999877
+   ],
+   "real_words": 822017
+  },
+  "old/nemotron/L3-search": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "old/nemotron/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.007923
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 481,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 822017
+  },
+  "old/pilecc/L0": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "old/pilecc/L2-browser": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "old/pilecc/L3-browser": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 0.999711,
+   "real_text_ci": [
+    0.999487,
+    0.999873
+   ],
+   "real_words": 1068584
+  },
+  "old/pilecc/L3-search": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "old/pilecc/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.005752
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 664,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 1068584
+  },
+  "old/reader/L0": {
+   "leak_ci": [
+    0.955137,
+    0.977721
+   ],
+   "leak_rate": 0.968321,
+   "leaks": 917,
+   "n": 947,
+   "real_text": 0.999621,
+   "real_text_ci": [
+    0.998961,
+    0.999921
+   ],
+   "real_words": 998521
+  },
+  "old/reader/L2-browser": {
+   "leak_ci": [
+    0.953911,
+    0.976844
+   ],
+   "leak_rate": 0.967265,
+   "leaks": 916,
+   "n": 947,
+   "real_text": 0.999607,
+   "real_text_ci": [
+    0.998944,
+    0.999913
+   ],
+   "real_words": 998521
+  },
+  "old/reader/L3-browser": {
+   "leak_ci": [
+    0.031171,
+    0.057005
+   ],
+   "leak_rate": 0.042239,
+   "leaks": 40,
+   "n": 947,
+   "real_text": 0.047323,
+   "real_text_ci": [
+    0.019887,
+    0.085984
+   ],
+   "real_words": 998521
+  },
+  "old/reader/L3-search": {
+   "leak_ci": [
+    0.953911,
+    0.976844
+   ],
+   "leak_rate": 0.967265,
+   "leaks": 916,
+   "n": 947,
+   "real_text": 0.999607,
+   "real_text_ci": [
+    0.998949,
+    0.999912
+   ],
+   "real_words": 998521
+  },
+  "old/reader/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.00404
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 947,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 998521
+  }
+ },
+ "method": {
+  "confidence": 0.95,
+  "leak": "real_survival > 0",
+  "leak_interval": "Wilson score",
+  "real_text_interval": "page-level percentile bootstrap",
+  "resamples": 10000,
+  "seed": 20261129
+ }
+}

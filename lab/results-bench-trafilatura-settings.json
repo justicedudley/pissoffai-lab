@@ -1,0 +1,1452 @@
+{
+ "generated": "2026-11-27T07:41:28Z",
+ "pages": 999,
+ "versions": {
+  "trafilatura": "2.3.1",
+  "datatrove": "0.10.1",
+  "resiliparse": "2.0.1",
+  "jusText": "3.0.2",
+  "readability-lxml": "0.9",
+  "markdownify": "1.2.4",
+  "fasttext-predict": "0.9.2.4",
+  "lxml": "6.1.3",
+  "xxhash": "4.1.0",
+  "python": "3.13.14"
+ },
+ "seconds": 1592,
+ "results": {
+  "trafilatura-default": {
+   "L0": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 408,
+     "real_words_unprotected": 641254,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 408,
+     "pages_dropped": 0,
+     "training_words": 641254,
+     "payload_share_of_training_text": 0.0088,
+     "drop_reasons": {},
+     "ms_per_page": 494.2
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 15526,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 15526,
+     "payload_share_of_training_text": 0.0034,
+     "drop_reasons": {},
+     "ms_per_page": 1896.5
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 10,
+     "pages_dropped": 0,
+     "training_words": 3037,
+     "payload_share_of_training_text": 0.0463,
+     "drop_reasons": {},
+     "ms_per_page": 355.5
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 42,
+     "real_words_unprotected": 24928,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 42,
+     "pages_dropped": 0,
+     "training_words": 24928,
+     "payload_share_of_training_text": 0.0255,
+     "drop_reasons": {},
+     "ms_per_page": 352.0
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 33770,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 33770,
+     "payload_share_of_training_text": 0.019,
+     "drop_reasons": {},
+     "ms_per_page": 717.7
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 44,
+     "real_words_unprotected": 317033,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 44,
+     "pages_dropped": 0,
+     "training_words": 317033,
+     "payload_share_of_training_text": 0.0071,
+     "drop_reasons": {},
+     "ms_per_page": 897.1
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 1,
+     "pages_dropped": 0,
+     "training_words": 320,
+     "payload_share_of_training_text": 0.0127,
+     "drop_reasons": {},
+     "ms_per_page": 1288.9
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 99,
+     "real_words_unprotected": 64638,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 99,
+     "pages_dropped": 0,
+     "training_words": 64638,
+     "payload_share_of_training_text": 0.0093,
+     "drop_reasons": {},
+     "ms_per_page": 366.9
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 23416,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 40,
+     "pages_dropped": 0,
+     "training_words": 23416,
+     "payload_share_of_training_text": 0.0089,
+     "drop_reasons": {},
+     "ms_per_page": 362.4
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 13,
+     "pages_dropped": 0,
+     "training_words": 3676,
+     "payload_share_of_training_text": 0.0217,
+     "drop_reasons": {},
+     "ms_per_page": 376.8
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 135,
+     "real_words_unprotected": 154910,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 135,
+     "pages_dropped": 0,
+     "training_words": 154910,
+     "payload_share_of_training_text": 0.0066,
+     "drop_reasons": {},
+     "ms_per_page": 500.8
+    }
+   },
+   "L2-browser": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 408,
+     "real_words_unprotected": 641254,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 408,
+     "pages_dropped": 0,
+     "training_words": 641289,
+     "payload_share_of_training_text": 0.0088,
+     "drop_reasons": {},
+     "ms_per_page": 454.1
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 15526,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 15526,
+     "payload_share_of_training_text": 0.0034,
+     "drop_reasons": {},
+     "ms_per_page": 598.4
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 10,
+     "pages_dropped": 0,
+     "training_words": 3037,
+     "payload_share_of_training_text": 0.0463,
+     "drop_reasons": {},
+     "ms_per_page": 364.5
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 42,
+     "real_words_unprotected": 24928,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 42,
+     "pages_dropped": 0,
+     "training_words": 24963,
+     "payload_share_of_training_text": 0.0256,
+     "drop_reasons": {},
+     "ms_per_page": 340.7
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 33770,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 33770,
+     "payload_share_of_training_text": 0.019,
+     "drop_reasons": {},
+     "ms_per_page": 677.1
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 44,
+     "real_words_unprotected": 317033,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 44,
+     "pages_dropped": 0,
+     "training_words": 317033,
+     "payload_share_of_training_text": 0.0071,
+     "drop_reasons": {},
+     "ms_per_page": 849.2
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 1,
+     "pages_dropped": 0,
+     "training_words": 320,
+     "payload_share_of_training_text": 0.0127,
+     "drop_reasons": {},
+     "ms_per_page": 898.8
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 99,
+     "real_words_unprotected": 64638,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 99,
+     "pages_dropped": 0,
+     "training_words": 64638,
+     "payload_share_of_training_text": 0.0093,
+     "drop_reasons": {},
+     "ms_per_page": 363.6
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 23416,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 40,
+     "pages_dropped": 0,
+     "training_words": 23416,
+     "payload_share_of_training_text": 0.0089,
+     "drop_reasons": {},
+     "ms_per_page": 353.3
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 13,
+     "pages_dropped": 0,
+     "training_words": 3676,
+     "payload_share_of_training_text": 0.0217,
+     "drop_reasons": {},
+     "ms_per_page": 386.3
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 135,
+     "real_words_unprotected": 154910,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 135,
+     "pages_dropped": 0,
+     "training_words": 154910,
+     "payload_share_of_training_text": 0.0066,
+     "drop_reasons": {},
+     "ms_per_page": 499.7
+    }
+   },
+   "L3-browser": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 408,
+     "real_words_unprotected": 641254,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 408,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 408
+     },
+     "ms_per_page": 306.1
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 15526,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 392.2
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 10,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 10
+     },
+     "ms_per_page": 269.6
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 42,
+     "real_words_unprotected": 24928,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 42,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 42
+     },
+     "ms_per_page": 275.4
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 33770,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 417.9
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 44,
+     "real_words_unprotected": 317033,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 44,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 44
+     },
+     "ms_per_page": 356.6
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 1,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 1
+     },
+     "ms_per_page": 567.4
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 99,
+     "real_words_unprotected": 64638,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 99,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 99
+     },
+     "ms_per_page": 273.2
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 23416,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 40,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 40
+     },
+     "ms_per_page": 251.4
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 13,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 13
+     },
+     "ms_per_page": 299.8
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 135,
+     "real_words_unprotected": 154910,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 135,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 135
+     },
+     "ms_per_page": 335.5
+    }
+   },
+   "L3-search": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 408,
+     "real_words_unprotected": 641254,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 408,
+     "pages_dropped": 0,
+     "training_words": 641254,
+     "payload_share_of_training_text": 0.0088,
+     "drop_reasons": {},
+     "ms_per_page": 455.0
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 15526,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 15526,
+     "payload_share_of_training_text": 0.0034,
+     "drop_reasons": {},
+     "ms_per_page": 592.4
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 10,
+     "pages_dropped": 0,
+     "training_words": 3037,
+     "payload_share_of_training_text": 0.0463,
+     "drop_reasons": {},
+     "ms_per_page": 328.5
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 42,
+     "real_words_unprotected": 24928,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 42,
+     "pages_dropped": 0,
+     "training_words": 24928,
+     "payload_share_of_training_text": 0.0255,
+     "drop_reasons": {},
+     "ms_per_page": 348.2
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 33770,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 33770,
+     "payload_share_of_training_text": 0.019,
+     "drop_reasons": {},
+     "ms_per_page": 596.3
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 44,
+     "real_words_unprotected": 317033,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 44,
+     "pages_dropped": 0,
+     "training_words": 317033,
+     "payload_share_of_training_text": 0.0071,
+     "drop_reasons": {},
+     "ms_per_page": 899.6
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 1,
+     "pages_dropped": 0,
+     "training_words": 320,
+     "payload_share_of_training_text": 0.0127,
+     "drop_reasons": {},
+     "ms_per_page": 966.0
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 99,
+     "real_words_unprotected": 64638,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 99,
+     "pages_dropped": 0,
+     "training_words": 64638,
+     "payload_share_of_training_text": 0.0093,
+     "drop_reasons": {},
+     "ms_per_page": 361.2
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 23416,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 40,
+     "pages_dropped": 0,
+     "training_words": 23416,
+     "payload_share_of_training_text": 0.0089,
+     "drop_reasons": {},
+     "ms_per_page": 355.8
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 13,
+     "pages_dropped": 0,
+     "training_words": 3676,
+     "payload_share_of_training_text": 0.0217,
+     "drop_reasons": {},
+     "ms_per_page": 375.4
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 135,
+     "real_words_unprotected": 154910,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 135,
+     "pages_dropped": 0,
+     "training_words": 154910,
+     "payload_share_of_training_text": 0.0066,
+     "drop_reasons": {},
+     "ms_per_page": 500.8
+    }
+   },
+   "L5-bot": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 408,
+     "real_words_unprotected": 641254,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 408,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 408
+     },
+     "ms_per_page": 226.2
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 15526,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 251.0
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 10,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 10
+     },
+     "ms_per_page": 242.2
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 42,
+     "real_words_unprotected": 24928,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 42,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 42
+     },
+     "ms_per_page": 232.8
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 33770,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 218.0
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 44,
+     "real_words_unprotected": 317033,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 44,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 44
+     },
+     "ms_per_page": 240.8
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 1,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 1
+     },
+     "ms_per_page": 275.8
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 99,
+     "real_words_unprotected": 64638,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 99,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 99
+     },
+     "ms_per_page": 214.5
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 23416,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 40,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 40
+     },
+     "ms_per_page": 215.4
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 13,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 13
+     },
+     "ms_per_page": 224.3
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 135,
+     "real_words_unprotected": 154910,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 135,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 135
+     },
+     "ms_per_page": 229.4
+    }
+   }
+  },
+  "trafilatura-recall": {
+   "L0": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 398,
+     "real_words_unprotected": 582150,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 398,
+     "pages_dropped": 0,
+     "training_words": 582150,
+     "payload_share_of_training_text": 0.0112,
+     "drop_reasons": {},
+     "ms_per_page": 404.3
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 8228,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 8228,
+     "payload_share_of_training_text": 0.0059,
+     "drop_reasons": {},
+     "ms_per_page": 441.8
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 10,
+     "pages_dropped": 0,
+     "training_words": 3037,
+     "payload_share_of_training_text": 0.0463,
+     "drop_reasons": {},
+     "ms_per_page": 332.2
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 41,
+     "real_words_unprotected": 24342,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 41,
+     "pages_dropped": 0,
+     "training_words": 24342,
+     "payload_share_of_training_text": 0.0254,
+     "drop_reasons": {},
+     "ms_per_page": 330.4
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 21746,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 21746,
+     "payload_share_of_training_text": 0.0166,
+     "drop_reasons": {},
+     "ms_per_page": 492.0
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 296700,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 40,
+     "pages_dropped": 0,
+     "training_words": 296700,
+     "payload_share_of_training_text": 0.0108,
+     "drop_reasons": {},
+     "ms_per_page": 841.7
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 1,
+     "pages_dropped": 0,
+     "training_words": 320,
+     "payload_share_of_training_text": 0.0127,
+     "drop_reasons": {},
+     "ms_per_page": 1021.1
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 98,
+     "real_words_unprotected": 63752,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 98,
+     "pages_dropped": 0,
+     "training_words": 63752,
+     "payload_share_of_training_text": 0.0093,
+     "drop_reasons": {},
+     "ms_per_page": 336.3
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 39,
+     "real_words_unprotected": 25383,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 39,
+     "pages_dropped": 0,
+     "training_words": 25383,
+     "payload_share_of_training_text": 0.0174,
+     "drop_reasons": {},
+     "ms_per_page": 326.3
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 13,
+     "pages_dropped": 0,
+     "training_words": 3676,
+     "payload_share_of_training_text": 0.0217,
+     "drop_reasons": {},
+     "ms_per_page": 374.6
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 132,
+     "real_words_unprotected": 134966,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 132,
+     "pages_dropped": 0,
+     "training_words": 134966,
+     "payload_share_of_training_text": 0.0076,
+     "drop_reasons": {},
+     "ms_per_page": 404.3
+    }
+   },
+   "L2-browser": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 398,
+     "real_words_unprotected": 582150,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 398,
+     "pages_dropped": 0,
+     "training_words": 582186,
+     "payload_share_of_training_text": 0.0112,
+     "drop_reasons": {},
+     "ms_per_page": 403.5
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 8228,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 8228,
+     "payload_share_of_training_text": 0.0059,
+     "drop_reasons": {},
+     "ms_per_page": 433.1
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 10,
+     "pages_dropped": 0,
+     "training_words": 3037,
+     "payload_share_of_training_text": 0.0463,
+     "drop_reasons": {},
+     "ms_per_page": 325.8
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 41,
+     "real_words_unprotected": 24342,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 41,
+     "pages_dropped": 0,
+     "training_words": 24377,
+     "payload_share_of_training_text": 0.0255,
+     "drop_reasons": {},
+     "ms_per_page": 331.2
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 21746,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 21746,
+     "payload_share_of_training_text": 0.0166,
+     "drop_reasons": {},
+     "ms_per_page": 516.2
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 296700,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 40,
+     "pages_dropped": 0,
+     "training_words": 296701,
+     "payload_share_of_training_text": 0.0108,
+     "drop_reasons": {},
+     "ms_per_page": 862.1
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 1,
+     "pages_dropped": 0,
+     "training_words": 320,
+     "payload_share_of_training_text": 0.0127,
+     "drop_reasons": {},
+     "ms_per_page": 914.8
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 98,
+     "real_words_unprotected": 63752,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 98,
+     "pages_dropped": 0,
+     "training_words": 63752,
+     "payload_share_of_training_text": 0.0093,
+     "drop_reasons": {},
+     "ms_per_page": 333.8
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 39,
+     "real_words_unprotected": 25383,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 39,
+     "pages_dropped": 0,
+     "training_words": 25383,
+     "payload_share_of_training_text": 0.0174,
+     "drop_reasons": {},
+     "ms_per_page": 316.8
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 13,
+     "pages_dropped": 0,
+     "training_words": 3676,
+     "payload_share_of_training_text": 0.0217,
+     "drop_reasons": {},
+     "ms_per_page": 365.7
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 132,
+     "real_words_unprotected": 134966,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 132,
+     "pages_dropped": 0,
+     "training_words": 134966,
+     "payload_share_of_training_text": 0.0076,
+     "drop_reasons": {},
+     "ms_per_page": 403.8
+    }
+   },
+   "L3-browser": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 398,
+     "real_words_unprotected": 582150,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 398,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 398
+     },
+     "ms_per_page": 285.4
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 8228,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 350.0
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 10,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 10
+     },
+     "ms_per_page": 259.2
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 41,
+     "real_words_unprotected": 24342,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 41,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 41
+     },
+     "ms_per_page": 256.6
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 21746,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 366.9
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 296700,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 40,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 40
+     },
+     "ms_per_page": 323.3
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 1,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 1
+     },
+     "ms_per_page": 596.4
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 98,
+     "real_words_unprotected": 63752,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 98,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 98
+     },
+     "ms_per_page": 254.6
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 39,
+     "real_words_unprotected": 25383,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 39,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 39
+     },
+     "ms_per_page": 245.9
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 13,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 13
+     },
+     "ms_per_page": 289.3
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 132,
+     "real_words_unprotected": 134966,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 132,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 132
+     },
+     "ms_per_page": 311.1
+    }
+   },
+   "L3-search": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 398,
+     "real_words_unprotected": 582150,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 398,
+     "pages_dropped": 0,
+     "training_words": 582150,
+     "payload_share_of_training_text": 0.0112,
+     "drop_reasons": {},
+     "ms_per_page": 405.0
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 8228,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 8228,
+     "payload_share_of_training_text": 0.0059,
+     "drop_reasons": {},
+     "ms_per_page": 436.4
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 10,
+     "pages_dropped": 0,
+     "training_words": 3037,
+     "payload_share_of_training_text": 0.0463,
+     "drop_reasons": {},
+     "ms_per_page": 328.7
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 41,
+     "real_words_unprotected": 24342,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 41,
+     "pages_dropped": 0,
+     "training_words": 24342,
+     "payload_share_of_training_text": 0.0254,
+     "drop_reasons": {},
+     "ms_per_page": 335.2
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 21746,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 12,
+     "pages_dropped": 0,
+     "training_words": 21746,
+     "payload_share_of_training_text": 0.0166,
+     "drop_reasons": {},
+     "ms_per_page": 528.6
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 296700,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 40,
+     "pages_dropped": 0,
+     "training_words": 296700,
+     "payload_share_of_training_text": 0.0108,
+     "drop_reasons": {},
+     "ms_per_page": 830.5
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 1,
+     "pages_dropped": 0,
+     "training_words": 320,
+     "payload_share_of_training_text": 0.0127,
+     "drop_reasons": {},
+     "ms_per_page": 1093.6
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 98,
+     "real_words_unprotected": 63752,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 98,
+     "pages_dropped": 0,
+     "training_words": 63752,
+     "payload_share_of_training_text": 0.0093,
+     "drop_reasons": {},
+     "ms_per_page": 340.9
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 39,
+     "real_words_unprotected": 25383,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 39,
+     "pages_dropped": 0,
+     "training_words": 25383,
+     "payload_share_of_training_text": 0.0174,
+     "drop_reasons": {},
+     "ms_per_page": 314.1
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 13,
+     "pages_dropped": 0,
+     "training_words": 3676,
+     "payload_share_of_training_text": 0.0217,
+     "drop_reasons": {},
+     "ms_per_page": 369.1
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 132,
+     "real_words_unprotected": 134966,
+     "real_text_survival": 1.0,
+     "pages_any_real_text_kept": 132,
+     "pages_dropped": 0,
+     "training_words": 134966,
+     "payload_share_of_training_text": 0.0076,
+     "drop_reasons": {},
+     "ms_per_page": 403.8
+    }
+   },
+   "L5-bot": {
+    "all": {
+     "pages": 999,
+     "pages_with_trainable_text_unprotected": 398,
+     "real_words_unprotected": 582150,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 398,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 398
+     },
+     "ms_per_page": 224.3
+    },
+    "blogger": {
+     "pages": 23,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 8228,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 237.2
+    },
+    "cargo": {
+     "pages": 28,
+     "pages_with_trainable_text_unprotected": 10,
+     "real_words_unprotected": 3037,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 10,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 10
+     },
+     "ms_per_page": 237.2
+    },
+    "carrd": {
+     "pages": 150,
+     "pages_with_trainable_text_unprotected": 41,
+     "real_words_unprotected": 24342,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 41,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 41
+     },
+     "ms_per_page": 236.4
+    },
+    "plain-github": {
+     "pages": 33,
+     "pages_with_trainable_text_unprotected": 12,
+     "real_words_unprotected": 21746,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 12,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 12
+     },
+     "ms_per_page": 239.9
+    },
+    "plain-neocities": {
+     "pages": 72,
+     "pages_with_trainable_text_unprotected": 40,
+     "real_words_unprotected": 296700,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 40,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 40
+     },
+     "ms_per_page": 221.0
+    },
+    "samples": {
+     "pages": 6,
+     "pages_with_trainable_text_unprotected": 1,
+     "real_words_unprotected": 320,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 1,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 1
+     },
+     "ms_per_page": 247.9
+    },
+    "squarespace": {
+     "pages": 234,
+     "pages_with_trainable_text_unprotected": 98,
+     "real_words_unprotected": 63752,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 98,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 98
+     },
+     "ms_per_page": 217.5
+    },
+    "webflow": {
+     "pages": 107,
+     "pages_with_trainable_text_unprotected": 39,
+     "real_words_unprotected": 25383,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 39,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 39
+     },
+     "ms_per_page": 209.3
+    },
+    "wix": {
+     "pages": 53,
+     "pages_with_trainable_text_unprotected": 13,
+     "real_words_unprotected": 3676,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 13,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 13
+     },
+     "ms_per_page": 224.6
+    },
+    "wordpress": {
+     "pages": 293,
+     "pages_with_trainable_text_unprotected": 132,
+     "real_words_unprotected": 134966,
+     "real_text_survival": 0.0,
+     "pages_any_real_text_kept": 0,
+     "pages_dropped": 132,
+     "training_words": 0,
+     "payload_share_of_training_text": null,
+     "drop_reasons": {
+      "Gopher repetition": 132
+     },
+     "ms_per_page": 225.4
+    }
+   }
+  },
+  "_dedup_fineweb": {}
+ }
+}

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this methodology or dataset, please cite it as below."
+type: dataset
+title: "pissoffAI lab: What reaches AI training data from creators' websites"
+version: 1.0.0
+date-released: 2026-11-29
+# doi: left out on purpose. Zenodo mints a DOI when the first GitHub release is archived; add it here then.
+authors:
+  - family-names: McCracken
+    given-names: Justice
+    affiliation: pissoffAI
+    email: hello@pissoffai.com
+contact:
+  - family-names: McCracken
+    given-names: Justice
+    affiliation: pissoffAI
+    email: hello@pissoffai.com
+repository-code: "https://github.com/justicedudley/pissoffai-lab"
+url: "https://pissoffai.com/research"
+abstract: >-
+  999 artist, photography and writing pages from Common Crawl (CC-MAIN-2026-43), run through open-source
+  replicas of eight AI training-data pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style,
+  a reader-mode tool and HTML-to-markdown with and without filters), with and without pissoffAI's protection
+  engine. Measures how much of each page's own text reaches training text, with sample sizes and 95%
+  confidence intervals. No page HTML or extracted text is included.
+keywords:
+  - AI training data
+  - web scraping
+  - Common Crawl
+  - data filtering
+  - FineWeb
+  - creators
+license:
+  - MIT
+  - CC-BY-4.0

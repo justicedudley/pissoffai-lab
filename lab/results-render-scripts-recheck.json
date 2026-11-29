@@ -1,0 +1,337 @@
+{
+ "n": 3,
+ "pages_rechecked": 21,
+ "still_different": {
+  "L1-browser/text": [
+   "blogger-c7059165be6e",
+   "plain-neocities-f9fb1c5ccd3e"
+  ],
+  "L1-browser/ax": [
+   "blogger-c7059165be6e",
+   "plain-github-fa2619e47501",
+   "plain-neocities-f9fb1c5ccd3e"
+  ],
+  "L1-browser/shot": [
+   "blogger-8e2e904ddd9f",
+   "blogger-c7059165be6e"
+  ],
+  "L2-browser/text": [
+   "plain-neocities-f9fb1c5ccd3e",
+   "wordpress-f51fc246c0dc"
+  ],
+  "L2-browser/ax": [
+   "plain-github-fa2619e47501",
+   "plain-neocities-8bd553b5214f",
+   "plain-neocities-f9fb1c5ccd3e",
+   "wordpress-f51fc246c0dc"
+  ],
+  "L2-browser/shot": [
+   "plain-neocities-8bd553b5214f",
+   "squarespace-0c7499f6a46f",
+   "wordpress-73b1696e137c",
+   "wordpress-f51fc246c0dc"
+  ],
+  "L3-browser/text": [
+   "plain-neocities-f9fb1c5ccd3e"
+  ],
+  "L3-browser/ax": [
+   "plain-github-fa2619e47501",
+   "plain-neocities-8bd553b5214f",
+   "plain-neocities-f9fb1c5ccd3e",
+   "wordpress-9efd11fc2744"
+  ],
+  "L3-browser/shot": [
+   "plain-neocities-8bd553b5214f",
+   "squarespace-0c7499f6a46f",
+   "wordpress-73b1696e137c"
+  ],
+  "L3-search/text": [
+   "plain-neocities-f9fb1c5ccd3e"
+  ],
+  "L3-search/ax": [
+   "plain-github-fa2619e47501",
+   "plain-neocities-8bd553b5214f",
+   "plain-neocities-f9fb1c5ccd3e",
+   "wordpress-9efd11fc2744"
+  ],
+  "L3-search/shot": [
+   "blogger-c7561e65ee0b",
+   "plain-neocities-8bd553b5214f",
+   "wordpress-73b1696e137c"
+  ]
+ },
+ "rows": {
+  "blogger-8e2e904ddd9f": {
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  "blogger-c7059165be6e": {
+   "L1-browser": {
+    "text": false,
+    "ax": false,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "blogger-c7561e65ee0b": {
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  "blogger-f8c2745be91c": {
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "plain-github-46b83171cae5": {
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "plain-github-fa2619e47501": {
+   "L1-browser": {
+    "text": true,
+    "ax": false,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": false,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": false,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": false,
+    "shot": true
+   }
+  },
+  "plain-neocities-8bd553b5214f": {
+   "L2-browser": {
+    "text": true,
+    "ax": false,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": false,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": false,
+    "shot": false
+   }
+  },
+  "plain-neocities-f9fb1c5ccd3e": {
+   "L1-browser": {
+    "text": false,
+    "ax": false,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": false,
+    "ax": false,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": false,
+    "ax": false,
+    "shot": true
+   },
+   "L3-search": {
+    "text": false,
+    "ax": false,
+    "shot": true
+   }
+  },
+  "sample-wiki-Grey_heron": {
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-0c7499f6a46f": {
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-2fb27655993a": {
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-402b73169f9c": {
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-84bf6f3cc5d1": {
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-8ccd70377c87": {
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-da8d8c485590": {
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-dae0179c930e": {
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "squarespace-de632bea455b": {
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "webflow-a6900a614ae7": {
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  "wordpress-73b1696e137c": {
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  "wordpress-9efd11fc2744": {
+   "L3-browser": {
+    "text": true,
+    "ax": false,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": false,
+    "shot": true
+   }
+  },
+  "wordpress-f51fc246c0dc": {
+   "L2-browser": {
+    "text": false,
+    "ax": false,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  }
+ }
+}
