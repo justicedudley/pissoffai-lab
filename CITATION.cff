@@ -4,7 +4,14 @@ type: dataset
 title: "pissoffAI lab: What reaches AI training data from creators' websites"
 version: 1.1.0
 date-released: 2026-11-30
-# doi: left out on purpose. Zenodo mints a DOI when the first GitHub release is archived; add it here then.
+doi: 10.5281/zenodo.24667609
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24667609
+    description: "This version (1.1.0)"
+  - type: doi
+    value: 10.5281/zenodo.24667608
+    description: "All versions (resolves to the newest)"
 authors:
   - family-names: McCracken
     given-names: Justice

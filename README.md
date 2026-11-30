@@ -3,6 +3,8 @@
 What reaches AI training data from creators' websites. Methodology and dataset, version 1.1.0 (30 November 2026).
 By Justice McCracken, pissoffAI. Contact: hello@pissoffai.com.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24667609.svg)](https://doi.org/10.5281/zenodo.24667609)
+
 ## Results first
 
 At pissoffAI's level 3, for a scraper that pretends to be a normal browser, with the current engine (step 8), on 3,641
@@ -67,7 +69,7 @@ as pissoffAI serves it to different visitors.
 ## How to cite
 
 McCracken, J. (2026). *pissoffAI lab: What reaches AI training data from creators' websites* (Version 1.1.0)
-[Methodology and dataset]. pissoffAI. https://pissoffai.com/research
+[Methodology and dataset]. pissoffAI. https://doi.org/10.5281/zenodo.24667609
 
 ```bibtex
 @misc{mccracken2026pissoffailab,
@@ -78,12 +80,13 @@ McCracken, J. (2026). *pissoffAI lab: What reaches AI training data from creator
   version      = {1.1.0},
   publisher    = {pissoffAI},
   howpublished = {Methodology and dataset},
-  url          = {https://pissoffai.com/research},
-  note         = {DOI coming soon}
+  doi          = {10.5281/zenodo.24667609},
+  url          = {https://pissoffai.com/research}
 }
 ```
 
-DOI coming soon (Zenodo). `CITATION.cff` has the same details for GitHub's "Cite this repository" button. Please cite the
+Version 1.1.0: https://doi.org/10.5281/zenodo.24667609. All versions (always the newest): https://doi.org/10.5281/zenodo.24667608.
+Archived on Zenodo. `CITATION.cff` has the same details for GitHub's "Cite this repository" button. Please cite the
 version you used: 1.0.0 for the first 999-page results with engine step 7, 1.1.0 for both batches with step 8.
 
 ## Version history

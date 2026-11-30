@@ -324,7 +324,7 @@ MIT licence.
 ## 9. How to cite
 
 McCracken, J. (2026). *pissoffAI lab: what reaches AI training data from creators' websites* (Version 1.1.0)
-[Methodology and dataset]. pissoffAI. https://pissoffai.com/research
+[Methodology and dataset]. pissoffAI. https://doi.org/10.5281/zenodo.24667609
 
 ```
 @misc{mccracken2026pissoffailab,
@@ -334,12 +334,12 @@ McCracken, J. (2026). *pissoffAI lab: what reaches AI training data from creator
   version      = {1.1.0},
   publisher    = {pissoffAI},
   howpublished = {Methodology and dataset},
-  url          = {https://pissoffai.com/research},
-  note         = {DOI coming soon (Zenodo)}
+  doi          = {10.5281/zenodo.24667609},
+  url          = {https://pissoffai.com/research}
 }
 ```
 
-DOI: coming soon (Zenodo). Cite version 1.0.0 only for the 999-page results with engine step 7.
+DOI: version 1.1.0 https://doi.org/10.5281/zenodo.24667609; all versions https://doi.org/10.5281/zenodo.24667608. Cite version 1.0.0 only for the 999-page results with engine step 7.
 
 ## Version history
 
