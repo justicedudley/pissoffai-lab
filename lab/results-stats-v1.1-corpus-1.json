@@ -1,0 +1,8112 @@
+{
+ "cells": {
+  "step8/c4/L0": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "step8/c4/L0/blogger": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 11490
+  },
+  "step8/c4/L0/cargo": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3012
+  },
+  "step8/c4/L0/carrd": {
+   "leak_ci": [
+    0.962647,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 99,
+   "n": 99,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 39747
+  },
+  "step8/c4/L0/plain-github": {
+   "leak_ci": [
+    0.831821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 19,
+   "n": 19,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34651
+  },
+  "step8/c4/L0/plain-neocities": {
+   "leak_ci": [
+    0.889745,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 31,
+   "n": 31,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 31209
+  },
+  "step8/c4/L0/samples": {
+   "leak_ci": [
+    0.438503,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 3,
+   "n": 3,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 13451
+  },
+  "step8/c4/L0/squarespace": {
+   "leak_ci": [
+    0.972725,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 137,
+   "n": 137,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 83219
+  },
+  "step8/c4/L0/webflow": {
+   "leak_ci": [
+    0.954182,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 80,
+   "n": 80,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 160737
+  },
+  "step8/c4/L0/wix": {
+   "leak_ci": [
+    0.824121,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 18,
+   "n": 18,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6191
+  },
+  "step8/c4/L0/wordpress": {
+   "leak_ci": [
+    0.979218,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 181,
+   "n": 181,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 147407
+  },
+  "step8/c4/L2-browser": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 0.999832,
+   "real_text_ci": [
+    0.999426,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "step8/c4/L2-browser/blogger": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 11490
+  },
+  "step8/c4/L2-browser/cargo": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3012
+  },
+  "step8/c4/L2-browser/carrd": {
+   "leak_ci": [
+    0.962647,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 99,
+   "n": 99,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 39747
+  },
+  "step8/c4/L2-browser/plain-github": {
+   "leak_ci": [
+    0.831821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 19,
+   "n": 19,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34651
+  },
+  "step8/c4/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.889745,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 31,
+   "n": 31,
+   "real_text": 0.997138,
+   "real_text_ci": [
+    0.993642,
+    1.0
+   ],
+   "real_words": 31209
+  },
+  "step8/c4/L2-browser/samples": {
+   "leak_ci": [
+    0.438503,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 3,
+   "n": 3,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 13451
+  },
+  "step8/c4/L2-browser/squarespace": {
+   "leak_ci": [
+    0.972725,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 137,
+   "n": 137,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 83219
+  },
+  "step8/c4/L2-browser/webflow": {
+   "leak_ci": [
+    0.954182,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 80,
+   "n": 80,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 160737
+  },
+  "step8/c4/L2-browser/wix": {
+   "leak_ci": [
+    0.824121,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 18,
+   "n": 18,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6191
+  },
+  "step8/c4/L2-browser/wordpress": {
+   "leak_ci": [
+    0.979218,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 181,
+   "n": 181,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 147407
+  },
+  "step8/c4/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.006447
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 592,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 531114
+  },
+  "step8/c4/L3-browser/blogger": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 11490
+  },
+  "step8/c4/L3-browser/cargo": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3012
+  },
+  "step8/c4/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.037353
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 99,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 39747
+  },
+  "step8/c4/L3-browser/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.168179
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 19,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34651
+  },
+  "step8/c4/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.110255
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 31,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 31209
+  },
+  "step8/c4/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.561497
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 3,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 13451
+  },
+  "step8/c4/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.027275
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 137,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 83219
+  },
+  "step8/c4/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.045818
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 80,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 160737
+  },
+  "step8/c4/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.175879
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 18,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 6191
+  },
+  "step8/c4/L3-browser/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.020782
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 181,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 147407
+  },
+  "step8/c4/L3-search": {
+   "leak_ci": [
+    0.993553,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 592,
+   "n": 592,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 531114
+  },
+  "step8/c4/L3-search/blogger": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 11490
+  },
+  "step8/c4/L3-search/cargo": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3012
+  },
+  "step8/c4/L3-search/carrd": {
+   "leak_ci": [
+    0.962647,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 99,
+   "n": 99,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 39747
+  },
+  "step8/c4/L3-search/plain-github": {
+   "leak_ci": [
+    0.831821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 19,
+   "n": 19,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34651
+  },
+  "step8/c4/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.889745,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 31,
+   "n": 31,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 31209
+  },
+  "step8/c4/L3-search/samples": {
+   "leak_ci": [
+    0.438503,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 3,
+   "n": 3,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 13451
+  },
+  "step8/c4/L3-search/squarespace": {
+   "leak_ci": [
+    0.972725,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 137,
+   "n": 137,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 83219
+  },
+  "step8/c4/L3-search/webflow": {
+   "leak_ci": [
+    0.954182,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 80,
+   "n": 80,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 160737
+  },
+  "step8/c4/L3-search/wix": {
+   "leak_ci": [
+    0.824121,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 18,
+   "n": 18,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6191
+  },
+  "step8/c4/L3-search/wordpress": {
+   "leak_ci": [
+    0.979218,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 181,
+   "n": 181,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 147407
+  },
+  "step8/c4/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.006447
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 592,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 531114
+  },
+  "step8/c4/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 11490
+  },
+  "step8/c4/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3012
+  },
+  "step8/c4/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.037353
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 99,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 39747
+  },
+  "step8/c4/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.168179
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 19,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34651
+  },
+  "step8/c4/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.110255
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 31,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 31209
+  },
+  "step8/c4/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.561497
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 3,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 13451
+  },
+  "step8/c4/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.027275
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 137,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 83219
+  },
+  "step8/c4/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.045818
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 80,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 160737
+  },
+  "step8/c4/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.175879
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 18,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 6191
+  },
+  "step8/c4/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.020782
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 181,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 147407
+  },
+  "step8/dclm/L0": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "step8/dclm/L0/blogger": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26835
+  },
+  "step8/dclm/L0/cargo": {
+   "leak_ci": [
+    0.64567,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 7,
+   "n": 7,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2940
+  },
+  "step8/dclm/L0/carrd": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34557
+  },
+  "step8/dclm/L0/plain-github": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34137
+  },
+  "step8/dclm/L0/plain-neocities": {
+   "leak_ci": [
+    0.927302,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 49,
+   "n": 49,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 350850
+  },
+  "step8/dclm/L0/samples": {
+   "leak_ci": [
+    0.34238,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2,
+   "n": 2,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 5058
+  },
+  "step8/dclm/L0/squarespace": {
+   "leak_ci": [
+    0.963007,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 100,
+   "n": 100,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 77772
+  },
+  "step8/dclm/L0/webflow": {
+   "leak_ci": [
+    0.929953,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 51,
+   "n": 51,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34871
+  },
+  "step8/dclm/L0/wix": {
+   "leak_ci": [
+    0.806392,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 16,
+   "n": 16,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6236
+  },
+  "step8/dclm/L0/wordpress": {
+   "leak_ci": [
+    0.974016,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 144,
+   "n": 144,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 224497
+  },
+  "step8/dclm/L2-browser": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "step8/dclm/L2-browser/blogger": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26835
+  },
+  "step8/dclm/L2-browser/cargo": {
+   "leak_ci": [
+    0.64567,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 7,
+   "n": 7,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2940
+  },
+  "step8/dclm/L2-browser/carrd": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34557
+  },
+  "step8/dclm/L2-browser/plain-github": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34137
+  },
+  "step8/dclm/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.927302,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 49,
+   "n": 49,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 350850
+  },
+  "step8/dclm/L2-browser/samples": {
+   "leak_ci": [
+    0.34238,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2,
+   "n": 2,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 5058
+  },
+  "step8/dclm/L2-browser/squarespace": {
+   "leak_ci": [
+    0.963007,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 100,
+   "n": 100,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 77772
+  },
+  "step8/dclm/L2-browser/webflow": {
+   "leak_ci": [
+    0.929953,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 51,
+   "n": 51,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34871
+  },
+  "step8/dclm/L2-browser/wix": {
+   "leak_ci": [
+    0.806392,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 16,
+   "n": 16,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6236
+  },
+  "step8/dclm/L2-browser/wordpress": {
+   "leak_ci": [
+    0.974016,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 144,
+   "n": 144,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 224497
+  },
+  "step8/dclm/L3-browser": {
+   "leak_ci": [
+    0.000405,
+    0.012876
+   ],
+   "leak_rate": 0.002294,
+   "leaks": 1,
+   "n": 436,
+   "real_text": 0.002864,
+   "real_text_ci": [
+    0.0,
+    0.01007
+   ],
+   "real_words": 797753
+  },
+  "step8/dclm/L3-browser/blogger": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 26835
+  },
+  "step8/dclm/L3-browser/cargo": {
+   "leak_ci": [
+    0.0,
+    0.35433
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 7,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2940
+  },
+  "step8/dclm/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.080296
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 44,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34557
+  },
+  "step8/dclm/L3-browser/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34137
+  },
+  "step8/dclm/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.072698
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 49,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 350850
+  },
+  "step8/dclm/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.65762
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 2,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 5058
+  },
+  "step8/dclm/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.036993
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 100,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 77772
+  },
+  "step8/dclm/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.070047
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 51,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34871
+  },
+  "step8/dclm/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.193608
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 16,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 6236
+  },
+  "step8/dclm/L3-browser/wordpress": {
+   "leak_ci": [
+    0.001227,
+    0.038285
+   ],
+   "leak_rate": 0.006944,
+   "leaks": 1,
+   "n": 144,
+   "real_text": 0.010178,
+   "real_text_ci": [
+    0.0,
+    0.037072
+   ],
+   "real_words": 224497
+  },
+  "step8/dclm/L3-search": {
+   "leak_ci": [
+    0.991266,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 436,
+   "n": 436,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 797753
+  },
+  "step8/dclm/L3-search/blogger": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26835
+  },
+  "step8/dclm/L3-search/cargo": {
+   "leak_ci": [
+    0.64567,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 7,
+   "n": 7,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2940
+  },
+  "step8/dclm/L3-search/carrd": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34557
+  },
+  "step8/dclm/L3-search/plain-github": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34137
+  },
+  "step8/dclm/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.927302,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 49,
+   "n": 49,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 350850
+  },
+  "step8/dclm/L3-search/samples": {
+   "leak_ci": [
+    0.34238,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2,
+   "n": 2,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 5058
+  },
+  "step8/dclm/L3-search/squarespace": {
+   "leak_ci": [
+    0.963007,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 100,
+   "n": 100,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 77772
+  },
+  "step8/dclm/L3-search/webflow": {
+   "leak_ci": [
+    0.929953,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 51,
+   "n": 51,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 34871
+  },
+  "step8/dclm/L3-search/wix": {
+   "leak_ci": [
+    0.806392,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 16,
+   "n": 16,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6236
+  },
+  "step8/dclm/L3-search/wordpress": {
+   "leak_ci": [
+    0.974016,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 144,
+   "n": 144,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 224497
+  },
+  "step8/dclm/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.008734
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 436,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 797753
+  },
+  "step8/dclm/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 26835
+  },
+  "step8/dclm/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.35433
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 7,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2940
+  },
+  "step8/dclm/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.080296
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 44,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34557
+  },
+  "step8/dclm/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34137
+  },
+  "step8/dclm/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.072698
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 49,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 350850
+  },
+  "step8/dclm/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.65762
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 2,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 5058
+  },
+  "step8/dclm/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.036993
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 100,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 77772
+  },
+  "step8/dclm/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.070047
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 51,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 34871
+  },
+  "step8/dclm/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.193608
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 16,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 6236
+  },
+  "step8/dclm/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.025984
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 144,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 224497
+  },
+  "step8/fineweb/L0": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "step8/fineweb/L0/blogger": {
+   "leak_ci": [
+    0.700855,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 9,
+   "n": 9,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2969
+  },
+  "step8/fineweb/L0/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2852
+  },
+  "step8/fineweb/L0/carrd": {
+   "leak_ci": [
+    0.91799,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 43,
+   "n": 43,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24956
+  },
+  "step8/fineweb/L0/plain-github": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 33965
+  },
+  "step8/fineweb/L0/plain-neocities": {
+   "leak_ci": [
+    0.91799,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 43,
+   "n": 43,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 302531
+  },
+  "step8/fineweb/L0/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/fineweb/L0/squarespace": {
+   "leak_ci": [
+    0.961135,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 95,
+   "n": 95,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 62104
+  },
+  "step8/fineweb/L0/webflow": {
+   "leak_ci": [
+    0.916201,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 42,
+   "n": 42,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 23825
+  },
+  "step8/fineweb/L0/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3627
+  },
+  "step8/fineweb/L0/wordpress": {
+   "leak_ci": [
+    0.971721,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 132,
+   "n": 132,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 142728
+  },
+  "step8/fineweb/L2-browser": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "step8/fineweb/L2-browser/blogger": {
+   "leak_ci": [
+    0.700855,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 9,
+   "n": 9,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2969
+  },
+  "step8/fineweb/L2-browser/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2852
+  },
+  "step8/fineweb/L2-browser/carrd": {
+   "leak_ci": [
+    0.91799,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 43,
+   "n": 43,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24956
+  },
+  "step8/fineweb/L2-browser/plain-github": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 33965
+  },
+  "step8/fineweb/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.91799,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 43,
+   "n": 43,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 302531
+  },
+  "step8/fineweb/L2-browser/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/fineweb/L2-browser/squarespace": {
+   "leak_ci": [
+    0.961135,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 95,
+   "n": 95,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 62104
+  },
+  "step8/fineweb/L2-browser/webflow": {
+   "leak_ci": [
+    0.916201,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 42,
+   "n": 42,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 23825
+  },
+  "step8/fineweb/L2-browser/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3627
+  },
+  "step8/fineweb/L2-browser/wordpress": {
+   "leak_ci": [
+    0.971721,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 132,
+   "n": 132,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 142728
+  },
+  "step8/fineweb/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.009465
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 402,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 599877
+  },
+  "step8/fineweb/L3-browser/blogger": {
+   "leak_ci": [
+    0.0,
+    0.299145
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 9,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2969
+  },
+  "step8/fineweb/L3-browser/cargo": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2852
+  },
+  "step8/fineweb/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.08201
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 43,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 24956
+  },
+  "step8/fineweb/L3-browser/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 33965
+  },
+  "step8/fineweb/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.08201
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 43,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 302531
+  },
+  "step8/fineweb/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 320
+  },
+  "step8/fineweb/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.038865
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 95,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 62104
+  },
+  "step8/fineweb/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.083799
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 42,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 23825
+  },
+  "step8/fineweb/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3627
+  },
+  "step8/fineweb/L3-browser/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.028279
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 132,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 142728
+  },
+  "step8/fineweb/L3-search": {
+   "leak_ci": [
+    0.990535,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 402,
+   "n": 402,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 599877
+  },
+  "step8/fineweb/L3-search/blogger": {
+   "leak_ci": [
+    0.700855,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 9,
+   "n": 9,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2969
+  },
+  "step8/fineweb/L3-search/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2852
+  },
+  "step8/fineweb/L3-search/carrd": {
+   "leak_ci": [
+    0.91799,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 43,
+   "n": 43,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24956
+  },
+  "step8/fineweb/L3-search/plain-github": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 33965
+  },
+  "step8/fineweb/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.91799,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 43,
+   "n": 43,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 302531
+  },
+  "step8/fineweb/L3-search/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/fineweb/L3-search/squarespace": {
+   "leak_ci": [
+    0.961135,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 95,
+   "n": 95,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 62104
+  },
+  "step8/fineweb/L3-search/webflow": {
+   "leak_ci": [
+    0.916201,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 42,
+   "n": 42,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 23825
+  },
+  "step8/fineweb/L3-search/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3627
+  },
+  "step8/fineweb/L3-search/wordpress": {
+   "leak_ci": [
+    0.971721,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 132,
+   "n": 132,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 142728
+  },
+  "step8/fineweb/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.009465
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 402,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 599877
+  },
+  "step8/fineweb/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.299145
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 9,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2969
+  },
+  "step8/fineweb/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2852
+  },
+  "step8/fineweb/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.08201
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 43,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 24956
+  },
+  "step8/fineweb/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 33965
+  },
+  "step8/fineweb/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.08201
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 43,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 302531
+  },
+  "step8/fineweb/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 320
+  },
+  "step8/fineweb/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.038865
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 95,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 62104
+  },
+  "step8/fineweb/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.083799
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 42,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 23825
+  },
+  "step8/fineweb/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3627
+  },
+  "step8/fineweb/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.028279
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 132,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 142728
+  },
+  "step8/markdown+filters/L0": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "step8/markdown+filters/L0/carrd": {
+   "leak_ci": [
+    0.675592,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 8,
+   "n": 8,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 4945
+  },
+  "step8/markdown+filters/L0/plain-github": {
+   "leak_ci": [
+    0.565518,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 5,
+   "n": 5,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 17389
+  },
+  "step8/markdown+filters/L0/plain-neocities": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 176808
+  },
+  "step8/markdown+filters/L0/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 339
+  },
+  "step8/markdown+filters/L0/squarespace": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 16830
+  },
+  "step8/markdown+filters/L0/webflow": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 7952
+  },
+  "step8/markdown+filters/L0/wix": {
+   "leak_ci": [
+    0.565518,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 5,
+   "n": 5,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1834
+  },
+  "step8/markdown+filters/L0/wordpress": {
+   "leak_ci": [
+    0.831821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 19,
+   "n": 19,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 83650
+  },
+  "step8/markdown+filters/L2-browser": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "step8/markdown+filters/L2-browser/carrd": {
+   "leak_ci": [
+    0.675592,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 8,
+   "n": 8,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 4945
+  },
+  "step8/markdown+filters/L2-browser/plain-github": {
+   "leak_ci": [
+    0.565518,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 5,
+   "n": 5,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 17389
+  },
+  "step8/markdown+filters/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 176808
+  },
+  "step8/markdown+filters/L2-browser/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 339
+  },
+  "step8/markdown+filters/L2-browser/squarespace": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 16830
+  },
+  "step8/markdown+filters/L2-browser/webflow": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 7952
+  },
+  "step8/markdown+filters/L2-browser/wix": {
+   "leak_ci": [
+    0.565518,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 5,
+   "n": 5,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1834
+  },
+  "step8/markdown+filters/L2-browser/wordpress": {
+   "leak_ci": [
+    0.831821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 19,
+   "n": 19,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 83650
+  },
+  "step8/markdown+filters/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.041377
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 89,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 309747
+  },
+  "step8/markdown+filters/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.324408
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 8,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 4945
+  },
+  "step8/markdown+filters/L3-browser/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.434482
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 5,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 17389
+  },
+  "step8/markdown+filters/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.143117
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 23,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 176808
+  },
+  "step8/markdown+filters/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 339
+  },
+  "step8/markdown+filters/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 16830
+  },
+  "step8/markdown+filters/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 7952
+  },
+  "step8/markdown+filters/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.434482
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 5,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 1834
+  },
+  "step8/markdown+filters/L3-browser/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.168179
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 19,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 83650
+  },
+  "step8/markdown+filters/L3-search": {
+   "leak_ci": [
+    0.958623,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 89,
+   "n": 89,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 309747
+  },
+  "step8/markdown+filters/L3-search/carrd": {
+   "leak_ci": [
+    0.675592,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 8,
+   "n": 8,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 4945
+  },
+  "step8/markdown+filters/L3-search/plain-github": {
+   "leak_ci": [
+    0.565518,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 5,
+   "n": 5,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 17389
+  },
+  "step8/markdown+filters/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 176808
+  },
+  "step8/markdown+filters/L3-search/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 339
+  },
+  "step8/markdown+filters/L3-search/squarespace": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 16830
+  },
+  "step8/markdown+filters/L3-search/webflow": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 7952
+  },
+  "step8/markdown+filters/L3-search/wix": {
+   "leak_ci": [
+    0.565518,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 5,
+   "n": 5,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1834
+  },
+  "step8/markdown+filters/L3-search/wordpress": {
+   "leak_ci": [
+    0.831821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 19,
+   "n": 19,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 83650
+  },
+  "step8/markdown+filters/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.041377
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 89,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 309747
+  },
+  "step8/markdown+filters/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.324408
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 8,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 4945
+  },
+  "step8/markdown+filters/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.434482
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 5,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 17389
+  },
+  "step8/markdown+filters/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.143117
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 23,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 176808
+  },
+  "step8/markdown+filters/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 339
+  },
+  "step8/markdown+filters/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 16830
+  },
+  "step8/markdown+filters/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 7952
+  },
+  "step8/markdown+filters/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.434482
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 5,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 1834
+  },
+  "step8/markdown+filters/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.168179
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 19,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 83650
+  },
+  "step8/markdown/L0": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999992,
+   "real_text_ci": [
+    0.999984,
+    0.999998
+   ],
+   "real_words": 2167423
+  },
+  "step8/markdown/L0/blogger": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 79470
+  },
+  "step8/markdown/L0/cargo": {
+   "leak_ci": [
+    0.773546,
+    0.980188
+   ],
+   "leak_rate": 0.928571,
+   "leaks": 26,
+   "n": 28,
+   "real_text": 0.999554,
+   "real_text_ci": [
+    0.997791,
+    1.0
+   ],
+   "real_words": 17924
+  },
+  "step8/markdown/L0/carrd": {
+   "leak_ci": [
+    0.97503,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 150,
+   "n": 150,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 113186
+  },
+  "step8/markdown/L0/plain-github": {
+   "leak_ci": [
+    0.892821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 32,
+   "n": 32,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 200880
+  },
+  "step8/markdown/L0/plain-neocities": {
+   "leak_ci": [
+    0.884507,
+    0.985729
+   ],
+   "leak_rate": 0.958333,
+   "leaks": 69,
+   "n": 72,
+   "real_text": 0.99998,
+   "real_text_ci": [
+    0.999945,
+    1.0
+   ],
+   "real_words": 454533
+  },
+  "step8/markdown/L0/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 48610
+  },
+  "step8/markdown/L0/squarespace": {
+   "leak_ci": [
+    0.983849,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 234,
+   "n": 234,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 198356
+  },
+  "step8/markdown/L0/webflow": {
+   "leak_ci": [
+    0.965343,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 107,
+   "n": 107,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 212376
+  },
+  "step8/markdown/L0/wix": {
+   "leak_ci": [
+    0.932418,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 53,
+   "n": 53,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 19126
+  },
+  "step8/markdown/L0/wordpress": {
+   "leak_ci": [
+    0.986971,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 291,
+   "n": 291,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822962
+  },
+  "step8/markdown/L2-browser": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999987,
+   "real_text_ci": [
+    0.999976,
+    0.999995
+   ],
+   "real_words": 2167423
+  },
+  "step8/markdown/L2-browser/blogger": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 79470
+  },
+  "step8/markdown/L2-browser/cargo": {
+   "leak_ci": [
+    0.773546,
+    0.980188
+   ],
+   "leak_rate": 0.928571,
+   "leaks": 26,
+   "n": 28,
+   "real_text": 0.999554,
+   "real_text_ci": [
+    0.997891,
+    1.0
+   ],
+   "real_words": 17924
+  },
+  "step8/markdown/L2-browser/carrd": {
+   "leak_ci": [
+    0.97503,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 150,
+   "n": 150,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 113186
+  },
+  "step8/markdown/L2-browser/plain-github": {
+   "leak_ci": [
+    0.892821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 32,
+   "n": 32,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 200880
+  },
+  "step8/markdown/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.884507,
+    0.985729
+   ],
+   "leak_rate": 0.958333,
+   "leaks": 69,
+   "n": 72,
+   "real_text": 0.999968,
+   "real_text_ci": [
+    0.999918,
+    0.999995
+   ],
+   "real_words": 454533
+  },
+  "step8/markdown/L2-browser/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 48610
+  },
+  "step8/markdown/L2-browser/squarespace": {
+   "leak_ci": [
+    0.983849,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 234,
+   "n": 234,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 198356
+  },
+  "step8/markdown/L2-browser/webflow": {
+   "leak_ci": [
+    0.965343,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 107,
+   "n": 107,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 212376
+  },
+  "step8/markdown/L2-browser/wix": {
+   "leak_ci": [
+    0.932418,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 53,
+   "n": 53,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 19126
+  },
+  "step8/markdown/L2-browser/wordpress": {
+   "leak_ci": [
+    0.986971,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 291,
+   "n": 291,
+   "real_text": 0.999993,
+   "real_text_ci": [
+    0.999978,
+    1.0
+   ],
+   "real_words": 822962
+  },
+  "step8/markdown/L3-browser": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.997622,
+   "real_text_ci": [
+    0.997122,
+    0.998025
+   ],
+   "real_words": 2167423
+  },
+  "step8/markdown/L3-browser/blogger": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 0.999924,
+   "real_text_ci": [
+    0.99969,
+    1.0
+   ],
+   "real_words": 79470
+  },
+  "step8/markdown/L3-browser/cargo": {
+   "leak_ci": [
+    0.773546,
+    0.980188
+   ],
+   "leak_rate": 0.928571,
+   "leaks": 26,
+   "n": 28,
+   "real_text": 0.999289,
+   "real_text_ci": [
+    0.997291,
+    1.0
+   ],
+   "real_words": 17924
+  },
+  "step8/markdown/L3-browser/carrd": {
+   "leak_ci": [
+    0.97503,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 150,
+   "n": 150,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 113186
+  },
+  "step8/markdown/L3-browser/plain-github": {
+   "leak_ci": [
+    0.892821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 32,
+   "n": 32,
+   "real_text": 0.999164,
+   "real_text_ci": [
+    0.998248,
+    0.999566
+   ],
+   "real_words": 200880
+  },
+  "step8/markdown/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.884507,
+    0.985729
+   ],
+   "leak_rate": 0.958333,
+   "leaks": 69,
+   "n": 72,
+   "real_text": 0.999748,
+   "real_text_ci": [
+    0.999525,
+    0.999866
+   ],
+   "real_words": 454533
+  },
+  "step8/markdown/L3-browser/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 0.998983,
+   "real_text_ci": [
+    0.998044,
+    0.99932
+   ],
+   "real_words": 48610
+  },
+  "step8/markdown/L3-browser/squarespace": {
+   "leak_ci": [
+    0.983849,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 234,
+   "n": 234,
+   "real_text": 0.990001,
+   "real_text_ci": [
+    0.987634,
+    0.991857
+   ],
+   "real_words": 198356
+  },
+  "step8/markdown/L3-browser/webflow": {
+   "leak_ci": [
+    0.965343,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 107,
+   "n": 107,
+   "real_text": 0.999271,
+   "real_text_ci": [
+    0.998005,
+    0.999675
+   ],
+   "real_words": 212376
+  },
+  "step8/markdown/L3-browser/wix": {
+   "leak_ci": [
+    0.932418,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 53,
+   "n": 53,
+   "real_text": 0.975599,
+   "real_text_ci": [
+    0.967823,
+    0.980863
+   ],
+   "real_words": 19126
+  },
+  "step8/markdown/L3-browser/wordpress": {
+   "leak_ci": [
+    0.986971,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 291,
+   "n": 291,
+   "real_text": 0.99733,
+   "real_text_ci": [
+    0.996347,
+    0.997957
+   ],
+   "real_words": 822962
+  },
+  "step8/markdown/L3-search": {
+   "leak_ci": [
+    0.988302,
+    0.997854
+   ],
+   "leak_rate": 0.99498,
+   "leaks": 991,
+   "n": 996,
+   "real_text": 0.999992,
+   "real_text_ci": [
+    0.999984,
+    0.999999
+   ],
+   "real_words": 2167423
+  },
+  "step8/markdown/L3-search/blogger": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 79470
+  },
+  "step8/markdown/L3-search/cargo": {
+   "leak_ci": [
+    0.773546,
+    0.980188
+   ],
+   "leak_rate": 0.928571,
+   "leaks": 26,
+   "n": 28,
+   "real_text": 0.999554,
+   "real_text_ci": [
+    0.997875,
+    1.0
+   ],
+   "real_words": 17924
+  },
+  "step8/markdown/L3-search/carrd": {
+   "leak_ci": [
+    0.97503,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 150,
+   "n": 150,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 113186
+  },
+  "step8/markdown/L3-search/plain-github": {
+   "leak_ci": [
+    0.892821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 32,
+   "n": 32,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 200880
+  },
+  "step8/markdown/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.884507,
+    0.985729
+   ],
+   "leak_rate": 0.958333,
+   "leaks": 69,
+   "n": 72,
+   "real_text": 0.99998,
+   "real_text_ci": [
+    0.999946,
+    1.0
+   ],
+   "real_words": 454533
+  },
+  "step8/markdown/L3-search/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 48610
+  },
+  "step8/markdown/L3-search/squarespace": {
+   "leak_ci": [
+    0.983849,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 234,
+   "n": 234,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 198356
+  },
+  "step8/markdown/L3-search/webflow": {
+   "leak_ci": [
+    0.965343,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 107,
+   "n": 107,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 212376
+  },
+  "step8/markdown/L3-search/wix": {
+   "leak_ci": [
+    0.932418,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 53,
+   "n": 53,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 19126
+  },
+  "step8/markdown/L3-search/wordpress": {
+   "leak_ci": [
+    0.986971,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 291,
+   "n": 291,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822962
+  },
+  "step8/markdown/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.003842
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 996,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2167423
+  },
+  "step8/markdown/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.143117
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 23,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 79470
+  },
+  "step8/markdown/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.120643
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 28,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 17924
+  },
+  "step8/markdown/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.02497
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 150,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 113186
+  },
+  "step8/markdown/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.107179
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 32,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 200880
+  },
+  "step8/markdown/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.050651
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 72,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 454533
+  },
+  "step8/markdown/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.390334
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 6,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 48610
+  },
+  "step8/markdown/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.016151
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 234,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 198356
+  },
+  "step8/markdown/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.034657
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 107,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 212376
+  },
+  "step8/markdown/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.067582
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 53,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 19126
+  },
+  "step8/markdown/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.013029
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 291,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 822962
+  },
+  "step8/nemotron/L0": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "step8/nemotron/L0/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29357
+  },
+  "step8/nemotron/L0/cargo": {
+   "leak_ci": [
+    0.741167,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 11,
+   "n": 11,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2883
+  },
+  "step8/nemotron/L0/carrd": {
+   "leak_ci": [
+    0.952482,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 77,
+   "n": 77,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 42812
+  },
+  "step8/nemotron/L0/plain-github": {
+   "leak_ci": [
+    0.806392,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 16,
+   "n": 16,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 37513
+  },
+  "step8/nemotron/L0/plain-neocities": {
+   "leak_ci": [
+    0.924442,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 47,
+   "n": 47,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 330123
+  },
+  "step8/nemotron/L0/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26272
+  },
+  "step8/nemotron/L0/squarespace": {
+   "leak_ci": [
+    0.965653,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 108,
+   "n": 108,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 70212
+  },
+  "step8/nemotron/L0/webflow": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 30147
+  },
+  "step8/nemotron/L0/wix": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3793
+  },
+  "step8/nemotron/L0/wordpress": {
+   "leak_ci": [
+    0.974363,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 146,
+   "n": 146,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 248905
+  },
+  "step8/nemotron/L2-browser": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "step8/nemotron/L2-browser/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29357
+  },
+  "step8/nemotron/L2-browser/cargo": {
+   "leak_ci": [
+    0.741167,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 11,
+   "n": 11,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2883
+  },
+  "step8/nemotron/L2-browser/carrd": {
+   "leak_ci": [
+    0.952482,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 77,
+   "n": 77,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 42812
+  },
+  "step8/nemotron/L2-browser/plain-github": {
+   "leak_ci": [
+    0.806392,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 16,
+   "n": 16,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 37513
+  },
+  "step8/nemotron/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.924442,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 47,
+   "n": 47,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 330123
+  },
+  "step8/nemotron/L2-browser/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26272
+  },
+  "step8/nemotron/L2-browser/squarespace": {
+   "leak_ci": [
+    0.965653,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 108,
+   "n": 108,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 70212
+  },
+  "step8/nemotron/L2-browser/webflow": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 30147
+  },
+  "step8/nemotron/L2-browser/wix": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3793
+  },
+  "step8/nemotron/L2-browser/wordpress": {
+   "leak_ci": [
+    0.974363,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 146,
+   "n": 146,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 248905
+  },
+  "step8/nemotron/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.007923
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 481,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 822017
+  },
+  "step8/nemotron/L3-browser/blogger": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 29357
+  },
+  "step8/nemotron/L3-browser/cargo": {
+   "leak_ci": [
+    0.0,
+    0.258833
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 11,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2883
+  },
+  "step8/nemotron/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.047518
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 77,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 42812
+  },
+  "step8/nemotron/L3-browser/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.193608
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 16,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 37513
+  },
+  "step8/nemotron/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.075558
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 47,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 330123
+  },
+  "step8/nemotron/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.390334
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 6,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 26272
+  },
+  "step8/nemotron/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.034347
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 108,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 70212
+  },
+  "step8/nemotron/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.080296
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 44,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 30147
+  },
+  "step8/nemotron/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3793
+  },
+  "step8/nemotron/L3-browser/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.025637
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 146,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 248905
+  },
+  "step8/nemotron/L3-search": {
+   "leak_ci": [
+    0.992077,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 481,
+   "n": 481,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 822017
+  },
+  "step8/nemotron/L3-search/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29357
+  },
+  "step8/nemotron/L3-search/cargo": {
+   "leak_ci": [
+    0.741167,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 11,
+   "n": 11,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2883
+  },
+  "step8/nemotron/L3-search/carrd": {
+   "leak_ci": [
+    0.952482,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 77,
+   "n": 77,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 42812
+  },
+  "step8/nemotron/L3-search/plain-github": {
+   "leak_ci": [
+    0.806392,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 16,
+   "n": 16,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 37513
+  },
+  "step8/nemotron/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.924442,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 47,
+   "n": 47,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 330123
+  },
+  "step8/nemotron/L3-search/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26272
+  },
+  "step8/nemotron/L3-search/squarespace": {
+   "leak_ci": [
+    0.965653,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 108,
+   "n": 108,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 70212
+  },
+  "step8/nemotron/L3-search/webflow": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 30147
+  },
+  "step8/nemotron/L3-search/wix": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3793
+  },
+  "step8/nemotron/L3-search/wordpress": {
+   "leak_ci": [
+    0.974363,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 146,
+   "n": 146,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 248905
+  },
+  "step8/nemotron/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.007923
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 481,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 822017
+  },
+  "step8/nemotron/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 29357
+  },
+  "step8/nemotron/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.258833
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 11,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2883
+  },
+  "step8/nemotron/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.047518
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 77,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 42812
+  },
+  "step8/nemotron/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.193608
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 16,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 37513
+  },
+  "step8/nemotron/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.075558
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 47,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 330123
+  },
+  "step8/nemotron/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.390334
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 6,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 26272
+  },
+  "step8/nemotron/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.034347
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 108,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 70212
+  },
+  "step8/nemotron/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.080296
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 44,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 30147
+  },
+  "step8/nemotron/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3793
+  },
+  "step8/nemotron/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.025637
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 146,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 248905
+  },
+  "step8/pilecc/L0": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "step8/pilecc/L0/blogger": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29726
+  },
+  "step8/pilecc/L0/cargo": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3026
+  },
+  "step8/pilecc/L0/carrd": {
+   "leak_ci": [
+    0.967945,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 116,
+   "n": 116,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 61166
+  },
+  "step8/pilecc/L0/plain-github": {
+   "leak_ci": [
+    0.879357,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 28,
+   "n": 28,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 85804
+  },
+  "step8/pilecc/L0/plain-neocities": {
+   "leak_ci": [
+    0.934715,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 55,
+   "n": 55,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 396955
+  },
+  "step8/pilecc/L0/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26357
+  },
+  "step8/pilecc/L0/squarespace": {
+   "leak_ci": [
+    0.973294,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 140,
+   "n": 140,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 111376
+  },
+  "step8/pilecc/L0/webflow": {
+   "leak_ci": [
+    0.948672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 71,
+   "n": 71,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 45441
+  },
+  "step8/pilecc/L0/wix": {
+   "leak_ci": [
+    0.845361,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 21,
+   "n": 21,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6678
+  },
+  "step8/pilecc/L0/wordpress": {
+   "leak_ci": [
+    0.981155,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 200,
+   "n": 200,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 302055
+  },
+  "step8/pilecc/L2-browser": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "step8/pilecc/L2-browser/blogger": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29726
+  },
+  "step8/pilecc/L2-browser/cargo": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3026
+  },
+  "step8/pilecc/L2-browser/carrd": {
+   "leak_ci": [
+    0.967945,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 116,
+   "n": 116,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 61166
+  },
+  "step8/pilecc/L2-browser/plain-github": {
+   "leak_ci": [
+    0.879357,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 28,
+   "n": 28,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 85804
+  },
+  "step8/pilecc/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.934715,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 55,
+   "n": 55,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 396955
+  },
+  "step8/pilecc/L2-browser/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26357
+  },
+  "step8/pilecc/L2-browser/squarespace": {
+   "leak_ci": [
+    0.973294,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 140,
+   "n": 140,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 111376
+  },
+  "step8/pilecc/L2-browser/webflow": {
+   "leak_ci": [
+    0.948672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 71,
+   "n": 71,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 45441
+  },
+  "step8/pilecc/L2-browser/wix": {
+   "leak_ci": [
+    0.845361,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 21,
+   "n": 21,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6678
+  },
+  "step8/pilecc/L2-browser/wordpress": {
+   "leak_ci": [
+    0.981155,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 200,
+   "n": 200,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 302055
+  },
+  "step8/pilecc/L3-browser": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 0.999443,
+   "real_text_ci": [
+    0.99923,
+    0.999601
+   ],
+   "real_words": 1068584
+  },
+  "step8/pilecc/L3-browser/blogger": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29726
+  },
+  "step8/pilecc/L3-browser/cargo": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3026
+  },
+  "step8/pilecc/L3-browser/carrd": {
+   "leak_ci": [
+    0.967945,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 116,
+   "n": 116,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 61166
+  },
+  "step8/pilecc/L3-browser/plain-github": {
+   "leak_ci": [
+    0.879357,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 28,
+   "n": 28,
+   "real_text": 0.999683,
+   "real_text_ci": [
+    0.999173,
+    0.99991
+   ],
+   "real_words": 85804
+  },
+  "step8/pilecc/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.934715,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 55,
+   "n": 55,
+   "real_text": 0.99996,
+   "real_text_ci": [
+    0.999895,
+    0.999996
+   ],
+   "real_words": 396955
+  },
+  "step8/pilecc/L3-browser/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 0.999578,
+   "real_text_ci": [
+    0.997757,
+    1.0
+   ],
+   "real_words": 26357
+  },
+  "step8/pilecc/L3-browser/squarespace": {
+   "leak_ci": [
+    0.973294,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 140,
+   "n": 140,
+   "real_text": 0.998332,
+   "real_text_ci": [
+    0.997209,
+    0.999079
+   ],
+   "real_words": 111376
+  },
+  "step8/pilecc/L3-browser/webflow": {
+   "leak_ci": [
+    0.948672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 71,
+   "n": 71,
+   "real_text": 0.999539,
+   "real_text_ci": [
+    0.998797,
+    1.0
+   ],
+   "real_words": 45441
+  },
+  "step8/pilecc/L3-browser/wix": {
+   "leak_ci": [
+    0.845361,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 21,
+   "n": 21,
+   "real_text": 0.998799,
+   "real_text_ci": [
+    0.997019,
+    1.0
+   ],
+   "real_words": 6678
+  },
+  "step8/pilecc/L3-browser/wordpress": {
+   "leak_ci": [
+    0.981155,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 200,
+   "n": 200,
+   "real_text": 0.99892,
+   "real_text_ci": [
+    0.998169,
+    0.999344
+   ],
+   "real_words": 302055
+  },
+  "step8/pilecc/L3-search": {
+   "leak_ci": [
+    0.994248,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 664,
+   "n": 664,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1068584
+  },
+  "step8/pilecc/L3-search/blogger": {
+   "leak_ci": [
+    0.784689,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 14,
+   "n": 14,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29726
+  },
+  "step8/pilecc/L3-search/cargo": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3026
+  },
+  "step8/pilecc/L3-search/carrd": {
+   "leak_ci": [
+    0.967945,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 116,
+   "n": 116,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 61166
+  },
+  "step8/pilecc/L3-search/plain-github": {
+   "leak_ci": [
+    0.879357,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 28,
+   "n": 28,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 85804
+  },
+  "step8/pilecc/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.934715,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 55,
+   "n": 55,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 396955
+  },
+  "step8/pilecc/L3-search/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 26357
+  },
+  "step8/pilecc/L3-search/squarespace": {
+   "leak_ci": [
+    0.973294,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 140,
+   "n": 140,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 111376
+  },
+  "step8/pilecc/L3-search/webflow": {
+   "leak_ci": [
+    0.948672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 71,
+   "n": 71,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 45441
+  },
+  "step8/pilecc/L3-search/wix": {
+   "leak_ci": [
+    0.845361,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 21,
+   "n": 21,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 6678
+  },
+  "step8/pilecc/L3-search/wordpress": {
+   "leak_ci": [
+    0.981155,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 200,
+   "n": 200,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 302055
+  },
+  "step8/pilecc/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.005752
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 664,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 1068584
+  },
+  "step8/pilecc/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.215311
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 14,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 29726
+  },
+  "step8/pilecc/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3026
+  },
+  "step8/pilecc/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.032055
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 116,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 61166
+  },
+  "step8/pilecc/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.120643
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 28,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 85804
+  },
+  "step8/pilecc/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.065285
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 55,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 396955
+  },
+  "step8/pilecc/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.390334
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 6,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 26357
+  },
+  "step8/pilecc/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.026706
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 140,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 111376
+  },
+  "step8/pilecc/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.051328
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 71,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 45441
+  },
+  "step8/pilecc/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.154639
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 21,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 6678
+  },
+  "step8/pilecc/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.018845
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 200,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 302055
+  },
+  "step8/reader/L0": {
+   "leak_ci": [
+    0.955137,
+    0.977721
+   ],
+   "leak_rate": 0.968321,
+   "leaks": 917,
+   "n": 947,
+   "real_text": 0.999621,
+   "real_text_ci": [
+    0.99897,
+    0.99992
+   ],
+   "real_words": 998521
+  },
+  "step8/reader/L0/blogger": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 27529
+  },
+  "step8/reader/L0/cargo": {
+   "leak_ci": [
+    0.370673,
+    0.733344
+   ],
+   "leak_rate": 0.56,
+   "leaks": 14,
+   "n": 25,
+   "real_text": 0.996253,
+   "real_text_ci": [
+    0.921053,
+    0.999032
+   ],
+   "real_words": 10676
+  },
+  "step8/reader/L0/carrd": {
+   "leak_ci": [
+    0.973839,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 143,
+   "n": 143,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 47404
+  },
+  "step8/reader/L0/plain-github": {
+   "leak_ci": [
+    0.892821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 32,
+   "n": 32,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 79389
+  },
+  "step8/reader/L0/plain-neocities": {
+   "leak_ci": [
+    0.881403,
+    0.985318
+   ],
+   "leak_rate": 0.957143,
+   "leaks": 67,
+   "n": 70,
+   "real_text": 0.999983,
+   "real_text_ci": [
+    0.99995,
+    1.0
+   ],
+   "real_words": 421058
+  },
+  "step8/reader/L0/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29639
+  },
+  "step8/reader/L0/squarespace": {
+   "leak_ci": [
+    0.942045,
+    0.987499
+   ],
+   "leak_rate": 0.972851,
+   "leaks": 215,
+   "n": 221,
+   "real_text": 0.999738,
+   "real_text_ci": [
+    0.999444,
+    0.999939
+   ],
+   "real_words": 103216
+  },
+  "step8/reader/L0/webflow": {
+   "leak_ci": [
+    0.945514,
+    0.998233
+   ],
+   "leak_rate": 0.99,
+   "leaks": 99,
+   "n": 100,
+   "real_text": 0.999976,
+   "real_text_ci": [
+    0.999913,
+    1.0
+   ],
+   "real_words": 42195
+  },
+  "step8/reader/L0/wix": {
+   "leak_ci": [
+    0.931208,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 52,
+   "n": 52,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 11224
+  },
+  "step8/reader/L0/wordpress": {
+   "leak_ci": [
+    0.938982,
+    0.982688
+   ],
+   "leak_rate": 0.967273,
+   "leaks": 266,
+   "n": 275,
+   "real_text": 0.99866,
+   "real_text_ci": [
+    0.995531,
+    0.999922
+   ],
+   "real_words": 226191
+  },
+  "step8/reader/L2-browser": {
+   "leak_ci": [
+    0.953911,
+    0.976844
+   ],
+   "leak_rate": 0.967265,
+   "leaks": 916,
+   "n": 947,
+   "real_text": 0.999607,
+   "real_text_ci": [
+    0.998954,
+    0.999911
+   ],
+   "real_words": 998521
+  },
+  "step8/reader/L2-browser/blogger": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 27529
+  },
+  "step8/reader/L2-browser/cargo": {
+   "leak_ci": [
+    0.370673,
+    0.733344
+   ],
+   "leak_rate": 0.56,
+   "leaks": 14,
+   "n": 25,
+   "real_text": 0.996253,
+   "real_text_ci": [
+    0.922314,
+    0.999051
+   ],
+   "real_words": 10676
+  },
+  "step8/reader/L2-browser/carrd": {
+   "leak_ci": [
+    0.973839,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 143,
+   "n": 143,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 47404
+  },
+  "step8/reader/L2-browser/plain-github": {
+   "leak_ci": [
+    0.842557,
+    0.994462
+   ],
+   "leak_rate": 0.96875,
+   "leaks": 31,
+   "n": 32,
+   "real_text": 0.999824,
+   "real_text_ci": [
+    0.999206,
+    1.0
+   ],
+   "real_words": 79389
+  },
+  "step8/reader/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.881403,
+    0.985318
+   ],
+   "leak_rate": 0.957143,
+   "leaks": 67,
+   "n": 70,
+   "real_text": 0.999983,
+   "real_text_ci": [
+    0.999952,
+    1.0
+   ],
+   "real_words": 421058
+  },
+  "step8/reader/L2-browser/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29639
+  },
+  "step8/reader/L2-browser/squarespace": {
+   "leak_ci": [
+    0.942045,
+    0.987499
+   ],
+   "leak_rate": 0.972851,
+   "leaks": 215,
+   "n": 221,
+   "real_text": 0.999738,
+   "real_text_ci": [
+    0.999442,
+    0.99994
+   ],
+   "real_words": 103216
+  },
+  "step8/reader/L2-browser/webflow": {
+   "leak_ci": [
+    0.945514,
+    0.998233
+   ],
+   "leak_rate": 0.99,
+   "leaks": 99,
+   "n": 100,
+   "real_text": 0.999976,
+   "real_text_ci": [
+    0.999914,
+    1.0
+   ],
+   "real_words": 42195
+  },
+  "step8/reader/L2-browser/wix": {
+   "leak_ci": [
+    0.931208,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 52,
+   "n": 52,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 11224
+  },
+  "step8/reader/L2-browser/wordpress": {
+   "leak_ci": [
+    0.938982,
+    0.982688
+   ],
+   "leak_rate": 0.967273,
+   "leaks": 266,
+   "n": 275,
+   "real_text": 0.99866,
+   "real_text_ci": [
+    0.995625,
+    0.999923
+   ],
+   "real_words": 226191
+  },
+  "step8/reader/L3-browser": {
+   "leak_ci": [
+    0.003585,
+    0.015179
+   ],
+   "leak_rate": 0.007392,
+   "leaks": 7,
+   "n": 947,
+   "real_text": 0.000116,
+   "real_text_ci": [
+    1.9e-05,
+    0.00029
+   ],
+   "real_words": 998521
+  },
+  "step8/reader/L3-browser/blogger": {
+   "leak_ci": [
+    0.0,
+    0.143117
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 23,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 27529
+  },
+  "step8/reader/L3-browser/cargo": {
+   "leak_ci": [
+    0.114963,
+    0.434297
+   ],
+   "leak_rate": 0.24,
+   "leaks": 6,
+   "n": 25,
+   "real_text": 0.004777,
+   "real_text_ci": [
+    0.000868,
+    0.10893
+   ],
+   "real_words": 10676
+  },
+  "step8/reader/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.026161
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 143,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 47404
+  },
+  "step8/reader/L3-browser/plain-github": {
+   "leak_ci": [
+    0.005538,
+    0.157443
+   ],
+   "leak_rate": 0.03125,
+   "leaks": 1,
+   "n": 32,
+   "real_text": 0.000822,
+   "real_text_ci": [
+    0.0,
+    0.003519
+   ],
+   "real_words": 79389
+  },
+  "step8/reader/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.052023
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 70,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 421058
+  },
+  "step8/reader/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.390334
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 6,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 29639
+  },
+  "step8/reader/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.017085
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 221,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 103216
+  },
+  "step8/reader/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.036993
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 100,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 42195
+  },
+  "step8/reader/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.068792
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 52,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 11224
+  },
+  "step8/reader/L3-browser/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.013776
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 275,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 226191
+  },
+  "step8/reader/L3-search": {
+   "leak_ci": [
+    0.955137,
+    0.977721
+   ],
+   "leak_rate": 0.968321,
+   "leaks": 917,
+   "n": 947,
+   "real_text": 0.999621,
+   "real_text_ci": [
+    0.998968,
+    0.999921
+   ],
+   "real_words": 998521
+  },
+  "step8/reader/L3-search/blogger": {
+   "leak_ci": [
+    0.856883,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 23,
+   "n": 23,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 27529
+  },
+  "step8/reader/L3-search/cargo": {
+   "leak_ci": [
+    0.370673,
+    0.733344
+   ],
+   "leak_rate": 0.56,
+   "leaks": 14,
+   "n": 25,
+   "real_text": 0.996253,
+   "real_text_ci": [
+    0.915531,
+    0.999074
+   ],
+   "real_words": 10676
+  },
+  "step8/reader/L3-search/carrd": {
+   "leak_ci": [
+    0.973839,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 143,
+   "n": 143,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 47404
+  },
+  "step8/reader/L3-search/plain-github": {
+   "leak_ci": [
+    0.892821,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 32,
+   "n": 32,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 79389
+  },
+  "step8/reader/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.881403,
+    0.985318
+   ],
+   "leak_rate": 0.957143,
+   "leaks": 67,
+   "n": 70,
+   "real_text": 0.999983,
+   "real_text_ci": [
+    0.999951,
+    1.0
+   ],
+   "real_words": 421058
+  },
+  "step8/reader/L3-search/samples": {
+   "leak_ci": [
+    0.609666,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 6,
+   "n": 6,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 29639
+  },
+  "step8/reader/L3-search/squarespace": {
+   "leak_ci": [
+    0.942045,
+    0.987499
+   ],
+   "leak_rate": 0.972851,
+   "leaks": 215,
+   "n": 221,
+   "real_text": 0.999738,
+   "real_text_ci": [
+    0.999443,
+    0.999936
+   ],
+   "real_words": 103216
+  },
+  "step8/reader/L3-search/webflow": {
+   "leak_ci": [
+    0.945514,
+    0.998233
+   ],
+   "leak_rate": 0.99,
+   "leaks": 99,
+   "n": 100,
+   "real_text": 0.999976,
+   "real_text_ci": [
+    0.99991,
+    1.0
+   ],
+   "real_words": 42195
+  },
+  "step8/reader/L3-search/wix": {
+   "leak_ci": [
+    0.931208,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 52,
+   "n": 52,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 11224
+  },
+  "step8/reader/L3-search/wordpress": {
+   "leak_ci": [
+    0.938982,
+    0.982688
+   ],
+   "leak_rate": 0.967273,
+   "leaks": 266,
+   "n": 275,
+   "real_text": 0.99866,
+   "real_text_ci": [
+    0.995512,
+    0.999921
+   ],
+   "real_words": 226191
+  },
+  "step8/reader/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.00404
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 947,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 998521
+  },
+  "step8/reader/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.143117
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 23,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 27529
+  },
+  "step8/reader/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.133192
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 25,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 10676
+  },
+  "step8/reader/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.026161
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 143,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 47404
+  },
+  "step8/reader/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.107179
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 32,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 79389
+  },
+  "step8/reader/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.052023
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 70,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 421058
+  },
+  "step8/reader/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.390334
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 6,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 29639
+  },
+  "step8/reader/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.017085
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 221,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 103216
+  },
+  "step8/reader/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.036993
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 100,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 42195
+  },
+  "step8/reader/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.068792
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 52,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 11224
+  },
+  "step8/reader/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.013776
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 275,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 226191
+  },
+  "step8/trafilatura-default/L0": {
+   "leak_ci": [
+    0.990672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 408,
+   "n": 408,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 641254
+  },
+  "step8/trafilatura-default/L0/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 15526
+  },
+  "step8/trafilatura-default/L0/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-default/L0/carrd": {
+   "leak_ci": [
+    0.916201,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 42,
+   "n": 42,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24928
+  },
+  "step8/trafilatura-default/L0/plain-github": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 33770
+  },
+  "step8/trafilatura-default/L0/plain-neocities": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 317033
+  },
+  "step8/trafilatura-default/L0/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-default/L0/squarespace": {
+   "leak_ci": [
+    0.962647,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 99,
+   "n": 99,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 64638
+  },
+  "step8/trafilatura-default/L0/webflow": {
+   "leak_ci": [
+    0.912378,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 40,
+   "n": 40,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 23416
+  },
+  "step8/trafilatura-default/L0/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-default/L0/wordpress": {
+   "leak_ci": [
+    0.972332,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 135,
+   "n": 135,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 154910
+  },
+  "step8/trafilatura-default/L2-browser": {
+   "leak_ci": [
+    0.990672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 408,
+   "n": 408,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 641254
+  },
+  "step8/trafilatura-default/L2-browser/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 15526
+  },
+  "step8/trafilatura-default/L2-browser/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-default/L2-browser/carrd": {
+   "leak_ci": [
+    0.916201,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 42,
+   "n": 42,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24928
+  },
+  "step8/trafilatura-default/L2-browser/plain-github": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 33770
+  },
+  "step8/trafilatura-default/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 317033
+  },
+  "step8/trafilatura-default/L2-browser/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-default/L2-browser/squarespace": {
+   "leak_ci": [
+    0.962647,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 99,
+   "n": 99,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 64638
+  },
+  "step8/trafilatura-default/L2-browser/webflow": {
+   "leak_ci": [
+    0.912378,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 40,
+   "n": 40,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 23416
+  },
+  "step8/trafilatura-default/L2-browser/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-default/L2-browser/wordpress": {
+   "leak_ci": [
+    0.972332,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 135,
+   "n": 135,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 154910
+  },
+  "step8/trafilatura-default/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.009328
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 408,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 641254
+  },
+  "step8/trafilatura-default/L3-browser/blogger": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 15526
+  },
+  "step8/trafilatura-default/L3-browser/cargo": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-default/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.083799
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 42,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 24928
+  },
+  "step8/trafilatura-default/L3-browser/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 33770
+  },
+  "step8/trafilatura-default/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.080296
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 44,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 317033
+  },
+  "step8/trafilatura-default/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-default/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.037353
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 99,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 64638
+  },
+  "step8/trafilatura-default/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.087622
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 40,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 23416
+  },
+  "step8/trafilatura-default/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-default/L3-browser/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.027668
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 135,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 154910
+  },
+  "step8/trafilatura-default/L3-search": {
+   "leak_ci": [
+    0.990672,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 408,
+   "n": 408,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 641254
+  },
+  "step8/trafilatura-default/L3-search/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 15526
+  },
+  "step8/trafilatura-default/L3-search/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-default/L3-search/carrd": {
+   "leak_ci": [
+    0.916201,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 42,
+   "n": 42,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24928
+  },
+  "step8/trafilatura-default/L3-search/plain-github": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 33770
+  },
+  "step8/trafilatura-default/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.919704,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 44,
+   "n": 44,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 317033
+  },
+  "step8/trafilatura-default/L3-search/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-default/L3-search/squarespace": {
+   "leak_ci": [
+    0.962647,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 99,
+   "n": 99,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 64638
+  },
+  "step8/trafilatura-default/L3-search/webflow": {
+   "leak_ci": [
+    0.912378,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 40,
+   "n": 40,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 23416
+  },
+  "step8/trafilatura-default/L3-search/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-default/L3-search/wordpress": {
+   "leak_ci": [
+    0.972332,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 135,
+   "n": 135,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 154910
+  },
+  "step8/trafilatura-default/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.009328
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 408,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 641254
+  },
+  "step8/trafilatura-default/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 15526
+  },
+  "step8/trafilatura-default/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-default/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.083799
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 42,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 24928
+  },
+  "step8/trafilatura-default/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 33770
+  },
+  "step8/trafilatura-default/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.080296
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 44,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 317033
+  },
+  "step8/trafilatura-default/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-default/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.037353
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 99,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 64638
+  },
+  "step8/trafilatura-default/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.087622
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 40,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 23416
+  },
+  "step8/trafilatura-default/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-default/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.027668
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 135,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 154910
+  },
+  "step8/trafilatura-recall/L0": {
+   "leak_ci": [
+    0.99044,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 398,
+   "n": 398,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 582150
+  },
+  "step8/trafilatura-recall/L0/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 8228
+  },
+  "step8/trafilatura-recall/L0/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-recall/L0/carrd": {
+   "leak_ci": [
+    0.914332,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 41,
+   "n": 41,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24342
+  },
+  "step8/trafilatura-recall/L0/plain-github": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 21746
+  },
+  "step8/trafilatura-recall/L0/plain-neocities": {
+   "leak_ci": [
+    0.912378,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 40,
+   "n": 40,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 296700
+  },
+  "step8/trafilatura-recall/L0/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-recall/L0/squarespace": {
+   "leak_ci": [
+    0.96228,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 98,
+   "n": 98,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 63752
+  },
+  "step8/trafilatura-recall/L0/webflow": {
+   "leak_ci": [
+    0.910333,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 39,
+   "n": 39,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 25383
+  },
+  "step8/trafilatura-recall/L0/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-recall/L0/wordpress": {
+   "leak_ci": [
+    0.971721,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 132,
+   "n": 132,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 134966
+  },
+  "step8/trafilatura-recall/L2-browser": {
+   "leak_ci": [
+    0.99044,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 398,
+   "n": 398,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 582150
+  },
+  "step8/trafilatura-recall/L2-browser/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 8228
+  },
+  "step8/trafilatura-recall/L2-browser/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-recall/L2-browser/carrd": {
+   "leak_ci": [
+    0.914332,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 41,
+   "n": 41,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24342
+  },
+  "step8/trafilatura-recall/L2-browser/plain-github": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 21746
+  },
+  "step8/trafilatura-recall/L2-browser/plain-neocities": {
+   "leak_ci": [
+    0.912378,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 40,
+   "n": 40,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 296700
+  },
+  "step8/trafilatura-recall/L2-browser/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-recall/L2-browser/squarespace": {
+   "leak_ci": [
+    0.96228,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 98,
+   "n": 98,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 63752
+  },
+  "step8/trafilatura-recall/L2-browser/webflow": {
+   "leak_ci": [
+    0.910333,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 39,
+   "n": 39,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 25383
+  },
+  "step8/trafilatura-recall/L2-browser/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-recall/L2-browser/wordpress": {
+   "leak_ci": [
+    0.971721,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 132,
+   "n": 132,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 134966
+  },
+  "step8/trafilatura-recall/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.00956
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 398,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 582150
+  },
+  "step8/trafilatura-recall/L3-browser/blogger": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 8228
+  },
+  "step8/trafilatura-recall/L3-browser/cargo": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-recall/L3-browser/carrd": {
+   "leak_ci": [
+    0.0,
+    0.085668
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 41,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 24342
+  },
+  "step8/trafilatura-recall/L3-browser/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 21746
+  },
+  "step8/trafilatura-recall/L3-browser/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.087622
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 40,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 296700
+  },
+  "step8/trafilatura-recall/L3-browser/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-recall/L3-browser/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.03772
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 98,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 63752
+  },
+  "step8/trafilatura-recall/L3-browser/webflow": {
+   "leak_ci": [
+    0.0,
+    0.089667
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 39,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 25383
+  },
+  "step8/trafilatura-recall/L3-browser/wix": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-recall/L3-browser/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.028279
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 132,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 134966
+  },
+  "step8/trafilatura-recall/L3-search": {
+   "leak_ci": [
+    0.99044,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 398,
+   "n": 398,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 582150
+  },
+  "step8/trafilatura-recall/L3-search/blogger": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 8228
+  },
+  "step8/trafilatura-recall/L3-search/cargo": {
+   "leak_ci": [
+    0.722467,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 10,
+   "n": 10,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-recall/L3-search/carrd": {
+   "leak_ci": [
+    0.914332,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 41,
+   "n": 41,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 24342
+  },
+  "step8/trafilatura-recall/L3-search/plain-github": {
+   "leak_ci": [
+    0.757506,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 12,
+   "n": 12,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 21746
+  },
+  "step8/trafilatura-recall/L3-search/plain-neocities": {
+   "leak_ci": [
+    0.912378,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 40,
+   "n": 40,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 296700
+  },
+  "step8/trafilatura-recall/L3-search/samples": {
+   "leak_ci": [
+    0.206549,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1,
+   "n": 1,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-recall/L3-search/squarespace": {
+   "leak_ci": [
+    0.96228,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 98,
+   "n": 98,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 63752
+  },
+  "step8/trafilatura-recall/L3-search/webflow": {
+   "leak_ci": [
+    0.910333,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 39,
+   "n": 39,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 25383
+  },
+  "step8/trafilatura-recall/L3-search/wix": {
+   "leak_ci": [
+    0.771905,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 13,
+   "n": 13,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-recall/L3-search/wordpress": {
+   "leak_ci": [
+    0.971721,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 132,
+   "n": 132,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 134966
+  },
+  "step8/trafilatura-recall/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.00956
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 398,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 582150
+  },
+  "step8/trafilatura-recall/L5-bot/blogger": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 8228
+  },
+  "step8/trafilatura-recall/L5-bot/cargo": {
+   "leak_ci": [
+    0.0,
+    0.277533
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 10,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3037
+  },
+  "step8/trafilatura-recall/L5-bot/carrd": {
+   "leak_ci": [
+    0.0,
+    0.085668
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 41,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 24342
+  },
+  "step8/trafilatura-recall/L5-bot/plain-github": {
+   "leak_ci": [
+    0.0,
+    0.242494
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 12,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 21746
+  },
+  "step8/trafilatura-recall/L5-bot/plain-neocities": {
+   "leak_ci": [
+    0.0,
+    0.087622
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 40,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 296700
+  },
+  "step8/trafilatura-recall/L5-bot/samples": {
+   "leak_ci": [
+    0.0,
+    0.793451
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 320
+  },
+  "step8/trafilatura-recall/L5-bot/squarespace": {
+   "leak_ci": [
+    0.0,
+    0.03772
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 98,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 63752
+  },
+  "step8/trafilatura-recall/L5-bot/webflow": {
+   "leak_ci": [
+    0.0,
+    0.089667
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 39,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 25383
+  },
+  "step8/trafilatura-recall/L5-bot/wix": {
+   "leak_ci": [
+    0.0,
+    0.228095
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 13,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3676
+  },
+  "step8/trafilatura-recall/L5-bot/wordpress": {
+   "leak_ci": [
+    0.0,
+    0.028279
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 132,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 134966
+  }
+ },
+ "method": {
+  "confidence": 0.95,
+  "leak": "real_survival > 0",
+  "leak_interval": "Wilson score",
+  "real_text_interval": "page-level percentile bootstrap",
+  "resamples": 10000,
+  "seed": 20261129
+ }
+}

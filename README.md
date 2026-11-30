@@ -1,69 +1,81 @@
 # pissoffAI lab
 
-What reaches AI training data from creators' websites. Methodology and dataset, version 1.0.0 (29 November 2026).
+What reaches AI training data from creators' websites. Methodology and dataset, version 1.1.0 (30 November 2026).
 By Justice McCracken, pissoffAI. Contact: hello@pissoffai.com.
+
+## Results first
+
+At pissoffAI's level 3, for a scraper that pretends to be a normal browser, with the current engine (step 8), on 3,641
+real artist, photography and writing pages from two Common Crawl snapshots:
+
+- **The five tool chains the engine targets together** (FineWeb, DCLM-style, C4, Nemotron-CC-style and the "reader
+  mode" tool AI apps use) let through 0.02% of the pages' real words.
+- **FineWeb, C4 and a Nemotron-style setup:** no page leaked any of its own words (0 of 1,732, 0 of 2,450 and 0 of
+  1,914 pages). With 95% confidence, the true leak rate for pages like these is at most 0.22%, 0.16% and 0.20%.
+- **trafilatura at its default settings and set to keep more text** (then the FineWeb filters): 0 of 1,805 and 0 of
+  1,774 pages.
+- **A DCLM-style setup:** 2 of 1,793 pages leaked, 0.08% of the words.
+- **The reader tool:** 8 of 3,507 pages leaked, 0.003% of the words (7 are Cargo pages with almost no text, where the
+  tool falls back to the page title).
+- **Before our fixes** (our engine on 26 November 2026, first batch), the same test let real words through on 72 of 402
+  pages with FineWeb and 285 of 592 pages with C4. We published that, found why, and fixed it. A second batch of pages
+  then found 18 more leaks on unusual layouts; engine step 8 fixed 16 of them.
+- **What we can't beat:** tool chains with no quality filter (Pile-CC style, plain HTML to markdown) still get about
+  99.9% and 99.8% of the words, and scrapers that run a real browser see what people see.
+
+The full table, with sample sizes and 95% confidence intervals (generated from `data/v1.1/` by
+`python lab/reproduce.py write`, checked by `python lab/reproduce.py verify`):
+
+<!-- stats:v1.1-combined -->
+Level 3, scraper posing as a browser, engine step 8, both corpora: 3,641 pages (999 from CC-MAIN-2026-43 and
+2,642 from CC-MAIN-2026-47, one per site). n = pages where the pipeline keeps some text from the unprotected page.
+Pages leaking = pages where any of that real text still reaches training (95% Wilson interval). Real text reaching
+training is weighted by words (95% page-level bootstrap, 10,000 resamples, seed 20261129).
+
+| Pipeline | n | Pages leaking, both corpora | Real text reaching training, both corpora | Corpus 1 (999 pages) | Corpus 2 (2,642 pages) |
+|---|---|---|---|---|---|
+| FineWeb | 1732 | 0 of 1732 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 402, 0.00% | 0 of 1330, 0.00% |
+| DCLM-style | 1793 | 2 of 1793 = 0.1% (0.0%-0.4%) | 0.08% (0.00%-0.25%) | 1 of 436, 0.29% | 1 of 1357, 0.00% |
+| C4 | 2450 | 0 of 2450 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 592, 0.00% | 0 of 1858, 0.00% |
+| Nemotron-CC-style | 1914 | 0 of 1914 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 481, 0.00% | 0 of 1433, 0.00% |
+| HTML to markdown + FineWeb filters | 378 | 0 of 378 (at most 1.0%) | 0.00% (no spread: every page 0.00%) | 0 of 89, 0.00% | 0 of 289, 0.00% |
+| Reader, no filters | 3507 | 8 of 3507 = 0.2% (0.1%-0.4%) | 0.00% (0.00%-0.01%) | 7 of 947, 0.01% | 1 of 2560, 0.00% |
+| Pile-CC-style, no filters | 2732 | 2732 of 2732 (at least 99.9%) | 99.94% (99.92%-99.95%) | 664 of 664, 99.94% | 2068 of 2068, 99.94% |
+| HTML to markdown, no filters | 3629 | 3622 of 3629 = 99.8% (99.6%-99.9%) | 99.81% (99.78%-99.83%) | 991 of 996, 99.76% | 2631 of 2633, 99.82% |
+| trafilatura default + FineWeb filters | 1805 | 0 of 1805 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 408, 0.00% | 0 of 1397, 0.00% |
+| trafilatura favor_recall + FineWeb filters | 1774 | 0 of 1774 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 398, 0.00% | 0 of 1376, 0.00% |
+
+The five pipelines the engine targets that keep less than everything (FineWeb, DCLM-style, C4, Nemotron-CC-style, Reader) together: 0.017% of real words reach training (0.000%-0.053%; 2,474 of 14,155,672 reference words, 10 of 3549 pages).
+
+Level 5, unverified bot, engine step 8, both corpora: 0 pages leaking across the 10 pipelines (n = 378 to 3629 per pipeline).
+<!-- /stats:v1.1-combined -->
+
+Limits, in short: public open-source tools only (AI companies do not publish their own pipelines, and we did not test
+them), some recipe parts not run (model-based quality classifiers, C4's corpus-wide dedup), no model trained, two
+crawls, English pages, creators' sites only. Engine step 8 was written after the second batch showed its leaks, so that
+batch on step 8 is not a fresh test. Everything is in [METHODOLOGY.md](METHODOLOGY.md).
 
 ## In plain words
 
 Before an AI model learns from the web, its builders run every page through free tools that pull out the main text and
-throw away anything that looks like junk. We took 999 real artist, photography and writing pages from Common Crawl (the
-public copy of the web most AI text collections start from), ran each one through open-source copies of eight of those
-tool chains, and measured how much of each page's own words still reached the text a builder would train on: first as
-the page is, then as pissoffAI serves it to different visitors.
-
-What we found, at pissoffAI's level 3, for a scraper that pretends to be a normal browser:
-
-- **FineWeb, C4 and a Nemotron-style setup:** no page leaked any of its own words (0 of 402, 0 of 592 and 0 of 481
-  pages). With 95% confidence, the true leak rate for pages like these is at most 0.9%, 0.6% and 0.8%.
-- **A DCLM-style setup:** 1 page of 436 leaked, 0.29% of the words.
-- **The "reader mode" tool AI apps use:** 7 of 947 pages leaked a little, 0.01% of the words.
-- **Before our fixes** (our engine on 26 November 2026), the same test let real words through on 72 of 402 pages with
-  FineWeb and 285 of 592 pages with C4. We published that, found why, and fixed it.
-- **What we can't beat:** tool chains with no quality filter (Pile-CC style, plain HTML to markdown) still got real words
-  from 664 of 664 and 991 of 996 pages, and scrapers that run a real browser see what people see.
-- **People see no change:** in a browser with page scripts off, the visible text was identical on all 227 sampled pages
-  that rendered, at every level.
-
-The full table, with sample sizes and 95% confidence intervals:
-
-<!-- stats:headline -->
-Level 3, scraper posing as a browser. n = pages where the pipeline keeps some text from the unprotected page.
-Pages leaking = pages where any of that real text still reaches training, with a 95% Wilson interval. Real text
-reaching training is weighted by words, with a 95% page-level bootstrap interval (10,000 resamples, seed 20261129).
-When no page leaks, the bootstrap has no spread and the Wilson bound is the honest upper limit.
-
-| Pipeline | n | Pages leaking, new engine | Real text reaching training, new engine | Pages leaking, old engine | Real text reaching training, old engine |
-|---|---|---|---|---|---|
-| FineWeb | 402 | 0 of 402 (at most 0.9%) | 0.00% (no spread: every page 0.00%) | 72 of 402 = 17.9% (14.5%-22.0%) | 15.68% (8.79%-25.56%) |
-| DCLM-style | 436 | 1 of 436 = 0.2% (0.0%-1.3%) | 0.29% (0.00%-1.01%) | 50 of 436 = 11.5% (8.8%-14.8%) | 5.17% (3.08%-8.14%) |
-| C4 | 592 | 0 of 592 (at most 0.6%) | 0.00% (no spread: every page 0.00%) | 285 of 592 = 48.1% (44.1%-52.2%) | 54.55% (38.63%-67.34%) |
-| Nemotron-CC-style | 481 | 0 of 481 (at most 0.8%) | 0.00% (no spread: every page 0.00%) | 479 of 481 = 99.6% (98.5%-99.9%) | 99.32% (97.64%-99.99%) |
-| HTML to markdown + FineWeb filters | 89 | 0 of 89 (at most 4.1%) | 0.00% (no spread: every page 0.00%) | 0 of 89 (at most 4.1%) | 0.00% (no spread: every page 0.00%) |
-| Reader, no filters | 947 | 7 of 947 = 0.7% (0.4%-1.5%) | 0.01% (0.00%-0.04%) | 40 of 947 = 4.2% (3.1%-5.7%) | 4.73% (1.99%-8.60%) |
-| Pile-CC-style, no filters | 664 | 664 of 664 (at least 99.4%) | 99.94% (99.92%-99.96%) | 664 of 664 (at least 99.4%) | 99.97% (99.95%-99.99%) |
-| HTML to markdown, no filters | 996 | 991 of 996 = 99.5% (98.8%-99.8%) | 99.77% (99.72%-99.80%) | 991 of 996 = 99.5% (98.8%-99.8%) | 99.89% (99.86%-99.91%) |
-| trafilatura default + FineWeb filters | 408 | 0 of 408 (at most 0.9%) | 0.00% (no spread: every page 0.00%) | not run | not run |
-| trafilatura favor_recall + FineWeb filters | 398 | 0 of 398 (at most 1.0%) | 0.00% (no spread: every page 0.00%) | not run | not run |
-
-Level 5, unverified bot, new engine: 0 pages leaking across the 8 pipelines (n = 89 to 996 per pipeline).
-<!-- /stats:headline -->
-
-Limits, in short: public open-source tools only (AI companies do not publish their own pipelines, and we did not test
-them), some recipe parts not run (model-based quality classifiers, C4's corpus-wide dedup), no model trained, one crawl,
-English pages, creators' sites only. Everything is in [METHODOLOGY.md](METHODOLOGY.md).
+throw away anything that looks like junk. We took real artist, photography and writing pages from Common Crawl (the
+public copy of the web most AI text collections start from): 999 from the October 2026 crawl and 2,642 from the
+November 2026 crawl, one page per site. We ran each one through open-source copies of ten of those tool chains and
+measured how much of each page's own words still reached the text a builder would train on: first as the page is, then
+as pissoffAI serves it to different visitors.
 
 ## How to cite
 
-McCracken, J. (2026). *pissoffAI lab: What reaches AI training data from creators' websites* (Version 1.0.0)
+McCracken, J. (2026). *pissoffAI lab: What reaches AI training data from creators' websites* (Version 1.1.0)
 [Methodology and dataset]. pissoffAI. https://pissoffai.com/research
 
 ```bibtex
-@misc{pissoffai_lab_2026,
+@misc{mccracken2026pissoffailab,
   author       = {McCracken, Justice},
   title        = {pissoffAI lab: What reaches AI training data from creators' websites},
   year         = {2026},
   month        = nov,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {pissoffAI},
   howpublished = {Methodology and dataset},
   url          = {https://pissoffai.com/research},
@@ -72,7 +84,14 @@ McCracken, J. (2026). *pissoffAI lab: What reaches AI training data from creator
 ```
 
 DOI coming soon (Zenodo). `CITATION.cff` has the same details for GitHub's "Cite this repository" button. Please cite the
-version you used.
+version you used: 1.0.0 for the first 999-page results with engine step 7, 1.1.0 for both batches with step 8.
+
+## Version history
+
+| Version | Date | What changed |
+|---|---|---|
+| 1.1.0 | 2026-11-30 | Adds a second corpus (CC-MAIN-2026-47, 2,642 pages, one per site) and engine step 8 (structure-aware insertion points). Both corpora re-run on step 8 (`data/v1.1/`); the second corpus also with step 7. Intervals for each corpus and both together. No 1.0.0 number changed. |
+| 1.0.0 | 2026-11-29 | First versioned release: 999 pages (CC-MAIN-2026-43), engine step 7, sample sizes and 95% confidence intervals, dataset, one-command check. |
 
 ## How to reproduce
 
@@ -82,11 +101,12 @@ Check every published number from the dataset alone. Needs only Python 3.9 or la
 python lab/reproduce.py verify
 ```
 
-It recomputes every cell of the results files in `lab/`, the tables and figures in `lab/README.md` and the
-confidence intervals above and in `METHODOLOGY.md` from `data/*.csv`, and exits with an error if any differs.
+It recomputes every cell of the results files in `lab/`, the tables and figures in `lab/README.md` and the blocks above
+and in `METHODOLOGY.md` from `data/*.csv` (version 1.0.0) and `data/v1.1/*/*.csv` (version 1.1.0), and exits with an
+error if any differs.
 
-Rebuild from the pages themselves (needs the pinned Python packages listed in METHODOLOGY.md section 7, Node.js 23 or
-later and `engine/hostile.ts`):
+Rebuild the first corpus from the pages themselves (needs the pinned Python packages listed in METHODOLOGY.md section
+7, Node.js 23 or later and `engine/hostile.ts`):
 
 ```
 python lab/reproduce.py full --limit 20     # the first 20 pages, a few minutes
@@ -95,25 +115,28 @@ python lab/reproduce.py full                # all 999 pages, about 10 minutes wi
 
 `full` re-fetches any missing page from Common Crawl by its address in `lab/corpus/manifest.jsonl` and checks its
 SHA-256, renders what each visitor receives, runs the pipelines, then writes the report, statistics and dataset into
-`build/` and compares them with `data/`. Settings: `PA_CORPUS` (where the page HTML goes, default
-`D:/tmp/pissoffai-lab/corpus`), `PA_LID` (path to fastText `lid.176.bin`), `PA_SAMPLES` (saved copies of the five
-Wikipedia sample pages, which cannot be fetched again byte for byte).
+`build/` and compares them with `data/v1.1/corpus-1/` (engine step 8; `--against 1.0` with the step-7 engine compares
+with `data/`). The second corpus is rebuilt with `lab/corpus/refetch.py --manifest lab/corpus-2/manifest.jsonl` and the
+steps in `lab/README.md`. Settings: `PA_CORPUS` (where the page HTML goes, default `D:/tmp/pissoffai-lab/corpus`),
+`PA_LID` (path to fastText `lid.176.bin`), `PA_SAMPLES` (saved copies of the five Wikipedia sample pages, which cannot be
+fetched again byte for byte).
 
 ## What is here
 
 | Path | What |
 |---|---|
 | `METHODOLOGY.md` | how pages were picked, exact tools and versions, metric definitions, statistics, limits, version history |
-| `data/` | the dataset (CSV, CC BY 4.0) and its datasheet: `pages.csv`, `results.csv`, `weights.csv`, `render.csv` |
-| `lab/README.md` | the lab notes: full results, engine changelog, image studies (the image studies are not part of this dataset) |
-| `lab/reproduce.py` | `verify` and `full` |
+| `data/` | version 1.0.0 dataset (CSV, CC BY 4.0) and the datasheet: `pages.csv`, `results.csv`, `weights.csv`, `render.csv` |
+| `data/v1.1/corpus-1/`, `data/v1.1/corpus-2/` | version 1.1.0: both corpora with engine step 8, the second also with step 7 |
+| `lab/README.md` | the lab notes: full results, where the leaks came from, engine changelog, image studies (not part of this dataset) |
+| `lab/reproduce.py` | `verify`, `full` and `write` |
 | `lab/bench/` | the pipelines, benchmark, report, statistics, weight and render checks |
-| `lab/corpus/` | how the corpus was sampled, the page list (`manifest.jsonl`) and `refetch.py` |
+| `lab/corpus/`, `lab/corpus-2/` | how each corpus was sampled, the page lists (`manifest.jsonl`) and `refetch.py` |
 | `lab/results-*.json` | the published results files |
-| `engine/hostile.ts` | pissoffAI's protection engine at the measured version (only `full` needs it); `shared/bots.json` is the robot list it reads |
+| `engine/hostile.ts` | pissoffAI's protection engine at the measured version, step 8 (only `full` needs it); `shared/bots.json` is the robot list it reads |
 
 No page HTML and no extracted text are in this repository. The pages belong to their authors and can be fetched from
-Common Crawl under its terms of use.
+Common Crawl under its terms of use. To have a page removed from the lists, write to hello@pissoffai.com.
 
 ## Licence
 

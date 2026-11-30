@@ -1,0 +1,47 @@
+{
+ "L1-browser": {
+  "median_gzip_bytes_added": 57,
+  "p90_gzip_bytes_added": 69,
+  "median_bytes_added": 133,
+  "p90_bytes_added": 133,
+  "median_pct_of_html": 0.1,
+  "median_ms": 0.279,
+  "p99_ms": 4.77
+ },
+ "L2-browser": {
+  "median_gzip_bytes_added": 140,
+  "p90_gzip_bytes_added": 160,
+  "median_bytes_added": 269,
+  "p90_bytes_added": 269,
+  "median_pct_of_html": 0.21,
+  "median_ms": 0.27,
+  "p99_ms": 4.93
+ },
+ "L3-browser": {
+  "median_gzip_bytes_added": 590,
+  "p90_gzip_bytes_added": 879,
+  "median_bytes_added": 4787,
+  "p90_bytes_added": 25042,
+  "median_pct_of_html": 5.58,
+  "median_ms": 0.505,
+  "p99_ms": 8.94
+ },
+ "L3-search": {
+  "median_gzip_bytes_added": 57,
+  "p90_gzip_bytes_added": 69,
+  "median_bytes_added": 133,
+  "p90_bytes_added": 133,
+  "median_pct_of_html": 0.1,
+  "median_ms": 0.274,
+  "p99_ms": 4.72
+ },
+ "L5-bot": {
+  "median_gzip_bytes_added": -24270,
+  "p90_gzip_bytes_added": -4935,
+  "median_bytes_added": -124173,
+  "p90_bytes_added": -17941,
+  "median_pct_of_html": -98.02,
+  "median_ms": 0.003,
+  "p99_ms": 0.01
+ }
+}

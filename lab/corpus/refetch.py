@@ -8,7 +8,8 @@
 
 The SHA-256 is of the page as decoded text, saved as UTF-8 (the way the collectors stored it), not of the raw bytes.
 
-Usage: python lab/corpus/refetch.py [--check] [--limit N]     (writes to PA_CORPUS/html and PA_CORPUS/manifest.jsonl)
+Usage: python lab/corpus/refetch.py [--check] [--limit N] [--manifest lab/corpus-2/manifest.jsonl]
+       (writes to PA_CORPUS/html and PA_CORPUS/manifest.jsonl; for corpus 2 set PA_CORPUS=D:/tmp/pissoffai-lab/corpus-2)
 """
 
 import argparse
@@ -58,9 +59,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="only report which pages are missing or wrong")
     ap.add_argument("--limit", type=int, default=0, help="fetch at most N missing pages")
+    ap.add_argument("--manifest", default=os.path.join(HERE, "manifest.jsonl"), help="page list (default: corpus 1)")
     a = ap.parse_args()
     os.makedirs(os.path.join(OUT, "html"), exist_ok=True)
-    rows = [json.loads(l) for l in open(os.path.join(HERE, "manifest.jsonl"), encoding="utf-8") if l.strip()]
+    rows = [json.loads(l) for l in open(a.manifest, encoding="utf-8") if l.strip()]
     ok, missing, fetched, failed = 0, [], 0, []
     for m in rows:
         p = os.path.join(OUT, "html", m["id"] + ".html")
@@ -80,7 +82,7 @@ def main():
                 fh.write(html)
             fetched += 1
         print(f"fetched {fetched}, failed {len(failed)}")
-        shutil.copyfile(os.path.join(HERE, "manifest.jsonl"), os.path.join(OUT, "manifest.jsonl"))
+        shutil.copyfile(a.manifest, os.path.join(OUT, "manifest.jsonl"))
     sys.exit(1 if (failed or (a.check and missing)) else 0)
 
 

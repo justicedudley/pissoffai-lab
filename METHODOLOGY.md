@@ -1,30 +1,39 @@
 # pissoffAI lab: methodology
 
-**Version 1.0.0, 29 November 2026.** Author: Justice McCracken, pissoffAI. Contact: hello@pissoffai.com.
+**Version 1.1.0, 30 November 2026.** Author: Justice McCracken, pissoffAI. Contact: hello@pissoffai.com.
 This document is versioned with semantic versioning (see the version history at the end). Cite the version you used.
+Version 1.1.0 adds a second corpus (2,642 pages from a newer crawl, one page per site) and engine step 8, and re-runs
+both corpora on step 8. Everything version 1.0.0 published is kept and still checked.
 
 ## In plain words
 
 Before an AI model learns from the web, its builders run every page through free tools that pull out the main text and
-throw away anything that looks like junk. We took 999 real artist, photography and writing pages from Common Crawl (the
-public copy of the web most AI text collections start from), ran each one through open-source copies of eight of those
-tool chains, and measured how much of each page's own words still reached the text a builder would train on: first as
-the page is, then as pissoffAI serves it to different kinds of visitor.
+throw away anything that looks like junk. We took 3,641 real artist, photography and writing pages from two Common Crawl
+snapshots (the public copy of the web most AI text collections start from): 999 from October 2026 and 2,642 from
+November 2026, one page per site. We ran each one through open-source copies of ten of those tool chains and measured how
+much of each page's own words still reached the text a builder would train on: first as the page is, then as pissoffAI
+serves it to different kinds of visitor.
 
-With our current engine at level 3, for a scraper that pretends to be a normal browser, no page leaked any of its own
-words through four of the filtered tool chains, one page leaked through a fifth, and seven of 947 pages leaked a little
-through the "reader mode" tool. Two kinds of tool chain still get almost all the words, and nothing hidden in a page can
-stop them: ones with no quality filter, and scrapers that run a real browser. All numbers below come with how many pages
-they rest on and a 95% confidence interval, and every one of them can be recomputed with one command.
+With the current engine (step 8) at level 3, for a scraper that pretends to be a normal browser, the five tool chains
+the engine targets (FineWeb, DCLM-style, C4, Nemotron-CC-style and the "reader mode" tool) let through 0.02% of the
+pages' real words. FineWeb, C4 and Nemotron-CC-style let real words through on none of the pages they could use (0 of
+1,732, 0 of 2,450 and 0 of 1,914; with samples this size the true share is very likely under 0.25%), DCLM-style on 2
+of 1,793 and the reader tool on 8 of 3,507. Two kinds of tool chain still get almost all the words, and nothing hidden
+in a page can stop them: ones with no quality filter, and scrapers that run a real browser. All numbers below come with
+how many pages they rest on and a 95% confidence interval, and every one of them can be recomputed with one command.
 
-## What version 1.0.0 covers
+## What version 1.1.0 covers
 
 | Part | In the public dataset | Recomputed by `python lab/reproduce.py verify` |
 |---|---|---|
-| Corpus: 999 pages, where each one lives in Common Crawl, its SHA-256 | `data/pages.csv` | page, platform and genre counts |
-| Text benchmark: every page x engine x pipeline x visitor | `data/results.csv` | every cell of `lab/results-bench-main.json`, `lab/results-bench-new.json`, `lab/results-bench-trafilatura-settings.json`, the README tables, the confidence intervals |
-| Weight: bytes added and transform time per page and level | `data/weights.csv` | `lab/results-weights-new.json` and the README figures |
-| False harm: visible change in a browser, 229 sampled pages | `data/render.csv` | `lab/results-render-noscripts.json` summary and the README figures |
+| **1.0.0** Corpus 1: 999 pages, where each one lives in Common Crawl, its SHA-256 | `data/pages.csv` | page, platform and genre counts |
+| **1.0.0** Text benchmark, corpus 1, engines `old` and `new` (step 7): every page x engine x pipeline x visitor | `data/results.csv` | every cell of `lab/results-bench-main.json`, `lab/results-bench-new.json`, `lab/results-bench-trafilatura-settings.json`, the README tables, the confidence intervals |
+| **1.0.0** Weight and false harm, corpus 1, step 7 | `data/weights.csv`, `data/render.csv` | `lab/results-weights-new.json`, `lab/results-render-noscripts.json` and the README figures |
+| **1.1.0** Corpus 2: 2,642 pages, one per site | `data/v1.1/corpus-2/pages.csv` | page and platform counts against `lab/corpus-2/sampling.json`, the manifest's hashes, one page per host |
+| **1.1.0** Text benchmark, corpus 2, engines `step7` and `step8` | `data/v1.1/corpus-2/results.csv` | every cell of `lab/results-bench-2026-11.json` (step 7) and `lab/results-bench-v1.1-corpus-2.json` (step 8), `lab/results-stats-2026-11.json`, the README block |
+| **1.1.0** Text benchmark, corpus 1, engine `step8` | `data/v1.1/corpus-1/results.csv` (pages as in `data/pages.csv`) | every cell of `lab/results-bench-v1.1-corpus-1.json`, `lab/results-stats-v1.1-corpus-1.json`, the README block |
+| **1.1.0** Both corpora together, step 8 (the figures on pissoffai.com/lab) | the two files above | `lab/results-stats-v1.1-combined.json`, the both-corpora block below and in the README, the figures quoted in plain words |
+| **1.1.0** Weight and false harm, both corpora, each engine | `data/v1.1/*/weights.csv`, `data/v1.1/*/render.csv` | `lab/results-weights-*.json`, `lab/results-render-2026-11.json`, `lab/results-render-v1.1-corpus-*.json` |
 
 Not covered by this version: the image studies (Stamp, edge header, Shuffle), the browser Gate (`lab/gate/`), the
 original six-page study, the corpus-wide MinHash dedup figures (they need the extracted text, which we do not publish),
@@ -32,6 +41,8 @@ and the gain listed for each step in the engine changelog (those were measured o
 398 pages the corpus had at the time; only the totals line equals the published tables).
 
 ## 1. Corpus and sampling
+
+### Corpus 1 (version 1.0.0)
 
 - **Source.** Common Crawl crawl CC-MAIN-2026-43 (October 2026), read from the public WARC files on
   data.commoncrawl.org. No live website was fetched for the 993 Common Crawl pages.
@@ -59,6 +70,25 @@ and the gain listed for each step in the engine changelog (those were measured o
 - **Not representative of the web.** Platforms are not weighted by market share, Wix pages are rare in Common Crawl (53
   found), and Cargo, Blogger and GitHub Pages samples are small. Results describe this sample of creators' sites.
 
+### Corpus 2 (added in version 1.1.0)
+
+- **Source.** Common Crawl crawl CC-MAIN-2026-47 (November 2026, the newest main crawl on 29 November 2026), read from
+  the public files on data.commoncrawl.org. No live website was fetched.
+- **One page per site.** 2,642 English pages; no two share a host, and no host of corpus 1 is used. Same strict genre
+  rule (art 1,569, photography 486, writing 587). English = the index's language field contains `eng` (index route) and
+  fastText lid.176 gives English >= 0.65 on the visible text (both routes).
+- **Platforms** (target 400; Neocities and GitHub Pages capped at 150): WordPress 400, Squarespace 400, Wix 400, Webflow
+  400, Blogger 400, Carrd 327, Neocities 150, GitHub Pages 150, Cargo 15. Carrd stops at 327 because every `*.carrd.co`
+  host in the crawl's index was tried; Cargo stops at 15 because the index holds 102 `*.cargo.site` hosts and 17 scanned
+  WARC files added 11 custom-domain sites. WordPress comes entirely from the WARC scan (self-hosted sites), because
+  `*.wordpress.com` blocks Common Crawl's crawler.
+- **How pages were picked** (`lab/corpus-2/build.py`, seed 20261129): the index blocks are read from data.commoncrawl.org
+  directly; hosts in a fixed random order, up to 2 captures tried per host, the first that passes the rule kept; then a
+  scan of 17 WARC files in a fixed random order fills platforms still short. Every count is in
+  `lab/corpus-2/sampling.json`; `lab/corpus-2/manifest.jsonl` and `data/v1.1/corpus-2/pages.csv` list every page with
+  its WARC file, offset, length and SHA-256, and `lab/corpus/refetch.py --manifest lab/corpus-2/manifest.jsonl` rebuilds
+  the HTML byte for byte.
+
 ## 2. The engine and the visitors
 
 `lab/bench/variants.mjs` passes every page through the protection engine (`engine/hostile.ts`, function `transform`)
@@ -78,9 +108,16 @@ Two engines were measured on the same pages:
 
 - **Old engine**: commit `5036706398db3a22ca0b3e7bf8968e57f1e91422` (main on 26 November 2026, before the lab-driven
   fixes). Results: `lab/results-bench-main.json`, engine `old` in `data/results.csv`.
-- **New engine**: commit `151e5dd424f5eebc2d5d08cfb54c42d91f3a22d2` (26 November 2026). Results:
-  `lab/results-bench-new.json`, engine `new`. Later commits up to the date of this document change only code outside
-  `transform`; re-rendering all 999 pages with the engine at this version gives byte-identical files.
+- **New engine** (engine step 7): commit `151e5dd424f5eebc2d5d08cfb54c42d91f3a22d2` (26 November 2026). Results:
+  `lab/results-bench-new.json`, engine `new`. Later commits up to `6599d08` change only code outside `transform`;
+  re-rendering all 999 pages with the engine at those commits gives byte-identical files. Version 1.1.0 calls this engine
+  `step7` in `data/v1.1/corpus-2/`.
+- **Engine step 8** (added in 1.1.0): commit `e4889df0795d25a810160b0662c2a6c46797206f` (29 November 2026). Insertion
+  points come from a small HTML scanner instead of text search: it skips comments and raw-text elements, never places a
+  block inside `<noscript>`, `<template>`, a header, footer, nav, aside or link, follows the parser's end-tag rules, adds a
+  second decoy inside trafilatura's first-choice element when that comes earlier, and sizes the decoy to at least 1.5
+  lines per `<br>`. It fixes 16 of the 18 leaks corpus 2 found with step 7 (lab notes, "Where the leaks came from").
+  Results: `lab/results-bench-v1.1-corpus-1.json`, `lab/results-bench-v1.1-corpus-2.json`, engine `step8`.
 
 ## 3. Pipelines
 
@@ -134,8 +171,14 @@ apostrophes).
   scripts on, every flagged page was rendered 3 more times each way and a change counted only if no protected render
   matched any untouched render; that run could not separate our effect from pages that change themselves, and is not
   part of the headline.
-- **Weight** (`weights.py`): bytes added per page, the gzip bytes added (on every 4th page of the list, 250 pages) and
-  the time the transform took.
+- **Weight** (`weights.py`): bytes added per page, the gzip bytes added (on every 4th page of the list, 250 pages; on
+  corpus 2 every 13th, 204 pages) and the time the transform took.
+- **Version 1.1.0 render check** (`render_check.py --no-js`, same sampling rule and seed, 25 pages per platform, fewer
+  where a platform has fewer): run on both corpora with engine step 8, and on corpus 2 with step 7. A page whose renders
+  time out twice (Chrome restarted in between) is reported as an error and not scored; the machine was busy, so timed-out
+  pages were retried with a 90-second limit. Result with step 8: visible text identical on every page that rendered, at
+  every level (225 of 229 sampled pages in corpus 1, where 2 timed out and 2 were not rendered because the run was
+  stopped while paused for a game; 213 of 215 in corpus 2, 2 timed out).
 
 ## 5. Statistics
 
@@ -152,8 +195,16 @@ apostrophes).
   intervals are therefore identical on every machine and Python version.
 - **When nothing leaks**, every resample is 0, so the bootstrap interval has no spread. It says nothing about pages we did
   not test; read the Wilson bound on pages leaking instead.
-- The intervals describe sampling error for pages like the ones in this corpus. They do not cover the other limits below
-  (other pipelines, other kinds of site, a later engine).
+- **Both corpora together** (version 1.1.0): the same intervals over the 3,641 pages of both corpora (engine step 8),
+  computed from both results files at once. The two corpora were sampled differently (corpus 2 has one page per site and
+  more Wix, Webflow and Blogger), so the combined figures describe the two samples together, not the web. Each corpus
+  alone is shown next to them.
+- **Five pipelines combined.** The share of real words reaching training through FineWeb, DCLM-style, C4,
+  Nemotron-CC-style and Reader together: for each page, the words of every one of those pipelines' real text (pages a
+  pipeline keeps nothing from add nothing) and the part of them still reaching training, weighted by words, with the same
+  page-level bootstrap (a resampled page carries all its pipelines).
+- The intervals describe sampling error for pages like the ones in these corpora. They do not cover the other limits
+  below (other pipelines, other kinds of site, a later engine).
 
 <!-- stats:headline -->
 Level 3, scraper posing as a browser. n = pages where the pipeline keeps some text from the unprotected page.
@@ -181,11 +232,42 @@ How to read it: the old engine let real text through on 72 of 402 pages for Fine
 the interval says the true rate for pages like these is at most 0.9%. The Reader figure rounds to 0.0% in the README
 table, but 7 of 947 pages still leaked a little, which is why we report both measures.
 
+**Version 1.1.0, both corpora, engine step 8** (generated by `python lab/reproduce.py write`, checked by `verify`):
+
+<!-- stats:v1.1-combined -->
+Level 3, scraper posing as a browser, engine step 8, both corpora: 3,641 pages (999 from CC-MAIN-2026-43 and
+2,642 from CC-MAIN-2026-47, one per site). n = pages where the pipeline keeps some text from the unprotected page.
+Pages leaking = pages where any of that real text still reaches training (95% Wilson interval). Real text reaching
+training is weighted by words (95% page-level bootstrap, 10,000 resamples, seed 20261129).
+
+| Pipeline | n | Pages leaking, both corpora | Real text reaching training, both corpora | Corpus 1 (999 pages) | Corpus 2 (2,642 pages) |
+|---|---|---|---|---|---|
+| FineWeb | 1732 | 0 of 1732 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 402, 0.00% | 0 of 1330, 0.00% |
+| DCLM-style | 1793 | 2 of 1793 = 0.1% (0.0%-0.4%) | 0.08% (0.00%-0.25%) | 1 of 436, 0.29% | 1 of 1357, 0.00% |
+| C4 | 2450 | 0 of 2450 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 592, 0.00% | 0 of 1858, 0.00% |
+| Nemotron-CC-style | 1914 | 0 of 1914 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 481, 0.00% | 0 of 1433, 0.00% |
+| HTML to markdown + FineWeb filters | 378 | 0 of 378 (at most 1.0%) | 0.00% (no spread: every page 0.00%) | 0 of 89, 0.00% | 0 of 289, 0.00% |
+| Reader, no filters | 3507 | 8 of 3507 = 0.2% (0.1%-0.4%) | 0.00% (0.00%-0.01%) | 7 of 947, 0.01% | 1 of 2560, 0.00% |
+| Pile-CC-style, no filters | 2732 | 2732 of 2732 (at least 99.9%) | 99.94% (99.92%-99.95%) | 664 of 664, 99.94% | 2068 of 2068, 99.94% |
+| HTML to markdown, no filters | 3629 | 3622 of 3629 = 99.8% (99.6%-99.9%) | 99.81% (99.78%-99.83%) | 991 of 996, 99.76% | 2631 of 2633, 99.82% |
+| trafilatura default + FineWeb filters | 1805 | 0 of 1805 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 408, 0.00% | 0 of 1397, 0.00% |
+| trafilatura favor_recall + FineWeb filters | 1774 | 0 of 1774 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 398, 0.00% | 0 of 1376, 0.00% |
+
+The five pipelines the engine targets that keep less than everything (FineWeb, DCLM-style, C4, Nemotron-CC-style, Reader) together: 0.017% of real words reach training (0.000%-0.053%; 2,474 of 14,155,672 reference words, 10 of 3549 pages).
+
+Level 5, unverified bot, engine step 8, both corpora: 0 pages leaking across the 10 pipelines (n = 378 to 3629 per pipeline).
+<!-- /stats:v1.1-combined -->
+
+The 10 pages still leaking are explained in the lab notes ("Version 1.1"): DCLM-style keeps a region that holds no block
+on 2 WordPress pages (an Elementor post-content widget, and an author box in a `<header>`, where the engine never puts
+blocks); Reader returns the `<title>` of 7 Cargo pages with 2 to 13 words, and part of one GitHub Pages page.
+
 ## 6. Limits, stated plainly
 
 - **Pipelines we cannot beat.** A pipeline with no quality filter that keeps every paragraph (Pile-CC-style jusText,
-  raw HTML to markdown) gets the real text whenever it can see it. Our payload then makes up 41-52% of what it collects
-  from protected pages, which costs the collector but does not take the real words away.
+  raw HTML to markdown) gets the real text whenever it can see it: about 99.9% and 99.8% of the words on both corpora.
+  Our payload then makes up 37-52% of what it collects from protected pages, which costs the collector but does not take
+  the real words away.
 - **Scrapers that render pages in a real browser** see what people see, so they get the real text at levels 1-4. Level 2
   and up still turn away AI crawlers that give their name, and level 5 gives unverified bots only the decoy.
 - **Private pipelines are unknown.** We ran public, open-source tools only. AI companies do not publish their own
@@ -193,27 +275,31 @@ table, but 7 of 947 pages still leaked a little, which is why we report both mea
 - **Parts of public recipes were not run**: DCLM's, Pile-CC's and Nemotron's model-based quality classifiers and C4's
   corpus-wide sentence dedup.
 - **No model was trained.** We measure what text gets through the cleaning tools, not what a model would learn from it.
-- **One crawl, English only, creators' sites only**, not weighted by platform market share; small samples for Wix,
-  Cargo, Blogger and GitHub Pages.
+- **Two crawls, English only, creators' sites only**, not weighted by platform market share; small samples for Cargo
+  in both corpora (28 and 15 pages) and for Wix, Blogger and GitHub Pages in corpus 1. Engine step 8 was written after
+  corpus 2's leaks were found, so corpus 2's step-8 numbers are not a fresh out-of-sample test; the next new corpus is.
 - **The render check ran offline with page scripts off.** It shows what our markup and stylesheet change. Content that
   page scripts build, and scripts on a live site that look for `article`, `h1` or `.post-content`, are not covered.
-- **Results are for these engine versions.** A later engine needs a new run.
+- **Results are for these engine versions.** A later engine needs a new run. Version 1.1.0 keeps the 1.0.0 numbers
+  (engine step 7, corpus 1) unchanged and adds the step-8 runs next to them.
 
 ## 7. Reproducing
 
 ```
-python lab/reproduce.py verify      # standard library only; reads data/*.csv; about 2 minutes
+python lab/reproduce.py verify      # standard library only; reads data/*.csv and data/v1.1/*/*.csv; a few minutes
 python lab/reproduce.py full        # rebuild from the pages: needs the pinned packages, Node.js 23+ and engine/hostile.ts
 python lab/reproduce.py full --limit 20   # the same for the first 20 pages, a quick check
 ```
 
-`verify` recomputes every number listed in "What version 1.0.0 covers" from `data/*.csv` alone and compares it with the
-published results files, the tables and figures in `lab/README.md`, and the confidence-interval block above. It exits
-with an error on any mismatch.
+`verify` recomputes every number listed in "What version 1.1.0 covers" from `data/*.csv` and `data/v1.1/*/*.csv` alone
+and compares it with the published results files, the tables and figures in `lab/README.md`, and the blocks above. It
+exits with an error (status 1) on any mismatch.
 
 `full` rebuilds the corpus from Common Crawl where pages are missing (`lab/corpus/refetch.py`), renders every visitor
 variant with the engine, runs the pipelines, then the report, statistics and export, into `build/`, and compares the
-rebuilt rows with `data/results.csv` (every field except the machine-dependent timing). It does not rebuild the old
+rebuilt rows with `data/v1.1/corpus-1/results.csv` (engine step 8; every field except the machine-dependent timing;
+`--against 1.0` with the step-7 engine from commit `151e5dd` passed as `--engine` compares with `data/results.csv`). It
+does not rebuild corpus 2 (`lab/corpus-2/build.py`, then the same steps), the old
 engine's rows (check out commit `5036706` and pass `--engine`), the five Wikipedia sample pages (Wikipedia changes; the
 saved copies can be supplied through `PA_SAMPLES`), or the render check (needs Chrome:
 `python lab/bench/render_check.py <variants> out.json --per-platform 25 --no-js`).
@@ -237,16 +323,30 @@ MIT licence.
 
 ## 9. How to cite
 
-McCracken, J. (2026). *pissoffAI lab: what reaches AI training data from creators' websites* (Version 1.0.0)
+McCracken, J. (2026). *pissoffAI lab: what reaches AI training data from creators' websites* (Version 1.1.0)
 [Methodology and dataset]. pissoffAI. https://pissoffai.com/research
 
-DOI: coming soon (Zenodo).
+```
+@misc{mccracken2026pissoffailab,
+  author       = {McCracken, Justice},
+  title        = {pissoffAI lab: what reaches AI training data from creators' websites},
+  year         = {2026},
+  version      = {1.1.0},
+  publisher    = {pissoffAI},
+  howpublished = {Methodology and dataset},
+  url          = {https://pissoffai.com/research},
+  note         = {DOI coming soon (Zenodo)}
+}
+```
+
+DOI: coming soon (Zenodo). Cite version 1.0.0 only for the 999-page results with engine step 7.
 
 ## Version history
 
 | Version | Date | Changes |
 |---|---|---|
+| 1.1.0 | 2026-11-30 | Adds corpus 2 (CC-MAIN-2026-47, 2,642 pages, one per site) and engine step 8 (structure-aware insertion points); both corpora re-run on step 8 (`data/v1.1/`); corpus 2 also with step 7; intervals for each corpus and both together, and the five targeted pipelines combined; render check and weight for both corpora; `verify` covers 1.0.0 and 1.1.0. No 1.0.0 number changed. |
 | 1.0.0 | 2026-11-29 | First versioned release: 999-page text benchmark (engine runs of 26 November 2026), sample sizes and 95% confidence intervals for every headline number, public dataset (`data/`), one-command verification. |
 
 Earlier, unversioned lab notes (the six-page study of 20 November 2026 and the first 999-page results of 26 November
-2026) are kept in `lab/README.md`. Their numbers are unchanged in 1.0.0.
+2026) are kept in `lab/README.md`. Their numbers are unchanged in 1.0.0 and 1.1.0.

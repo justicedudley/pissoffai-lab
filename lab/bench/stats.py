@@ -72,12 +72,21 @@ def bootstrap(base, surv, key, b=RESAMPLES):
     return vals[math.ceil(0.025 * b) - 1], vals[math.ceil(0.975 * b) - 1]
 
 
-def load(path):
+def load(path, platform=None, engine=None):
+    """Cells keyed (engine, pipeline, visitor); with platform (page id -> platform) also (engine, pipeline, visitor, platform).
+    path may be a list of results.csv files (version 1.1: both corpora together); engine keeps only that engine's rows."""
     cells = defaultdict(list)
-    for r in csv.DictReader(open(path, encoding="utf-8", newline="")):
+    paths = path if isinstance(path, (list, tuple)) else [path]
+    rows = (r for f in paths for r in csv.DictReader(open(f, encoding="utf-8", newline="")))
+    for r in rows:
+        if engine and r["engine"] != engine:
+            continue
         if int(r["base_words"]) > 0:
             s = float(r["real_survival"]) if r["real_survival"] else 0.0
-            cells[(r["engine"], r["pipeline"], r["variant"])].append((int(r["base_words"]), s, r["page_id"]))
+            t = (int(r["base_words"]), s, r["page_id"])
+            cells[(r["engine"], r["pipeline"], r["variant"])].append(t)
+            if platform:
+                cells[(r["engine"], r["pipeline"], r["variant"], platform[r["page_id"]])].append(t)
     return cells
 
 
@@ -85,19 +94,19 @@ def r6(x):
     return None if x is None else round(x, 6)
 
 
-def compute(path):
-    cells = load(path)
+def compute(path, platform=None, engine=None):
+    cells = load(path, platform, engine)
     out = {"method": {"confidence": 0.95, "leak": "real_survival > 0", "leak_interval": "Wilson score",
                       "real_text_interval": "page-level percentile bootstrap", "resamples": RESAMPLES, "seed": SEED},
            "cells": {}}
-    for (eng, pipe, var), rows in sorted(cells.items()):
+    for key, rows in sorted(cells.items()):
         rows.sort(key=lambda t: t[2])
         base = [t[0] for t in rows]
         surv = [t[1] for t in rows]
         n, k = len(rows), sum(1 for s in surv if s > 0)
         lo, hi = wilson(k, n)
-        blo, bhi = bootstrap(base, surv, f"{eng}:{pipe}:{var}")
-        out["cells"][f"{eng}/{pipe}/{var}"] = {"n": n, "leaks": k, "leak_rate": r6(k / n), "leak_ci": [r6(lo), r6(hi)],
+        blo, bhi = bootstrap(base, surv, ":".join(key))
+        out["cells"]["/".join(key)] = {"n": n, "leaks": k, "leak_rate": r6(k / n), "leak_ci": [r6(lo), r6(hi)],
                                               "real_words": sum(base), "real_text": r6(weighted(base, surv)), "real_text_ci": [r6(blo), r6(bhi)]}
     return out
 
@@ -140,6 +149,113 @@ def markdown(st):
     return "\n".join(lines)
 
 
+def markdown_platforms(st, eng, platforms):
+    """The benchmark-2 block: one engine, level 3 headline for all ten pipelines, level 5, then pages leaking per platform."""
+    c = st["cells"]
+    pipes = PIPES + [p for p in EXTRA if f"{eng}/{p}/L3-browser" in c]
+    lines = ["Level 3, scraper posing as a browser, one page per site. n = pages where the pipeline keeps some text from the",
+             "unprotected page. Pages leaking = pages where any of that real text still reaches training (95% Wilson interval).",
+             "Real text reaching training is weighted by words (95% page-level bootstrap, 10,000 resamples, seed 20261129).", "",
+             "| Pipeline | n | Pages leaking | Real text reaching training |", "|---|---|---|---|"]
+    for p in pipes:
+        x = c[f"{eng}/{p}/L3-browser"]
+        lines.append(f"| {NAMES[p]} | {x['n']} | {leak_cell(x)} | {text_cell(x)} |")
+    lines.append("")
+    l5 = [c[f"{eng}/{p}/L5-bot"] for p in pipes]
+    lines.append(f"Level 5, unverified bot: {sum(x['leaks'] for x in l5)} pages leaking across the {len(pipes)} pipelines "
+                 f"(n = {min(x['n'] for x in l5)} to {max(x['n'] for x in l5)} per pipeline).")
+    lines += ["", "Level 3, scraper posing as a browser, by platform: pages leaking of n (real text reaching training, words).", "",
+              "| Platform | " + " | ".join(NAMES[p] for p in pipes) + " |", "|---|" + "---|" * len(pipes)]
+    for pl in platforms:
+        row = []
+        for p in pipes:
+            x = c.get(f"{eng}/{p}/L3-browser/{pl}")
+            row.append("" if not x else f"{x['leaks']}/{x['n']} ({pct(x['real_text'])})")
+        lines.append(f"| {pl} | " + " | ".join(row) + " |")
+    return "\n".join(lines)
+
+
+def markdown_compare(new, new_eng, old, old_eng, platforms, intro):
+    """Version 1.1 blocks: level 3 for every pipeline both runs have, engine after step 8 (new) next to the engine before
+    it (old, possibly from another results file), level 5 for the new engine, then pages leaking per platform (new)."""
+    c, o = new["cells"], old["cells"]
+    pipes = [p for p in PIPES + EXTRA if f"{new_eng}/{p}/L3-browser" in c and f"{old_eng}/{p}/L3-browser" in o]
+    lines = intro + ["n = pages where the pipeline keeps some text from the unprotected page. Pages leaking = pages where any",
+                     "of that real text still reaches training (95% Wilson interval). Real text reaching training is weighted by",
+                     "words (95% page-level bootstrap, 10,000 resamples, seed 20261129).", "",
+                     "| Pipeline | n | Pages leaking, engine step 8 | Real text reaching training, step 8 | Pages leaking, engine step 7 | Real text reaching training, step 7 |",
+                     "|---|---|---|---|---|---|"]
+    for p in pipes:
+        x, y = c[f"{new_eng}/{p}/L3-browser"], o[f"{old_eng}/{p}/L3-browser"]
+        n = str(x["n"]) if x["n"] == y["n"] else f"{x['n']} (step 7: {y['n']})"
+        lines.append(f"| {NAMES[p]} | {n} | {leak_cell(x)} | {text_cell(x)} | {leak_cell(y)} | {text_cell(y)} |")
+    lines.append("")
+    l5 = [c[f"{new_eng}/{p}/L5-bot"] for p in pipes]
+    lines.append(f"Level 5, unverified bot, engine step 8: {sum(x['leaks'] for x in l5)} pages leaking across the {len(pipes)} pipelines "
+                 f"(n = {min(x['n'] for x in l5)} to {max(x['n'] for x in l5)} per pipeline).")
+    lines += ["", "Engine step 8, level 3, scraper posing as a browser, by platform: pages leaking of n (real text reaching training, words).", "",
+              "| Platform | " + " | ".join(NAMES[p] for p in pipes) + " |", "|---|" + "---|" * len(pipes)]
+    for pl in platforms:
+        row = []
+        for p in pipes:
+            x = c.get(f"{new_eng}/{p}/L3-browser/{pl}")
+            row.append("" if not x else f"{x['leaks']}/{x['n']} ({pct(x['real_text'])})")
+        lines.append(f"| {pl} | " + " | ".join(row) + " |")
+    return "\n".join(lines)
+
+
+FIVE = ["fineweb", "dclm", "c4", "nemotron", "reader"]  # the pipelines the engine targets that keep less than everything
+
+
+def combined(path, engine, pipes=FIVE, variant="L3-browser"):
+    """Real text reaching training through several pipelines together: per page, the words of every pipeline's
+    reference (pages where a pipeline keeps nothing unprotected add nothing) and the words of them still reaching
+    training; the share is weighted by words, with the same page-level bootstrap (a page carries all its pipelines)."""
+    per = defaultdict(lambda: [0, 0.0])
+    paths = path if isinstance(path, (list, tuple)) else [path]
+    for f in paths:
+        for r in csv.DictReader(open(f, encoding="utf-8", newline="")):
+            if r["engine"] == engine and r["pipeline"] in pipes and r["variant"] == variant and int(r["base_words"]) > 0:
+                b = int(r["base_words"])
+                x = per[r["page_id"]]
+                x[0] += b
+                x[1] += b * (float(r["real_survival"]) if r["real_survival"] else 0.0)
+    ids = sorted(per)
+    base = [per[i][0] for i in ids]
+    surv = [per[i][1] / per[i][0] for i in ids]
+    lo, hi = bootstrap(base, surv, f"{engine}:combined:{','.join(pipes)}:{variant}")
+    return {"pipelines": list(pipes), "variant": variant, "pages": len(ids), "pages_leaking": sum(1 for s in surv if s > 0),
+            "real_words": sum(base), "real_words_reaching_training": r6(math.fsum(per[i][1] for i in ids)),
+            "real_text": r6(weighted(base, surv)), "real_text_ci": [r6(lo), r6(hi)]}
+
+
+def markdown_combined(both, c1, c2, eng, five):
+    """Version 1.1 headline: both corpora together (engine step 8), then each corpus alone, then the five targeted
+    pipelines combined and level 5."""
+    b, x1, x2 = both["cells"], c1["cells"], c2["cells"]
+    pipes = [p for p in PIPES + EXTRA if f"{eng}/{p}/L3-browser" in b]
+    lines = ["Level 3, scraper posing as a browser, engine step 8, both corpora: 3,641 pages (999 from CC-MAIN-2026-43 and",
+             "2,642 from CC-MAIN-2026-47, one per site). n = pages where the pipeline keeps some text from the unprotected page.",
+             "Pages leaking = pages where any of that real text still reaches training (95% Wilson interval). Real text reaching",
+             "training is weighted by words (95% page-level bootstrap, 10,000 resamples, seed 20261129).", "",
+             "| Pipeline | n | Pages leaking, both corpora | Real text reaching training, both corpora | Corpus 1 (999 pages) | Corpus 2 (2,642 pages) |",
+             "|---|---|---|---|---|---|"]
+    for p in pipes:
+        k = f"{eng}/{p}/L3-browser"
+        y1, y2 = x1[k], x2[k]
+        lines.append(f"| {NAMES[p]} | {b[k]['n']} | {leak_cell(b[k])} | {text_cell(b[k])} | "
+                     f"{y1['leaks']} of {y1['n']}, {pct(y1['real_text'])} | {y2['leaks']} of {y2['n']}, {pct(y2['real_text'])} |")
+    lines.append("")
+    lines.append(f"The five pipelines the engine targets that keep less than everything ({', '.join(NAMES[p].split(',')[0] for p in five['pipelines'])}) "
+                 f"together: {pct(five['real_text'], 3)} of real words reach training ({pct(five['real_text_ci'][0], 3)}-{pct(five['real_text_ci'][1], 3)}; "
+                 f"{five['real_words_reaching_training']:,.0f} of {five['real_words']:,} reference words, {five['pages_leaking']} of {five['pages']} pages).")
+    l5 = [b[f"{eng}/{p}/L5-bot"] for p in pipes]
+    lines.append("")
+    lines.append(f"Level 5, unverified bot, engine step 8, both corpora: {sum(x['leaks'] for x in l5)} pages leaking across the {len(pipes)} pipelines "
+                 f"(n = {min(x['n'] for x in l5)} to {max(x['n'] for x in l5)} per pipeline).")
+    return "\n".join(lines)
+
+
 def main():
     import argparse
 
@@ -147,7 +263,17 @@ def main():
     ap.add_argument("results", nargs="?", default=os.path.join(ROOT, "data", "results.csv"))
     ap.add_argument("--out", default=os.path.join(ROOT, "lab", "results-stats.json"))
     ap.add_argument("--markdown", action="store_true")
+    ap.add_argument("--pages", default="", help="pages.csv: also compute every cell per platform (benchmark 2)")
+    ap.add_argument("--engine", default="", help="with --pages: the engine label for the benchmark-2 markdown block")
     a = ap.parse_args()
+    if a.pages:
+        plat = {r["id"]: r["platform"] for r in csv.DictReader(open(a.pages, encoding="utf-8", newline=""))}
+        st = compute(a.results, plat)
+        with open(a.out, "w", encoding="utf-8", newline="\n") as fh:
+            json.dump(st, fh, indent=1, sort_keys=True)
+            fh.write("\n")
+        print(markdown_platforms(st, a.engine or "current", sorted(set(plat.values()))) if a.markdown else f"{len(st['cells'])} cells -> {a.out}")
+        return
     st = compute(a.results)
     with open(a.out, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(st, fh, indent=1, sort_keys=True)

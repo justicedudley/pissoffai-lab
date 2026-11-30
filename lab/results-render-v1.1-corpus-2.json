@@ -1,0 +1,6483 @@
+{
+ "generated": "2026-11-29T23:40:05Z",
+ "pages": 215,
+ "errors": 2,
+ "summary": {
+  "L1-browser": {
+   "text": {
+    "stable_pages": 213,
+    "identical": 213,
+    "differs": []
+   },
+   "ax": {
+    "stable_pages": 211,
+    "identical": 211,
+    "differs": []
+   },
+   "shot": {
+    "stable_pages": 205,
+    "identical": 203,
+    "differs": [
+     "plain-github-2d2d131bbf71",
+     "wix-08f267e05eb2"
+    ]
+   }
+  },
+  "L2-browser": {
+   "text": {
+    "stable_pages": 213,
+    "identical": 213,
+    "differs": []
+   },
+   "ax": {
+    "stable_pages": 211,
+    "identical": 211,
+    "differs": []
+   },
+   "shot": {
+    "stable_pages": 205,
+    "identical": 205,
+    "differs": []
+   }
+  },
+  "L3-browser": {
+   "text": {
+    "stable_pages": 213,
+    "identical": 213,
+    "differs": []
+   },
+   "ax": {
+    "stable_pages": 211,
+    "identical": 211,
+    "differs": []
+   },
+   "shot": {
+    "stable_pages": 205,
+    "identical": 203,
+    "differs": [
+     "plain-github-2d2d131bbf71",
+     "wix-08f267e05eb2"
+    ]
+   }
+  },
+  "L3-search": {
+   "text": {
+    "stable_pages": 213,
+    "identical": 213,
+    "differs": []
+   },
+   "ax": {
+    "stable_pages": 211,
+    "identical": 211,
+    "differs": []
+   },
+   "shot": {
+    "stable_pages": 205,
+    "identical": 204,
+    "differs": [
+     "wix-08f267e05eb2"
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "blogger-a638b1d1e0b0",
+   "platform": "blogger",
+   "words": 687,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-088166c5d767",
+   "platform": "blogger",
+   "words": 2609,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-df8002515236",
+   "platform": "blogger",
+   "words": 3954,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-6682715a0fbd",
+   "platform": "blogger",
+   "words": 11988,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-d66ff095337d",
+   "platform": "blogger",
+   "words": 12191,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-d4faa3abff94",
+   "platform": "blogger",
+   "words": 1408,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-66b21100cbb9",
+   "platform": "blogger",
+   "words": 594,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-8caa0e253172",
+   "platform": "blogger",
+   "words": 2241,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-563db26860eb",
+   "platform": "blogger",
+   "words": 548,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-24b77bc63c00",
+   "platform": "blogger",
+   "words": 2494,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-d89644eb0146",
+   "platform": "blogger",
+   "words": 4746,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-8b88aa86daba",
+   "platform": "blogger",
+   "words": 1449,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-e4dfd132ad88",
+   "platform": "blogger",
+   "words": 4521,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-fda08cb591a2",
+   "platform": "cargo",
+   "words": 2836,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-a4a445b607da",
+   "platform": "cargo",
+   "words": 0,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-bfbdf69e9de0",
+   "platform": "cargo",
+   "words": 0,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-c8b8b760cf8c",
+   "platform": "cargo",
+   "words": 24801,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-99e187ce4448",
+   "platform": "cargo",
+   "words": 0,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-9ed50491344f",
+   "platform": "cargo",
+   "words": 87,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-cd1e556fb707",
+   "platform": "cargo",
+   "words": 783,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-0bdfdb7827e4",
+   "platform": "carrd",
+   "words": 142,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-7e2683270adb",
+   "platform": "carrd",
+   "words": 316,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-4821e47566a2",
+   "platform": "carrd",
+   "words": 1378,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-90c00f2b45e5",
+   "platform": "carrd",
+   "words": 95,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-38d362839e18",
+   "platform": "carrd",
+   "words": 736,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-523ccb282d49",
+   "platform": "carrd",
+   "words": 1765,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-94c35662e018",
+   "platform": "carrd",
+   "words": 693,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-f941a5586668",
+   "platform": "carrd",
+   "words": 128,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-f2bdeeca998f",
+   "platform": "carrd",
+   "words": 1678,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  {
+   "id": "carrd-bca802dbc2fa",
+   "platform": "carrd",
+   "words": 1054,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-27445bbe8951",
+   "platform": "carrd",
+   "words": 508,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-ddb7dec651d7",
+   "platform": "carrd",
+   "words": 404,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-d34e38026e38",
+   "platform": "carrd",
+   "words": 459,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-0e80a2d5863d",
+   "platform": "plain-github",
+   "words": 263,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-57fcc0e8f0b0",
+   "platform": "plain-github",
+   "words": 1854,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-f89f8dc877c8",
+   "platform": "plain-github",
+   "words": 877,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-c13538ec47f2",
+   "platform": "plain-github",
+   "words": 190,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-d7b93eb37c5e",
+   "platform": "plain-github",
+   "words": 4157,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-cf733df4f23c",
+   "platform": "plain-github",
+   "words": 2257,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-8ad5b239eb26",
+   "platform": "plain-github",
+   "words": 314,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-29d72bc6e41d",
+   "platform": "plain-github",
+   "words": 1392,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-df4ed4b0b6e6",
+   "platform": "plain-github",
+   "words": 413,
+   "stable": {
+    "text": true,
+    "ax": false,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-2a438e95dd46",
+   "platform": "plain-github",
+   "words": 60,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-6edd82978ba6",
+   "platform": "plain-neocities",
+   "words": 87,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-e8206eb8409a",
+   "platform": "plain-neocities",
+   "words": 1451,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-b0b661c0a6e5",
+   "platform": "plain-neocities",
+   "words": 2672,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-08e04956ddb6",
+   "platform": "plain-neocities",
+   "words": 350,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-56d5d78d2494",
+   "platform": "plain-neocities",
+   "words": 9705,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-ad2896cccd45",
+   "platform": "plain-neocities",
+   "words": 3996,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-ec615488aef1",
+   "platform": "plain-neocities",
+   "words": 973,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-3a64e4fc3bbf",
+   "platform": "plain-neocities",
+   "words": 1459,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-b34aa2103beb",
+   "platform": "plain-neocities",
+   "words": 182,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-9fd9ae292529",
+   "platform": "plain-neocities",
+   "words": 1558,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-fd5c444c4bf3",
+   "platform": "plain-neocities",
+   "words": 3096,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-f3bc7f53b60f",
+   "platform": "plain-neocities",
+   "words": 368,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  {
+   "id": "plain-neocities-17be7f9c6242",
+   "platform": "plain-neocities",
+   "words": 18,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-0af700ddda23",
+   "platform": "squarespace",
+   "words": 21,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-91e8ab3af397",
+   "platform": "squarespace",
+   "words": 1775,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-0eeb76822159",
+   "platform": "squarespace",
+   "words": 190,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-9c8b0ff76645",
+   "platform": "squarespace",
+   "words": 100,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-5e841801e6ae",
+   "platform": "webflow",
+   "words": 432,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-620d8b32fcff",
+   "platform": "webflow",
+   "words": 5186,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-0a4d1c9f6684",
+   "platform": "webflow",
+   "words": 538,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-ae6eb9bda1d7",
+   "platform": "webflow",
+   "words": 760,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-6f578a27a4bf",
+   "platform": "webflow",
+   "words": 0,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-b36d4743c98e",
+   "platform": "webflow",
+   "words": 418,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-7b1f81072cf1",
+   "platform": "webflow",
+   "words": 211,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-669fbf08a302",
+   "platform": "webflow",
+   "words": 491,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-18fa34c6c1f2",
+   "platform": "webflow",
+   "words": 545,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-572a8a5fb631",
+   "platform": "webflow",
+   "words": 826,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-d1a0d6243680",
+   "platform": "webflow",
+   "words": 624,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-9afd07ea4a75",
+   "platform": "webflow",
+   "words": 455,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-22a21f469a8a",
+   "platform": "webflow",
+   "words": 631,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-17fecdc14f61",
+   "platform": "wix",
+   "words": 129,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-cc450d3c5921",
+   "platform": "wix",
+   "words": 385,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-4a32f4a66f5f",
+   "platform": "wix",
+   "words": 153,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-c6f6a6edcf4c",
+   "platform": "wix",
+   "words": 124,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-000002f76468",
+   "platform": "wix",
+   "words": 1035,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-b44bc4076c2f",
+   "platform": "wix",
+   "words": 60,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-9ac75f924418",
+   "platform": "wix",
+   "words": 251,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-400fcd6bc8e6",
+   "platform": "wix",
+   "words": 173,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-f9e0446ae45b",
+   "platform": "wix",
+   "words": 61,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-b8c8b98a6975",
+   "platform": "wix",
+   "words": 350,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-913af19335a9",
+   "platform": "wix",
+   "words": 820,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-16ef785c51d4",
+   "platform": "wix",
+   "words": 46,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-96f3d32a7eb9",
+   "platform": "wordpress",
+   "words": 114,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-93f08264b7db",
+   "platform": "wordpress",
+   "words": 141,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-ae79a0a60143",
+   "platform": "wordpress",
+   "words": 2442,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-aec76fe8cf7b",
+   "platform": "wordpress",
+   "words": 571,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-27a25450e1ff",
+   "platform": "wordpress",
+   "words": 310,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-ab6ad88a23e7",
+   "platform": "wordpress",
+   "words": 1565,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-c476e572e592",
+   "platform": "wordpress",
+   "words": 459,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-56267583b23b",
+   "platform": "wordpress",
+   "words": 55,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-62ca90b48a33",
+   "platform": "wordpress",
+   "words": 403,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-4c3e46464fa1",
+   "platform": "wordpress",
+   "words": 286,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-8297f2a16cd0",
+   "platform": "plain-github",
+   "words": 35248,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-47f207c2475c",
+   "platform": "plain-github",
+   "words": 15094,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-289622400178",
+   "platform": "squarespace",
+   "words": 162,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-534cb252f513",
+   "platform": "squarespace",
+   "words": 351,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-c9514c13a6cd",
+   "platform": "squarespace",
+   "words": 700,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-03d2ed1dae93",
+   "platform": "squarespace",
+   "words": 30,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-507e040dfcf8",
+   "platform": "squarespace",
+   "words": 763,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-cb3e1333b1f1",
+   "platform": "squarespace",
+   "words": 386,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-3e8b68f1b078",
+   "platform": "squarespace",
+   "words": 96,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-30a7f9d5315a",
+   "platform": "squarespace",
+   "words": 668,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-e9afc1c75fb8",
+   "error": "Connection timed out"
+  },
+  {
+   "id": "wordpress-62048c30306c",
+   "platform": "wordpress",
+   "words": 615,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-622c5089fc7b",
+   "platform": "wordpress",
+   "words": 1324,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-9b68792e80e1",
+   "platform": "blogger",
+   "words": 1732,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-d3db6cf79d26",
+   "platform": "blogger",
+   "words": 619,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-16d8d30b56f5",
+   "platform": "blogger",
+   "words": 4586,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-716f9755eba7",
+   "platform": "blogger",
+   "words": 1119,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-4ebd183c1f67",
+   "platform": "blogger",
+   "words": 4724,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-d420d0cf5169",
+   "platform": "blogger",
+   "words": 13145,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-1b44b1bd62b5",
+   "platform": "blogger",
+   "words": 3797,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-772c14166f2c",
+   "platform": "blogger",
+   "words": 3243,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-c036b7c3a3b0",
+   "platform": "blogger",
+   "words": 3076,
+   "stable": {
+    "text": true,
+    "ax": false,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-be4a4a678052",
+   "platform": "blogger",
+   "words": 723,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-c83d1b7f065d",
+   "platform": "blogger",
+   "words": 8512,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "blogger-89aadeabebaf",
+   "platform": "blogger",
+   "words": 13136,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-9c12e92c1275",
+   "platform": "cargo",
+   "words": 34,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-93f6083c8623",
+   "platform": "cargo",
+   "words": 629,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-43a5529db9fe",
+   "platform": "cargo",
+   "words": 0,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-e02bdd664292",
+   "platform": "cargo",
+   "words": 3973,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-706265b93da1",
+   "platform": "cargo",
+   "words": 607,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-a69f7d2afa47",
+   "platform": "cargo",
+   "words": 140,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-e41255db081a",
+   "platform": "cargo",
+   "words": 833,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "cargo-3a874ed029ce",
+   "platform": "cargo",
+   "words": 7364,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-b100c5311482",
+   "platform": "carrd",
+   "words": 2196,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  {
+   "id": "carrd-0920d693e23e",
+   "platform": "carrd",
+   "words": 344,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-c0a9cd625111",
+   "platform": "carrd",
+   "words": 5119,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-48658cbcae5e",
+   "platform": "carrd",
+   "words": 3966,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-38f9a1824df7",
+   "platform": "carrd",
+   "words": 1672,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  {
+   "id": "carrd-f9ee4f876528",
+   "platform": "carrd",
+   "words": 1332,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-c82bc3113c12",
+   "platform": "carrd",
+   "words": 28,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-aab6c462955a",
+   "platform": "carrd",
+   "words": 603,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  {
+   "id": "carrd-ed5951dec04c",
+   "platform": "carrd",
+   "words": 576,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-b2f4b4e3b988",
+   "platform": "carrd",
+   "words": 462,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-b80b3e3473f9",
+   "platform": "carrd",
+   "words": 634,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "carrd-001f4ad0da09",
+   "platform": "carrd",
+   "words": 2147,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-3085ba27094c",
+   "platform": "plain-github",
+   "words": 8773,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-ec799202e1ac",
+   "platform": "plain-github",
+   "words": 405,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-ee701c8509e8",
+   "platform": "plain-github",
+   "words": 646,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-247b190e6c72",
+   "platform": "plain-github",
+   "words": 86,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-7e4fb6f5f745",
+   "platform": "plain-github",
+   "words": 521,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-2d2d131bbf71",
+   "platform": "plain-github",
+   "words": 588,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-c25358344ae7",
+   "platform": "plain-github",
+   "words": 391,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-b1b500133211",
+   "platform": "plain-github",
+   "words": 433,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-797705111c77",
+   "platform": "plain-github",
+   "words": 10239,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-6ec3afa414c4",
+   "platform": "plain-github",
+   "words": 4446,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-8f3f7b472cfe",
+   "platform": "plain-github",
+   "words": 3265,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-3fc0a4daf56b",
+   "platform": "plain-github",
+   "words": 31198,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-github-446ab8b3772c",
+   "platform": "plain-github",
+   "words": 4031,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-f2380ea0d261",
+   "platform": "plain-neocities",
+   "words": 2516,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-ffad0994e084",
+   "platform": "plain-neocities",
+   "words": 133,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-8d83f5504dd6",
+   "platform": "plain-neocities",
+   "words": 90,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-cac8b3f45b40",
+   "platform": "plain-neocities",
+   "words": 12,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-c7e4a7d74050",
+   "platform": "plain-neocities",
+   "words": 2200,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-be8c7d432314",
+   "platform": "plain-neocities",
+   "words": 4139,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-882403ff037a",
+   "platform": "plain-neocities",
+   "words": 684,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-032be8205cf3",
+   "platform": "plain-neocities",
+   "words": 589,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-1204b2f87a33",
+   "platform": "plain-neocities",
+   "words": 1684,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  {
+   "id": "plain-neocities-4db39232e85b",
+   "platform": "plain-neocities",
+   "words": 943,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-4e9ad16464b8",
+   "platform": "plain-neocities",
+   "words": 146,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "plain-neocities-3f2d22271a61",
+   "platform": "plain-neocities",
+   "words": 1294,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-fb0c677008f4",
+   "platform": "squarespace",
+   "words": 1269,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-b53db06bd02a",
+   "platform": "squarespace",
+   "words": 1145,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-ee5375d0e923",
+   "platform": "squarespace",
+   "words": 6012,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-af8d7fd08c29",
+   "platform": "squarespace",
+   "words": 155,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-23406e91c3a2",
+   "platform": "squarespace",
+   "words": 2547,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-3846212b9ad0",
+   "platform": "squarespace",
+   "words": 275,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-a247d8f5801a",
+   "platform": "squarespace",
+   "words": 203,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-a613fd9e5cf8",
+   "platform": "squarespace",
+   "words": 634,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-8c996cea0159",
+   "platform": "squarespace",
+   "words": 1057,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-72118c4034f3",
+   "platform": "webflow",
+   "words": 2745,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-10f6f03f634a",
+   "platform": "webflow",
+   "words": 866,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-7cfb257bedb5",
+   "platform": "webflow",
+   "words": 209,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-b2e473609701",
+   "platform": "webflow",
+   "words": 690,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-075ff9029900",
+   "platform": "webflow",
+   "words": 1678,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-9390ed967fbb",
+   "platform": "webflow",
+   "words": 765,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-fc590574e8b6",
+   "platform": "webflow",
+   "words": 577,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-d0f49bedede2",
+   "platform": "webflow",
+   "words": 516,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-f675d0ec3fb9",
+   "platform": "webflow",
+   "words": 450,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-1f745bfc2c27",
+   "platform": "webflow",
+   "words": 2208,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-8813c4333939",
+   "platform": "webflow",
+   "words": 498,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "webflow-37b398f38f5c",
+   "platform": "webflow",
+   "words": 5149,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-7217451a9824",
+   "platform": "wix",
+   "words": 40,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-a113a5f4322d",
+   "platform": "wix",
+   "words": 1129,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-a86aa6c8dcdd",
+   "platform": "wix",
+   "words": 301,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-ef2809a4d720",
+   "platform": "wix",
+   "words": 76,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-05d38dc600ec",
+   "platform": "wix",
+   "words": 58,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-6bb1422e0f38",
+   "platform": "wix",
+   "words": 154,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-08f267e05eb2",
+   "platform": "wix",
+   "words": 397,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   }
+  },
+  {
+   "id": "wix-d3892e2f849f",
+   "platform": "wix",
+   "words": 503,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-e2839e5c59d3",
+   "platform": "wix",
+   "words": 1285,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-dbb941f81328",
+   "platform": "wix",
+   "words": 34,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-b71ba23f7c03",
+   "platform": "wix",
+   "words": 509,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-f3eb6839187c",
+   "platform": "wix",
+   "words": 134,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": false
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wix-5cb237de47f2",
+   "platform": "wix",
+   "words": 173,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-4091e7c7379e",
+   "platform": "wordpress",
+   "words": 441,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-65e8fc1340e3",
+   "platform": "wordpress",
+   "words": 1620,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-563007b80d8d",
+   "platform": "wordpress",
+   "words": 754,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-d00b44e79dba",
+   "platform": "wordpress",
+   "words": 1152,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-7e5247dbe607",
+   "platform": "wordpress",
+   "words": 4553,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-95380ee30c5f",
+   "platform": "wordpress",
+   "words": 952,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-725bd5b47b67",
+   "platform": "wordpress",
+   "words": 391,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-6694ab2dfa56",
+   "platform": "wordpress",
+   "words": 3821,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-3bba2a77a10f",
+   "platform": "wordpress",
+   "words": 609,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-a5cd39ee0a80",
+   "platform": "wordpress",
+   "words": 310,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-1e5402625cec",
+   "platform": "squarespace",
+   "words": 0,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-0e636dd50e4d",
+   "platform": "squarespace",
+   "words": 325,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-c1aee13254f2",
+   "platform": "squarespace",
+   "words": 472,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "squarespace-122f37e785b0",
+   "error": "Connection timed out"
+  },
+  {
+   "id": "wordpress-468c4ae5906a",
+   "platform": "wordpress",
+   "words": 611,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  },
+  {
+   "id": "wordpress-3c1bd4388323",
+   "platform": "wordpress",
+   "words": 1647,
+   "stable": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L1-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L2-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-browser": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   },
+   "L3-search": {
+    "text": true,
+    "ax": true,
+    "shot": true
+   }
+  }
+ ]
+}

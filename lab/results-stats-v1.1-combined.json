@@ -1,0 +1,781 @@
+{
+ "cells": {
+  "step8/c4/L0": {
+   "leak_ci": [
+    0.998435,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2450,
+   "n": 2450,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2156567
+  },
+  "step8/c4/L2-browser": {
+   "leak_ci": [
+    0.998435,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2450,
+   "n": 2450,
+   "real_text": 0.999959,
+   "real_text_ci": [
+    0.999866,
+    1.0
+   ],
+   "real_words": 2156567
+  },
+  "step8/c4/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.001565
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 2450,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2156567
+  },
+  "step8/c4/L3-search": {
+   "leak_ci": [
+    0.998435,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2450,
+   "n": 2450,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2156567
+  },
+  "step8/c4/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.001565
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 2450,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2156567
+  },
+  "step8/dclm/L0": {
+   "leak_ci": [
+    0.997862,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1793,
+   "n": 1793,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3032362
+  },
+  "step8/dclm/L2-browser": {
+   "leak_ci": [
+    0.997862,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1793,
+   "n": 1793,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3032362
+  },
+  "step8/dclm/L3-browser": {
+   "leak_ci": [
+    0.000306,
+    0.004058
+   ],
+   "leak_rate": 0.001115,
+   "leaks": 2,
+   "n": 1793,
+   "real_text": 0.000774,
+   "real_text_ci": [
+    0.0,
+    0.002462
+   ],
+   "real_words": 3032362
+  },
+  "step8/dclm/L3-search": {
+   "leak_ci": [
+    0.997862,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1793,
+   "n": 1793,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 3032362
+  },
+  "step8/dclm/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.002138
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1793,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 3032362
+  },
+  "step8/fineweb/L0": {
+   "leak_ci": [
+    0.997787,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1732,
+   "n": 1732,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1953907
+  },
+  "step8/fineweb/L2-browser": {
+   "leak_ci": [
+    0.997787,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1732,
+   "n": 1732,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1953907
+  },
+  "step8/fineweb/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.002213
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1732,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 1953907
+  },
+  "step8/fineweb/L3-search": {
+   "leak_ci": [
+    0.997787,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1732,
+   "n": 1732,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 1953907
+  },
+  "step8/fineweb/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.002213
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1732,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 1953907
+  },
+  "step8/markdown+filters/L0": {
+   "leak_ci": [
+    0.98994,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 378,
+   "n": 378,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 956871
+  },
+  "step8/markdown+filters/L2-browser": {
+   "leak_ci": [
+    0.98994,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 378,
+   "n": 378,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 956871
+  },
+  "step8/markdown+filters/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.01006
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 378,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 956871
+  },
+  "step8/markdown+filters/L3-search": {
+   "leak_ci": [
+    0.98994,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 378,
+   "n": 378,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 956871
+  },
+  "step8/markdown+filters/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.01006
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 378,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 956871
+  },
+  "step8/markdown/L0": {
+   "leak_ci": [
+    0.996024,
+    0.999065
+   ],
+   "leak_rate": 0.998071,
+   "leaks": 3622,
+   "n": 3629,
+   "real_text": 0.999998,
+   "real_text_ci": [
+    0.999995,
+    0.999999
+   ],
+   "real_words": 8423690
+  },
+  "step8/markdown/L2-browser": {
+   "leak_ci": [
+    0.996024,
+    0.999065
+   ],
+   "leak_rate": 0.998071,
+   "leaks": 3622,
+   "n": 3629,
+   "real_text": 0.999994,
+   "real_text_ci": [
+    0.999991,
+    0.999997
+   ],
+   "real_words": 8423690
+  },
+  "step8/markdown/L3-browser": {
+   "leak_ci": [
+    0.996024,
+    0.999065
+   ],
+   "leak_rate": 0.998071,
+   "leaks": 3622,
+   "n": 3629,
+   "real_text": 0.99807,
+   "real_text_ci": [
+    0.997824,
+    0.998286
+   ],
+   "real_words": 8423690
+  },
+  "step8/markdown/L3-search": {
+   "leak_ci": [
+    0.996024,
+    0.999065
+   ],
+   "leak_rate": 0.998071,
+   "leaks": 3622,
+   "n": 3629,
+   "real_text": 0.999998,
+   "real_text_ci": [
+    0.999995,
+    0.999999
+   ],
+   "real_words": 8423690
+  },
+  "step8/markdown/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.001057
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 3629,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 8423690
+  },
+  "step8/nemotron/L0": {
+   "leak_ci": [
+    0.997997,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1914,
+   "n": 1914,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2785395
+  },
+  "step8/nemotron/L2-browser": {
+   "leak_ci": [
+    0.997997,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1914,
+   "n": 1914,
+   "real_text": 0.999988,
+   "real_text_ci": [
+    0.999963,
+    1.0
+   ],
+   "real_words": 2785395
+  },
+  "step8/nemotron/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.002003
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1914,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2785395
+  },
+  "step8/nemotron/L3-search": {
+   "leak_ci": [
+    0.997997,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1914,
+   "n": 1914,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2785395
+  },
+  "step8/nemotron/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.002003
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1914,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2785395
+  },
+  "step8/pilecc/L0": {
+   "leak_ci": [
+    0.998596,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2732,
+   "n": 2732,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 4685614
+  },
+  "step8/pilecc/L2-browser": {
+   "leak_ci": [
+    0.998596,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2732,
+   "n": 2732,
+   "real_text": 0.999993,
+   "real_text_ci": [
+    0.999977,
+    1.0
+   ],
+   "real_words": 4685614
+  },
+  "step8/pilecc/L3-browser": {
+   "leak_ci": [
+    0.998596,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2732,
+   "n": 2732,
+   "real_text": 0.999384,
+   "real_text_ci": [
+    0.99921,
+    0.999522
+   ],
+   "real_words": 4685614
+  },
+  "step8/pilecc/L3-search": {
+   "leak_ci": [
+    0.998596,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 2732,
+   "n": 2732,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 4685614
+  },
+  "step8/pilecc/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.001404
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 2732,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 4685614
+  },
+  "step8/reader/L0": {
+   "leak_ci": [
+    0.975493,
+    0.984676
+   ],
+   "leak_rate": 0.98061,
+   "leaks": 3439,
+   "n": 3507,
+   "real_text": 0.999846,
+   "real_text_ci": [
+    0.999687,
+    0.999943
+   ],
+   "real_words": 4227441
+  },
+  "step8/reader/L2-browser": {
+   "leak_ci": [
+    0.975176,
+    0.984423
+   ],
+   "leak_rate": 0.980325,
+   "leaks": 3438,
+   "n": 3507,
+   "real_text": 0.999843,
+   "real_text_ci": [
+    0.999683,
+    0.999941
+   ],
+   "real_words": 4227441
+  },
+  "step8/reader/L3-browser": {
+   "leak_ci": [
+    0.001156,
+    0.004495
+   ],
+   "leak_rate": 0.002281,
+   "leaks": 8,
+   "n": 3507,
+   "real_text": 3e-05,
+   "real_text_ci": [
+    6e-06,
+    7e-05
+   ],
+   "real_words": 4227441
+  },
+  "step8/reader/L3-search": {
+   "leak_ci": [
+    0.975493,
+    0.984676
+   ],
+   "leak_rate": 0.98061,
+   "leaks": 3439,
+   "n": 3507,
+   "real_text": 0.999846,
+   "real_text_ci": [
+    0.999682,
+    0.999943
+   ],
+   "real_words": 4227441
+  },
+  "step8/reader/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.001094
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 3507,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 4227441
+  },
+  "step8/trafilatura-default/L0": {
+   "leak_ci": [
+    0.997876,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1805,
+   "n": 1805,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2199500
+  },
+  "step8/trafilatura-default/L2-browser": {
+   "leak_ci": [
+    0.996868,
+    0.999902
+   ],
+   "leak_rate": 0.999446,
+   "leaks": 1804,
+   "n": 1805,
+   "real_text": 0.99982,
+   "real_text_ci": [
+    0.999414,
+    1.0
+   ],
+   "real_words": 2199500
+  },
+  "step8/trafilatura-default/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.002124
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1805,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2199500
+  },
+  "step8/trafilatura-default/L3-search": {
+   "leak_ci": [
+    0.997876,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1805,
+   "n": 1805,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2199500
+  },
+  "step8/trafilatura-default/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.002124
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1805,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2199500
+  },
+  "step8/trafilatura-recall/L0": {
+   "leak_ci": [
+    0.997839,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1774,
+   "n": 1774,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2042874
+  },
+  "step8/trafilatura-recall/L2-browser": {
+   "leak_ci": [
+    0.996814,
+    0.9999
+   ],
+   "leak_rate": 0.999436,
+   "leaks": 1773,
+   "n": 1774,
+   "real_text": 0.999975,
+   "real_text_ci": [
+    0.999918,
+    1.0
+   ],
+   "real_words": 2042874
+  },
+  "step8/trafilatura-recall/L3-browser": {
+   "leak_ci": [
+    0.0,
+    0.002161
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1774,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2042874
+  },
+  "step8/trafilatura-recall/L3-search": {
+   "leak_ci": [
+    0.997839,
+    1.0
+   ],
+   "leak_rate": 1.0,
+   "leaks": 1774,
+   "n": 1774,
+   "real_text": 1.0,
+   "real_text_ci": [
+    1.0,
+    1.0
+   ],
+   "real_words": 2042874
+  },
+  "step8/trafilatura-recall/L5-bot": {
+   "leak_ci": [
+    0.0,
+    0.002161
+   ],
+   "leak_rate": 0.0,
+   "leaks": 0,
+   "n": 1774,
+   "real_text": 0.0,
+   "real_text_ci": [
+    0.0,
+    0.0
+   ],
+   "real_words": 2042874
+  }
+ },
+ "five_pipelines_combined": {
+  "pages": 3549,
+  "pages_leaking": 10,
+  "pipelines": [
+   "fineweb",
+   "dclm",
+   "c4",
+   "nemotron",
+   "reader"
+  ],
+  "real_text": 0.000175,
+  "real_text_ci": [
+   4e-06,
+   0.000532
+  ],
+  "real_words": 14155672,
+  "real_words_reaching_training": 2474.294118,
+  "variant": "L3-browser"
+ },
+ "method": {
+  "confidence": 0.95,
+  "leak": "real_survival > 0",
+  "leak_interval": "Wilson score",
+  "real_text_interval": "page-level percentile bootstrap",
+  "resamples": 10000,
+  "seed": 20261129
+ }
+}

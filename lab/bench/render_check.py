@@ -28,7 +28,7 @@ CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe"
 
 
 class Tab:
-    def __init__(self, port, no_js=False):
+    def __init__(self, port, no_js=False, timeout=20):
         for _ in range(50):
             try:
                 tabs = json.load(urllib.request.urlopen(f"http://127.0.0.1:{port}/json"))
@@ -36,7 +36,7 @@ class Tab:
             except Exception:
                 time.sleep(0.2)
         page = next(t for t in tabs if t["type"] == "page")
-        self.ws = websocket.create_connection(page["webSocketDebuggerUrl"], timeout=20, suppress_origin=True)
+        self.ws = websocket.create_connection(page["webSocketDebuggerUrl"], timeout=timeout, suppress_origin=True)
         self.n = 0
         for m in ("Page.enable", "Runtime.enable", "Accessibility.enable"):
             self.call(m)
@@ -89,6 +89,7 @@ def main():
     ap.add_argument("--chrome", default=CHROME)
     ap.add_argument("--port", type=int, default=9333)
     ap.add_argument("--no-js", action="store_true", help="render with page scripts off")
+    ap.add_argument("--timeout", type=int, default=20, help="seconds to wait for Chrome on each call (raise on a busy machine)")
     ap.add_argument("--shard", default="0/1", help="k/n: this process checks every n-th sampled page, offset k")
     a = ap.parse_args()
     meta = {}
@@ -109,35 +110,70 @@ def main():
         ids += rng.sample(by_plat[plat], min(a.per_platform, len(by_plat[plat])))
     k_, n_ = (int(x) for x in a.shard.split("/"))
     ids = ids[k_::n_]
-    prof = tempfile.mkdtemp(prefix="pa-chrome-", dir="D:/tmp")
-    proc = subprocess.Popen([a.chrome, "--headless=new", f"--remote-debugging-port={a.port}", f"--user-data-dir={prof}",
-                             "--disable-gpu", "--no-first-run", "--mute-audio", "--hide-scrollbars",
-                             "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "about:blank"],
-                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=0x00004000)  # BELOW_NORMAL
-    variants = a.variants_list.split(",")
-    rows = []
-    try:
-        tab = Tab(a.port, a.no_js)
-        for k, pid in enumerate(ids):
+    def start(tries=5):
+        for t in range(tries):
+            prof = tempfile.mkdtemp(prefix="pa-chrome-", dir="D:/tmp")
+            p = subprocess.Popen([a.chrome, "--headless=new", f"--remote-debugging-port={a.port}", f"--user-data-dir={prof}",
+                                  "--disable-gpu", "--no-first-run", "--mute-audio", "--hide-scrollbars",
+                                  "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "about:blank"],
+                                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=0x00004000)  # BELOW_NORMAL
             try:
-                s0 = tab.snapshot(os.path.join(a.variants, "L0", pid + ".html"))
-                s0b = tab.snapshot(os.path.join(a.variants, "L0", pid + ".html"))
-                row = {"id": pid, "platform": meta[pid]["platform"], "words": s0["words"],
-                       "stable": {f: s0[f] == s0b[f] for f in ("text", "ax", "shot")}}
-                for v in variants:
-                    s = tab.snapshot(os.path.join(a.variants, v, pid + ".html"))
-                    row[v] = {f: s[f] == s0[f] for f in ("text", "ax", "shot")}
-                    if not all(row[v].values()):  # media/loading state can race: confirm once before counting it
-                        s = tab.snapshot(os.path.join(a.variants, v, pid + ".html"))
-                        row[v] = {f: row[v][f] or s[f] in (s0[f], s0b[f]) for f in ("text", "ax", "shot")}
-                rows.append(row)
-            except Exception as e:
-                rows.append({"id": pid, "error": str(e)[:200]})
-                tab = Tab(a.port, a.no_js)
+                return p, Tab(a.port, a.no_js, a.timeout)
+            except Exception:
+                p.kill()
+                if t == tries - 1:
+                    raise
+                time.sleep(2)
+
+    variants = a.variants_list.split(",")
+    # Rows are journaled as they finish, so a run that dies (or is suspended past a socket timeout) resumes.
+    journal = a.out + ".rows.jsonl"
+    rows = []
+    if os.path.exists(journal):
+        rows = [json.loads(l) for l in open(journal, encoding="utf-8") if l.strip()]
+        rows = [r for r in rows if "error" not in r]
+    done = {r["id"] for r in rows}
+    jf = open(journal, "w", encoding="utf-8")
+    for r in rows:
+        jf.write(json.dumps(r) + "\n")
+    jf.flush()
+
+    def check(tab, pid):
+        s0 = tab.snapshot(os.path.join(a.variants, "L0", pid + ".html"))
+        s0b = tab.snapshot(os.path.join(a.variants, "L0", pid + ".html"))
+        row = {"id": pid, "platform": meta[pid]["platform"], "words": s0["words"],
+               "stable": {f: s0[f] == s0b[f] for f in ("text", "ax", "shot")}}
+        for v in variants:
+            s = tab.snapshot(os.path.join(a.variants, v, pid + ".html"))
+            row[v] = {f: s[f] == s0[f] for f in ("text", "ax", "shot")}
+            if not all(row[v].values()):  # media/loading state can race: confirm once before counting it
+                s = tab.snapshot(os.path.join(a.variants, v, pid + ".html"))
+                row[v] = {f: row[v][f] or s[f] in (s0[f], s0b[f]) for f in ("text", "ax", "shot")}
+        return row
+
+    proc = None
+    try:
+        proc, tab = start()
+        for k, pid in enumerate(ids):
+            if pid in done:
+                continue
+            for attempt in (1, 2):  # a hung renderer or a timeout: restart Chrome and try the page once more
+                try:
+                    row = check(tab, pid)
+                    break
+                except Exception as e:
+                    row = {"id": pid, "error": str(e)[:200] or type(e).__name__}
+                    proc.kill()
+                    proc, tab = start()
+            rows.append(row)
+            jf.write(json.dumps(row) + "\n")
+            jf.flush()
             if (k + 1) % 10 == 0:
                 print(f"  {k + 1}/{len(ids)} {time.strftime('%H:%M:%S')}", flush=True)
     finally:
-        proc.kill()
+        if proc:
+            proc.kill()
+        jf.close()
     write(a.out, rows, variants)
 
 
@@ -150,7 +186,7 @@ def write(out, rows, variants):
                                             "differs": [r["id"] for r in stable if not r[v][f]]}
     json.dump({"generated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "pages": len(rows),
                "errors": sum(1 for r in rows if "error" in r), "summary": summary, "rows": rows},
-              open(out, "w", encoding="utf-8"), indent=1)
+              open(out, "w", encoding="utf-8", newline="\n"), indent=1)
     for v, d in summary.items():
         print(v, {f: f"{x['identical']}/{x['stable_pages']}" for f, x in d.items()})
 

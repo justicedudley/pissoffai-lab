@@ -1,16 +1,17 @@
-# Datasheet: pissoffAI lab text benchmark, version 1.0.0
+# Datasheet: pissoffAI lab text benchmark, version 1.1.0
 
-Released 29 November 2026 by pissoffAI (Justice McCracken, hello@pissoffai.com). Method: `lab/METHODOLOGY.md`.
+Version 1.0.0 released 29 November 2026, version 1.1.0 (`data/v1.1/`, below) 30 November 2026 (measured 29 November), by pissoffAI (Justice McCracken, hello@pissoffai.com). Method: `lab/METHODOLOGY.md`.
 
 ## What it is
 
-Measurements of how much of a web page's own text reaches the training text of open-source AI data pipelines, for 999
-artist, photography and writing pages from Common Crawl, with and without pissoffAI's protection engine. There is **no
+Measurements of how much of a web page's own text reaches the training text of open-source AI data pipelines, for
+3,641 artist, photography and writing pages from two Common Crawl snapshots (999 in version 1.0, 2,642 more in version
+1.1), with and without pissoffAI's protection engine. There is **no
 page HTML and no extracted text** in this dataset: only where each page lives in Common Crawl, its hash, labels and our
 numbers. Every published figure of the benchmark can be recomputed from these files with
 `python lab/reproduce.py verify`.
 
-## Files
+## Files (version 1.0, `data/`)
 
 ### `pages.csv` (999 rows, one per page)
 
@@ -64,6 +65,30 @@ subdomains and by scanning the start of 22 random WARC files for custom-domain s
 artist, photography and writing pages (`lab/corpus/`). Measurements: `lab/bench/` on 26 November 2026 (render check
 27 November 2026). Full detail and software versions: `lab/METHODOLOGY.md`.
 
+## Version 1.1: `data/v1.1/` (measured 29 November 2026)
+
+Version 1.1 adds benchmark 2 (a second corpus) and engine step 8 (insertion points found by a small HTML scanner
+instead of text search, `lab/README.md`, engine changelog). The files in `data/` above are version 1.0 and are not
+changed. Same fields as above, plus an `engine` column in `weights.csv` and `render.csv`. Engine labels:
+`step7` = the engine of version 1.0 (the `new` engine above), `step8` = the engine after step 8. Ten pipelines (the
+eight above plus trafilatura-default and trafilatura-recall).
+
+- `data/v1.1/corpus-2/`: 2,642 English artist, photography and writing pages from Common Crawl CC-MAIN-2026-47, one
+  page per site, none on a host of the 999-page corpus (`lab/corpus-2/`, sampling counts in
+  `lab/corpus-2/sampling.json`). `pages.csv`; `results.csv`, `weights.csv` and `render.csv` for both `step7` and
+  `step8`. `pages.csv` rows found by the WARC scan carry both `offset`/`length` and `record_id`. The render check
+  covers 215 sampled pages per engine (25 per platform, Cargo 15); `step8`: 2 timed out.
+- `data/v1.1/corpus-1/`: the 999 pages of version 1.0 (`data/pages.csv`) with `step8` only; their `step7` rows are the
+  `new` rows of `data/results.csv`. `results.csv`, `weights.csv`, `render.csv` (229 sampled pages, 25 per platform; 2 timed out and 2 were not rendered because the run was stopped while paused for a game, all 4 with `error` 1).
+
+`python lab/reproduce.py verify` recomputes, from these files alone, `lab/results-bench-2026-11.json` (corpus 2,
+`step7`), `lab/results-bench-v1.1-corpus-2.json` and `lab/results-bench-v1.1-corpus-1.json` (`step8`), the statistics
+(`lab/results-stats-2026-11.json`, both engines on corpus 2; `lab/results-stats-v1.1-corpus-1.json`; both corpora
+together on `step8`, `lab/results-stats-v1.1-combined.json`), the weight and render summaries for each engine and corpus
+(`lab/results-weights-*.json`, `lab/results-render-2026-11.json`, `lab/results-render-v1.1-corpus-*.json`), and the
+three version 1.1 tables in `lab/README.md`. Method: version 1.1.0
+of `lab/METHODOLOGY.md`. Cargo has only 15 pages in corpus 2.
+
 ## Licence and terms
 
 - This dataset (the CSV files and this datasheet): **CC BY 4.0**. Credit "pissoffAI lab" and the version.
@@ -76,7 +101,7 @@ artist, photography and writing pages (`lab/corpus/`). Measurements: `lab/bench/
 ## Limits
 
 - Not a random sample of the web or of creators' sites: platforms are not weighted by market share, and Wix, Cargo,
-  Blogger and GitHub Pages are small samples. English only, one crawl.
+  Blogger and GitHub Pages are small samples. English only, one crawl per corpus.
 - The pipelines are open-source replicas, some approximate (see METHODOLOGY section 3). No AI company's private
   pipeline was tested and no model was trained.
 - `ms` and `transform_ms` are single-run timings on one busy Windows machine.

@@ -1,0 +1,162 @@
+{
+ "by_source": {
+  "commoncrawl": {
+   "blogger": 400,
+   "cargo": 4,
+   "carrd": 325,
+   "plain-github": 150,
+   "plain-neocities": 150,
+   "squarespace": 400,
+   "webflow": 400,
+   "wix": 400
+  },
+  "commoncrawl-warc-scan": {
+   "cargo": 11,
+   "carrd": 2,
+   "wordpress": 400
+  }
+ },
+ "cdx_fetch": {
+  "blogger": {
+   "hosts_eligible": 5250,
+   "hosts_excluded_corpus1": 0,
+   "hosts_in_index": 5250,
+   "hosts_tried": 3548,
+   "kept": 400
+  },
+  "cargo": {
+   "hosts_eligible": 94,
+   "hosts_excluded_corpus1": 8,
+   "hosts_in_index": 102,
+   "hosts_tried": 94,
+   "kept": 4
+  },
+  "carrd": {
+   "hosts_eligible": 2216,
+   "hosts_excluded_corpus1": 12,
+   "hosts_in_index": 2228,
+   "hosts_tried": 2216,
+   "kept": 325
+  },
+  "plain-github": {
+   "hosts_eligible": 10338,
+   "hosts_excluded_corpus1": 3,
+   "hosts_in_index": 10341,
+   "hosts_tried": 6062,
+   "kept": 150
+  },
+  "plain-neocities": {
+   "hosts_eligible": 8162,
+   "hosts_excluded_corpus1": 35,
+   "hosts_in_index": 8197,
+   "hosts_tried": 4444,
+   "kept": 150
+  },
+  "squarespace": {
+   "hosts_eligible": 17229,
+   "hosts_excluded_corpus1": 53,
+   "hosts_in_index": 17282,
+   "hosts_tried": 3002,
+   "kept": 400
+  },
+  "webflow": {
+   "hosts_eligible": 8783,
+   "hosts_excluded_corpus1": 37,
+   "hosts_in_index": 8820,
+   "hosts_tried": 8071,
+   "kept": 400
+  },
+  "wix": {
+   "hosts_eligible": 54059,
+   "hosts_excluded_corpus1": 24,
+   "hosts_in_index": 54083,
+   "hosts_tried": 6530,
+   "kept": 400
+  },
+  "wordpress": {
+   "hosts_eligible": 0,
+   "hosts_excluded_corpus1": 0,
+   "hosts_in_index": 0,
+   "hosts_tried": 0,
+   "kept": 0
+  }
+ },
+ "cdx_index_pages": {
+  "blogger": {
+   "index_pages_read": 400,
+   "index_pages_total": 7188
+  },
+  "cargo": {
+   "index_pages_read": 1,
+   "index_pages_total": 1
+  },
+  "carrd": {
+   "index_pages_read": 4,
+   "index_pages_total": 4
+  },
+  "plain-github": {
+   "index_pages_read": 60,
+   "index_pages_total": 186
+  },
+  "plain-neocities": {
+   "index_pages_read": 39,
+   "index_pages_total": 39
+  },
+  "squarespace": {
+   "index_pages_read": 93,
+   "index_pages_total": 93
+  },
+  "webflow": {
+   "index_pages_read": 22,
+   "index_pages_total": 22
+  },
+  "wix": {
+   "index_pages_read": 115,
+   "index_pages_total": 115
+  },
+  "wordpress": {
+   "index_pages_read": 4,
+   "index_pages_total": 4
+  }
+ },
+ "crawl": "CC-MAIN-2026-47",
+ "genres": {
+  "art": 1569,
+  "photo": 486,
+  "writing": 587
+ },
+ "pages": 2642,
+ "platforms": {
+  "blogger": 400,
+  "cargo": 15,
+  "carrd": 327,
+  "plain-github": 150,
+  "plain-neocities": 150,
+  "squarespace": 400,
+  "webflow": 400,
+  "wix": 400,
+  "wordpress": 400
+ },
+ "rejected_at_finalize": {},
+ "seed": 20261129,
+ "targets": {
+  "blogger": 400,
+  "cargo": 400,
+  "carrd": 400,
+  "plain-github": 150,
+  "plain-neocities": 150,
+  "squarespace": 400,
+  "webflow": 400,
+  "wix": 400,
+  "wordpress": 400
+ },
+ "warc_scan": {
+  "candidates_cargo": 11,
+  "candidates_carrd": 2,
+  "candidates_wordpress": 502,
+  "html_responses_scanned": 371981,
+  "kept": 413,
+  "warcs_cached": 17,
+  "warcs_used": 17
+ }
+}

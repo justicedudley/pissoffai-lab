@@ -1,21 +1,24 @@
-"""One command for every published number of the pissoffAI lab's 999-page text benchmark.
+"""One command for every published number of the pissoffAI lab's text benchmarks (methodology v1.0.0 and v1.1.0).
 
   python lab/reproduce.py verify
-      Recomputes every number from data/*.csv alone (standard library only, no page HTML, no engine) and checks it
-      against what we published: the results files in lab/, the tables and figures in lab/README.md, the confidence
-      interval block in lab/README.md and METHODOLOGY.md (and README.md when it carries the block).
-      Exits 1 on any mismatch.
+      Recomputes every number from data/*.csv and data/v1.1/*/*.csv alone (standard library only, no page HTML, no
+      engine) and checks it against what we published: the results files in lab/, the tables and figures in
+      lab/README.md, and the generated blocks in lab/README.md and METHODOLOGY.md (and README.md when it carries them).
+      Version 1.0.0: corpus 1 (999 pages), engines old and new (step 7). Version 1.1.0: corpus 2 (2,642 pages) with
+      step 7 and step 8, corpus 1 with step 8, and both corpora together. Exits 1 on any mismatch.
 
-  python lab/reproduce.py full [--limit N] [--workers 8] [--engine engine/hostile.ts] [--out DIR]
-      Rebuilds from the pages themselves: re-fetches any missing corpus page from Common Crawl by manifest
+  python lab/reproduce.py full [--limit N] [--workers 8] [--engine engine/hostile.ts] [--out DIR] [--against 1.0|1.1]
+      Rebuilds corpus 1 from the pages themselves: re-fetches any missing page from Common Crawl by manifest
       (lab/corpus/refetch.py), renders every engine level (lab/bench/variants.mjs, needs Node 23+ and engine/hostile.ts),
-      runs the eight pipelines (lab/bench/bench.py, needs the pinned Python packages, see METHODOLOGY.md), then
-      the report, the statistics and the export, all into DIR (default build/), and compares the rebuilt rows with
-      data/results.csv (every field except the timing column "ms", which depends on the machine). --limit N runs
-      the first N pages only (a quick check); without it the run takes about 10 minutes with 8 workers.
+      runs the pipelines (lab/bench/bench.py, needs the pinned Python packages, see METHODOLOGY.md), then the report,
+      the statistics and the export, all into DIR (default build/), and compares the rebuilt rows with the published
+      ones (every field except the timing column "ms", which depends on the machine): by default version 1.1's
+      data/v1.1/corpus-1/results.csv (engine step 8, the engine in this repository); --against 1.0 compares with
+      data/results.csv (pass the step-7 engine from commit 151e5dd as --engine). --limit N runs the first N pages only
+      (a quick check); without it the run takes about 10 minutes with 8 workers.
 
   python lab/reproduce.py write
-      Rewrites the generated blocks (between <!-- stats:headline --> markers) from data/results.csv.
+      Rewrites the generated blocks (between <!-- stats:... --> markers) from the data.
 """
 
 import csv
@@ -40,6 +43,18 @@ DATA = os.path.join(ROOT, "data")
 DOCS = [os.path.join(HERE, "README.md"), os.path.join(HERE, "METHODOLOGY.md"), os.path.join(ROOT, "METHODOLOGY.md"), os.path.join(ROOT, "README.md")]
 BLOCK = re.compile(r"<!-- stats:headline -->\n(.*?)\n?<!-- /stats:headline -->", re.S)
 START, END = "<!-- stats:headline -->\n", "\n<!-- /stats:headline -->"
+# version 1.1 (2026-11-29), checked only when data/v1.1/ exists: corpus 2 (benchmark 2, data/v1.1/corpus-2/) with the
+# engine before step 8 ("step7", the engine of version 1.0) and after it ("step8"), and corpus 1 with "step8"
+# (data/v1.1/corpus-1/; its "step7" rows are version 1.0's "new" rows in data/results.csv)
+V11 = os.path.join(DATA, "v1.1")
+V11_C1, V11_C2 = os.path.join(V11, "corpus-1"), os.path.join(V11, "corpus-2")
+OLD, NEW = "step7", "step8"
+BLOCK2 = re.compile(r"<!-- stats:bench-2026-11 -->\n(.*?)\n?<!-- /stats:bench-2026-11 -->", re.S)
+START2, END2 = "<!-- stats:bench-2026-11 -->\n", "\n<!-- /stats:bench-2026-11 -->"
+BLOCK3 = re.compile(r"<!-- stats:v1.1-corpus-1 -->\n(.*?)\n?<!-- /stats:v1.1-corpus-1 -->", re.S)
+START3, END3 = "<!-- stats:v1.1-corpus-1 -->\n", "\n<!-- /stats:v1.1-corpus-1 -->"
+BLOCK4 = re.compile(r"<!-- stats:v1.1-combined -->\n(.*?)\n?<!-- /stats:v1.1-combined -->", re.S)
+START4, END4 = "<!-- stats:v1.1-combined -->\n", "\n<!-- /stats:v1.1-combined -->"
 FAIL = []
 
 
@@ -220,8 +235,99 @@ def verify():
     ctrl = all(set(rs["L3-browser"][f]["differs"]) <= set(rs["L1-browser"][f]["differs"]) | set(rs["L3-search"][f]["differs"]) for f in ("ax", "shot"))
     check(ctrl, "README render check: every page flagged at level 3 was also flagged for level 1 or the search-engine control")
 
-    print(f"\n{'FAILED: ' + str(len(FAIL)) + ' check(s)' if FAIL else 'All published numbers match data/*.csv.'}")
+    if os.path.isdir(V11):
+        verify_v11()
+
+    print(f"\n{'FAILED: ' + str(len(FAIL)) + ' check(s)' if FAIL else 'All published numbers match data/*.csv' + (' and data/v1.1/*/*.csv.' if os.path.isdir(V11) else '.')}")
     return 1 if FAIL else 0
+
+
+def by_engine(rows, engine):
+    return [r for r in rows if r["engine"] == engine]
+
+
+def v11_blocks():
+    """The three version 1.1 README blocks: corpus 2 (step 8 next to step 7), corpus 1 (step 8 next to version 1.0) and
+    both corpora together on step 8 (the headline on pissoffai.com/lab)."""
+    p2 = {p["id"]: p["platform"] for p in read_csv("pages.csv", V11_C2)}
+    st2 = stats.compute(os.path.join(V11_C2, "results.csv"), p2)
+    md2 = stats.markdown_compare(st2, NEW, st2, OLD, sorted(set(p2.values())), [
+        "Level 3, scraper posing as a browser, one page per site, 2,642 pages. Engine step 7 = the engine benchmark 2 first",
+        "measured (the engine of version 1.0); step 8 = structure-aware insertion points (engine changelog)."])
+    p1 = {p["id"]: p["platform"] for p in read_csv("pages.csv")}
+    st1 = stats.compute(os.path.join(V11_C1, "results.csv"), p1)
+    st10 = stats.compute(os.path.join(DATA, "results.csv"))
+    st10 = {"cells": {k.replace("new/", f"{OLD}/", 1): v for k, v in st10["cells"].items() if k.startswith("new/")}}
+    md1 = stats.markdown_compare(st1, NEW, st10, OLD, sorted(set(p1.values())), [
+        "Level 3, scraper posing as a browser, 999 pages. Engine step 7 = the new engine of version 1.0 (data/results.csv,",
+        "engine \"new\"); step 8 = structure-aware insertion points (data/v1.1/corpus-1/)."])
+    both = [os.path.join(V11_C1, "results.csv"), os.path.join(V11_C2, "results.csv")]
+    stb = stats.compute(both, engine=NEW)
+    stb["five_pipelines_combined"] = stats.combined(both, NEW)
+    mdb = stats.markdown_combined(stb, st1, st2, NEW, stb["five_pipelines_combined"])
+    return st1, md1, st2, md2, stb, mdb
+
+
+def verify_v11():
+    """Version 1.1: corpus 2 with both engines and corpus 1 with step 8, from data/v1.1/*/*.csv alone."""
+    print("\nVersion 1.1: recomputing from data/v1.1/corpus-2/*.csv and data/v1.1/corpus-1/*.csv")
+    pages = read_csv("pages.csv", V11_C2)
+    meta2 = {p["id"]: p for p in pages}
+    samp = json.load(open(os.path.join(HERE, "corpus-2", "sampling.json"), encoding="utf-8"))
+    plat = defaultdict(int)
+    for p in pages:
+        plat[p["platform"]] += 1
+    check(len(pages) == samp["pages"] and dict(sorted(plat.items())) == samp["platforms"],
+          f"{len(pages)} pages in data/v1.1/corpus-2/pages.csv, per platform as in lab/corpus-2/sampling.json")
+    man = [json.loads(l) for l in open(os.path.join(HERE, "corpus-2", "manifest.jsonl"), encoding="utf-8") if l.strip()]
+    check(sorted((m["id"], m["sha256"]) for m in man) == sorted((p["id"], p["sha256"]) for p in pages),
+          "data/v1.1/corpus-2/pages.csv lists exactly the pages (and SHA-256) of lab/corpus-2/manifest.jsonl")
+    hosts = [re.sub(r"^www\.", "", re.sub(r"^https?://([^/:?#]+).*", r"\1", p["url"]).lower()) for p in pages]
+    check(len(set(hosts)) == len(hosts), f"one page per host ({len(set(hosts))} hosts)")
+    meta1 = {p["id"]: p for p in read_csv("pages.csv")}
+    res2, res1 = read_csv("results.csv", V11_C2), read_csv("results.csv", V11_C1)
+    w2, w1 = read_csv("weights.csv", V11_C2), read_csv("weights.csv", V11_C1)
+    r2, r1 = read_csv("render.csv", V11_C2), read_csv("render.csv", V11_C1)
+    st1, md1, st2, md2, stb, mdb = v11_blocks()
+    for corpus, meta, res, w, r, eng, names in [
+        ("corpus-2", meta2, res2, w2, r2, OLD, ("results-bench-2026-11.json", "results-weights-2026-11.json", "results-render-2026-11.json")),
+        ("corpus-2", meta2, res2, w2, r2, NEW, ("results-bench-v1.1-corpus-2.json", "results-weights-v1.1-corpus-2.json", "results-render-v1.1-corpus-2.json")),
+        ("corpus-1", meta1, res1, w1, r1, NEW, ("results-bench-v1.1-corpus-1.json", "results-weights-v1.1-corpus-1.json", "results-render-v1.1-corpus-1.json")),
+    ]:
+        rows = rows_by_engine(res)[eng]
+        pub = load_json(names[0])
+        check(same_results(aggregate(rows, meta), pub["results"]) and len({x["id"] for x in rows}) == pub["pages"],
+              f"lab/{names[0]}: {corpus}, engine {eng}, every pipeline x visitor x platform cell ({len(rows)} rows)")
+        check(weight_summary(by_engine(w, eng)) == load_json(names[1]), f"lab/{names[1]}: {corpus}, engine {eng}, medians and tails per level")
+        rs, pubr = render_summary(by_engine(r, eng)), load_json(names[2])
+        check(all(rs[v][f]["stable_pages"] == pubr["summary"][v][f]["stable_pages"] and rs[v][f]["identical"] == pubr["summary"][v][f]["identical"]
+                  and rs[v][f]["differs"] == sorted(pubr["summary"][v][f]["differs"]) for v in rs for f in rs[v]),
+              f"lab/{names[2]}: {corpus}, engine {eng}, render summary per level and check ({len({x['page_id'] for x in by_engine(r, eng)})} pages)")
+    check(st2 == load_json("results-stats-2026-11.json"), f"lab/results-stats-2026-11.json: {len(st2['cells'])} cells (corpus 2, both engines, overall and per platform)")
+    check(st1 == load_json("results-stats-v1.1-corpus-1.json"), f"lab/results-stats-v1.1-corpus-1.json: {len(st1['cells'])} cells (corpus 1, step 8, overall and per platform)")
+    text = open(os.path.join(HERE, "README.md"), encoding="utf-8").read()
+    m = BLOCK2.search(text)
+    check(bool(m) and m.group(1) == md2, "benchmark-2 block in lab/README.md matches data/v1.1/corpus-2/results.csv")
+    m = BLOCK3.search(text)
+    check(bool(m) and m.group(1) == md1, "version 1.1 corpus-1 block in lab/README.md matches data/v1.1/corpus-1/results.csv and data/results.csv")
+    check(stb == load_json("results-stats-v1.1-combined.json"),
+          f"lab/results-stats-v1.1-combined.json: {len(stb['cells'])} cells (both corpora, step 8) and the five pipelines combined")
+    for doc in DOCS:
+        if not os.path.exists(doc):
+            continue
+        m = BLOCK4.search(open(doc, encoding="utf-8").read())
+        if doc.endswith(os.path.join("lab", "README.md")) or doc.endswith("METHODOLOGY.md") or m:
+            check(bool(m) and m.group(1) == mdb, f"version 1.1 both-corpora block in {os.path.relpath(doc, ROOT)} matches data/v1.1/*/results.csv")
+    # the figures quoted in plain words (lab/README.md, and pissoffai.com/lab)
+    c = stb["cells"]
+    for p in ("fineweb", "c4", "nemotron", "dclm", "reader", "trafilatura-default", "trafilatura-recall"):
+        x = c[f"{NEW}/{p}/L3-browser"]
+        check(f"{x['leaks']} of {x['n']:,}" in text, f"README plain words, {p}: {x['leaks']} of {x['n']:,} pages leaking (both corpora)")
+    five = stb["five_pipelines_combined"]
+    s = f"{five['real_text'] * 100:.2f}% of the real words"
+    check(s in text, f"README plain words, five pipelines combined: {s}")
+    s = f"about {c[f'{NEW}/pilecc/L3-browser']['real_text'] * 100:.1f}% and {c[f'{NEW}/markdown/L3-browser']['real_text'] * 100:.1f}% of the words"
+    check(s in text, f"README plain words, no-filter pipelines: {s}")
 
 
 def write():
@@ -233,6 +339,22 @@ def write():
                 text = BLOCK.sub(lambda m: START + md + END, text)
                 open(doc, "w", encoding="utf-8", newline="\n").write(text)
                 print("updated", os.path.relpath(doc, ROOT))
+    if os.path.isdir(V11):
+        _, md1, _, md2, stb, mdb = v11_blocks()
+        with open(os.path.join(HERE, "results-stats-v1.1-combined.json"), "w", encoding="utf-8", newline="\n") as fh:
+            json.dump(stb, fh, indent=1, sort_keys=True)
+            fh.write("\n")
+        print("wrote lab/results-stats-v1.1-combined.json")
+        for doc in DOCS:
+            if not os.path.exists(doc):
+                continue
+            text = open(doc, encoding="utf-8").read()
+            new = BLOCK2.sub(lambda m: START2 + md2 + END2, text)
+            new = BLOCK3.sub(lambda m: START3 + md1 + END3, new)
+            new = BLOCK4.sub(lambda m: START4 + mdb + END4, new)
+            if new != text:
+                open(doc, "w", encoding="utf-8", newline="\n").write(new)
+                print("updated the version 1.1 blocks in", os.path.relpath(doc, ROOT))
     return 0
 
 
@@ -244,6 +366,8 @@ def full(argv):
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--engine", default=os.path.join(ROOT, "engine", "hostile.ts"))
     ap.add_argument("--out", default=os.path.join(ROOT, "build"))
+    ap.add_argument("--against", choices=["1.0", "1.1"], default="1.1" if os.path.isdir(V11) else "1.0",
+                    help="compare with version 1.0 (engine step 7: check out its engine and pass --engine) or 1.1 (step 8)")
     a = ap.parse_args(argv)
     py = sys.executable
     corpus = os.environ.get("PA_CORPUS", "D:/tmp/pissoffai-lab/corpus")
@@ -284,26 +408,39 @@ def full(argv):
                                      "final_words": int(r["final_words"]), "base_words": int(r["base_words"]), "drop": r["drop"],
                                      "real_survival": float(r["real_survival"]) if r["real_survival"] else None,
                                      "payload_share": float(r["payload_share"]) if r["payload_share"] else None, "ms": float(r["ms"])}) + "\n")
+    if a.against == "1.0":  # version 1.0: engine "new" (step 7) in data/
+        pub_name, pub_eng, pub_dir = "data/results.csv", "new", DATA
+    else:  # version 1.1: engine step 8 on corpus 1, data/v1.1/corpus-1/
+        pub_name, pub_eng, pub_dir = "data/v1.1/corpus-1/results.csv", NEW, V11_C1
+    # the rebuilt rows carry the published engine label, so the statistics' fixed seeds (which include it) line up
     run(py, os.path.join(HERE, "export_data.py"), "--rows-old", old, "--rows-new", rows, "--rows-traf", os.path.join(a.out, "rows-traf.jsonl"),
-        "--variants", vdir, "--out", data)
+        "--variants", vdir, "--out", data, "--engine", pub_eng)
     run(py, os.path.join(HERE, "bench", "stats.py"), os.path.join(data, "results.csv"), "--out", os.path.join(a.out, "results-stats.json"))
 
     # compare the rebuilt rows with the published ones, every field but timing
     key = lambda r: (r["engine"], r["page_id"], r["pipeline"], r["variant"])  # noqa: E731
     fields = ["extracted_words", "final_words", "base_words", "real_survival", "payload_share", "drop"]
-    pub = {key(r): r for r in read_csv("results.csv") if r["engine"] == "new"}
-    got = [r for r in read_csv("results.csv", data) if r["engine"] == "new"]
+    pub = {key(r): r for r in read_csv("results.csv", pub_dir) if r["engine"] == pub_eng}
+    pub_w = [r for r in read_csv("weights.csv", pub_dir) if r.get("engine", pub_eng) == pub_eng]
+    got = [r for r in read_csv("results.csv", data) if r["engine"] == pub_eng]
     diff = [k for k in map(key, got) if k not in pub]
     diff += [key(r) for r in got if key(r) in pub and any(r[f] != pub[key(r)][f] for f in fields)]
-    check(not diff, f"rebuilt rows match data/results.csv: {len(got) - len(diff)} of {len(got)}" + (f"; first difference: {diff[0]}" if diff else ""))
+    check(not diff, f"rebuilt rows match {pub_name}: {len(got) - len(diff)} of {len(got)}" + (f"; first difference: {diff[0]}" if diff else ""))
     gw = {(r["page_id"], r["variant"]): r for r in read_csv("weights.csv", data)}
-    pw = [r for r in read_csv("weights.csv") if (r["page_id"], r["variant"]) in gw]
+    pw = [r for r in pub_w if (r["page_id"], r["variant"]) in gw]
     wd = [r for r in pw if any(gw[(r["page_id"], r["variant"])][f] != r[f] for f in ("html_bytes", "bytes_added", "gzip_bytes_added"))]
-    check(not wd, f"rebuilt page weights match data/weights.csv (bytes, gzip bytes): {len(pw) - len(wd)} of {len(pw)}")
+    check(not wd, f"rebuilt page weights match {pub_name.replace('results', 'weights')} (bytes, gzip bytes): {len(pw) - len(wd)} of {len(pw)}")
     if not a.limit:
-        check(json.load(open(os.path.join(a.out, "results-stats.json"), encoding="utf-8")) == load_json("results-stats.json"),
-              "rebuilt statistics match lab/results-stats.json")
-    print(f"\nRebuilt into {a.out}. Not rebuilt: the old engine's rows (see METHODOLOGY.md) and the render check (needs Chrome).")
+        got_st = json.load(open(os.path.join(a.out, "results-stats.json"), encoding="utf-8"))
+        if a.against == "1.0":
+            check(got_st == load_json("results-stats.json"), "rebuilt statistics match lab/results-stats.json")
+        else:  # the rebuilt step-8 cells against the published ones (overall, not per platform)
+            pub_st = load_json("results-stats-v1.1-corpus-1.json")["cells"]
+            mine = {k: v for k, v in got_st["cells"].items() if k.startswith(f"{NEW}/")}
+            check(mine == {k: v for k, v in pub_st.items() if k.count("/") == 2},
+                  "rebuilt statistics match lab/results-stats-v1.1-corpus-1.json (overall cells)")
+    print(f"\nRebuilt into {a.out}, compared with version {a.against}. Not rebuilt: the old engine's rows (see METHODOLOGY.md), "
+          "corpus 2 (lab/corpus-2/build.py, then the same steps) and the render check (needs Chrome).")
     return 1 if FAIL else 0
 
 

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this methodology or dataset, please cite it as below."
 type: dataset
 title: "pissoffAI lab: What reaches AI training data from creators' websites"
-version: 1.0.0
-date-released: 2026-11-29
+version: 1.1.0
+date-released: 2026-11-30
 # doi: left out on purpose. Zenodo mints a DOI when the first GitHub release is archived; add it here then.
 authors:
   - family-names: McCracken
@@ -18,11 +18,13 @@ contact:
 repository-code: "https://github.com/justicedudley/pissoffai-lab"
 url: "https://pissoffai.com/research"
 abstract: >-
-  999 artist, photography and writing pages from Common Crawl (CC-MAIN-2026-43), run through open-source
-  replicas of eight AI training-data pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style,
-  a reader-mode tool and HTML-to-markdown with and without filters), with and without pissoffAI's protection
-  engine. Measures how much of each page's own text reaches training text, with sample sizes and 95%
-  confidence intervals. No page HTML or extracted text is included.
+  3,641 artist, photography and writing pages from two Common Crawl snapshots (999 from CC-MAIN-2026-43 and
+  2,642 from CC-MAIN-2026-47, one page per site), run through open-source replicas of ten AI training-data
+  pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style, a reader-mode tool, HTML-to-markdown with
+  and without filters, and trafilatura at its default and recall settings), with and without pissoffAI's protection
+  engine. Measures how much of each page's own text reaches training text, with sample sizes and 95% confidence
+  intervals for each corpus and both together. Version 1.1.0 adds the second corpus and engine step 8; the 1.0.0
+  numbers are kept. No page HTML or extracted text is included.
 keywords:
   - AI training data
   - web scraping

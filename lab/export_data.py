@@ -11,6 +11,9 @@ Usage:
                             [--rows-traf full-g-traf-rows.jsonl] [--variants <variants-dir>] [--render lab/results-render-noscripts.json]
 
 Defaults point at D:/tmp/pissoffai-lab (the 2026-11-26 runs). Only the standard library is needed.
+Version 1.1 (data/v1.1/corpus-1/, data/v1.1/corpus-2/): every file carries an engine column, filled from LABEL=PATH
+arguments, which may repeat. Pass --manifest "" to skip pages.csv (corpus 1: same pages as data/pages.csv).
+  python lab/export_data.py --manifest lab/corpus-2/manifest.jsonl --rows-old "" --rows-new "" --rows-traf ""     --label-rows step7=<rows> --label-rows step8=<rows> --label-variants step7=<dir> --label-variants step8=<dir>     --label-render step7=lab/results-render-2026-11.json --label-render step8=<render.json> --out data/v1.1/corpus-2
 """
 
 import argparse
@@ -123,12 +126,28 @@ def main():
     ap.add_argument("--variants", default=os.path.join(LAB, "full-g"))
     ap.add_argument("--render", default=os.path.join(HERE, "results-render-noscripts.json"))
     ap.add_argument("--out", default=os.path.join(ROOT, "data"))
+    ap.add_argument("--engine", default="new", help="engine label for --rows-new and --rows-traf")
+    ap.add_argument("--label-rows", action="append", default=[], help="LABEL=rows.jsonl (version 1.1)")
+    ap.add_argument("--label-variants", action="append", default=[], help="LABEL=variants-dir (version 1.1)")
+    ap.add_argument("--label-render", action="append", default=[], help="LABEL=render.json (version 1.1)")
     a = ap.parse_args()
-    write(os.path.join(a.out, "pages.csv"), PAGE_FIELDS, pages(a.manifest))
-    res = results("old", a.rows_old) + results("new", a.rows_new) + results("new", a.rows_traf)
+    pairs = lambda xs: [x.split("=", 1) for x in xs]  # noqa: E731
+    if a.manifest:
+        write(os.path.join(a.out, "pages.csv"), PAGE_FIELDS, pages(a.manifest))
+    res = (results("old", a.rows_old) if a.rows_old else []) + (results(a.engine, a.rows_new) if a.rows_new else []) +         (results(a.engine, a.rows_traf) if a.rows_traf else [])
+    for label, path in pairs(a.label_rows):
+        res += results(label, path)
     write(os.path.join(a.out, "results.csv"), RESULT_FIELDS, res)
-    write(os.path.join(a.out, "weights.csv"), WEIGHT_FIELDS, weights(a.variants))
-    write(os.path.join(a.out, "render.csv"), RENDER_FIELDS, render(a.render))
+    if a.label_variants:
+        write(os.path.join(a.out, "weights.csv"), ["engine"] + WEIGHT_FIELDS,
+              [{"engine": label, **r} for label, d in pairs(a.label_variants) for r in weights(d)])
+    else:
+        write(os.path.join(a.out, "weights.csv"), WEIGHT_FIELDS, weights(a.variants))
+    if a.label_render:
+        write(os.path.join(a.out, "render.csv"), ["engine"] + RENDER_FIELDS,
+              [{"engine": label, **r} for label, path in pairs(a.label_render) for r in render(path)])
+    else:
+        write(os.path.join(a.out, "render.csv"), RENDER_FIELDS, render(a.render))
 
 
 if __name__ == "__main__":
