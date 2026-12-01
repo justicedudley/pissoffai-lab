@@ -1,11 +1,13 @@
-"""One command for every published number of the pissoffAI lab's text benchmarks (methodology v1.0.0 and v1.1.0).
+"""One command for every published number of the pissoffAI lab's text benchmarks (methodology v1.0.0, v1.1.0 and v1.2.0).
 
   python lab/reproduce.py verify
       Recomputes every number from data/*.csv and data/v1.1/*/*.csv alone (standard library only, no page HTML, no
       engine) and checks it against what we published: the results files in lab/, the tables and figures in
       lab/README.md, and the generated blocks in lab/README.md and METHODOLOGY.md (and README.md when it carries them).
       Version 1.0.0: corpus 1 (999 pages), engines old and new (step 7). Version 1.1.0: corpus 2 (2,642 pages) with
-      step 7 and step 8, corpus 1 with step 8, and both corpora together. Exits 1 on any mismatch.
+      step 7 and step 8, corpus 1 with step 8, and both corpora together. Version 1.2.0: level 3 with the browser check
+      (visitor L3-gate-noscript) on both corpora, from data/v1.2/gate/*/results.csv, and the browser-check client
+      results quoted in lab/README.md (lab/gate/results-*.json). Exits 1 on any mismatch.
 
   python lab/reproduce.py full [--limit N] [--workers 8] [--engine engine/hostile.ts] [--out DIR] [--against 1.0|1.1]
       Rebuilds corpus 1 from the pages themselves: re-fetches any missing page from Common Crawl by manifest
@@ -37,6 +39,7 @@ sys.path.insert(0, os.path.join(HERE, "bench"))
 from bench import aggregate  # noqa: E402  (pure standard library at import time)
 from report import tables  # noqa: E402
 import stats  # noqa: E402
+import gate_rows  # noqa: E402
 
 DATA = os.path.join(ROOT, "data")
 # where the confidence-interval block is published (METHODOLOGY.md sits in lab/ on the site repo, at the root of the public repo)
@@ -55,6 +58,13 @@ BLOCK3 = re.compile(r"<!-- stats:v1.1-corpus-1 -->\n(.*?)\n?<!-- /stats:v1.1-cor
 START3, END3 = "<!-- stats:v1.1-corpus-1 -->\n", "\n<!-- /stats:v1.1-corpus-1 -->"
 BLOCK4 = re.compile(r"<!-- stats:v1.1-combined -->\n(.*?)\n?<!-- /stats:v1.1-combined -->", re.S)
 START4, END4 = "<!-- stats:v1.1-combined -->\n", "\n<!-- /stats:v1.1-combined -->"
+# version 1.2 (2026-12-01), checked only when data/v1.2/ exists: level 3 with the browser check, a scraper that runs no
+# page scripts (visitor L3-gate-noscript), both corpora, engine label "gate" (the check page is the same for every URL)
+V12 = os.path.join(DATA, "v1.2", "gate")
+V12_C1, V12_C2 = os.path.join(V12, "corpus-1"), os.path.join(V12, "corpus-2")
+GATE_DIR = os.path.join(HERE, "gate")
+BLOCK5 = re.compile(r"<!-- stats:v1.2-gate -->\n(.*?)\n?<!-- /stats:v1.2-gate -->", re.S)
+START5, END5 = "<!-- stats:v1.2-gate -->\n", "\n<!-- /stats:v1.2-gate -->"
 FAIL = []
 
 
@@ -237,8 +247,11 @@ def verify():
 
     if os.path.isdir(V11):
         verify_v11()
+    if os.path.isdir(V12):
+        verify_v12()
 
-    print(f"\n{'FAILED: ' + str(len(FAIL)) + ' check(s)' if FAIL else 'All published numbers match data/*.csv' + (' and data/v1.1/*/*.csv.' if os.path.isdir(V11) else '.')}")
+    more = [d for d, here in (("data/v1.1/*/*.csv", os.path.isdir(V11)), ("data/v1.2/gate/*/*.csv", os.path.isdir(V12))) if here]
+    print(f"\n{'FAILED: ' + str(len(FAIL)) + ' check(s)' if FAIL else 'All published numbers match data/*.csv' + (' and ' + ' and '.join(more) if more else '') + '.'}")
     return 1 if FAIL else 0
 
 
@@ -330,6 +343,59 @@ def verify_v11():
     check(s in text, f"README plain words, no-filter pipelines: {s}")
 
 
+def v12_rows():
+    """Browser-check rows per corpus, from data/v1.2/gate/*/results.csv."""
+    return {"corpus-1": rows_by_engine(read_csv("results.csv", V12_C1))["gate"], "corpus-2": rows_by_engine(read_csv("results.csv", V12_C2))["gate"]}
+
+
+def verify_v12():
+    """Version 1.2: level 3 with the browser check, a scraper that runs no page scripts, from data/v1.2/gate/*/results.csv;
+    then the browser-check client results quoted in lab/README.md, from lab/gate/results-*.json."""
+    print("\nVersion 1.2: recomputing from data/v1.2/gate/corpus-1/results.csv and data/v1.2/gate/corpus-2/results.csv")
+    rows = v12_rows()
+    metas = {"corpus-1": {p["id"]: p for p in read_csv("pages.csv")}, "corpus-2": {p["id"]: p for p in read_csv("pages.csv", V11_C2)}}
+    for c, rs in rows.items():
+        pub = load_json(f"results-bench-gate-{c}.json")
+        ids = {x["id"] for x in rs}
+        check(same_results(aggregate(rs, metas[c]), pub["results"]) and len(ids) == pub["pages"] == len(metas[c]),
+              f"lab/results-bench-gate-{c}.json: {c}, every pipeline x visitor x platform cell ({len(rs)} rows, {len(ids)} pages)")
+    res = gate_rows.compute(rows)
+    check(res == load_json("results-stats-gate.json"), f"lab/results-stats-gate.json: {len(res['cells'])} pipelines, both corpora and each")
+    v11 = load_json("results-stats-v1.1-combined.json")["cells"]
+    leaks = sum(x["both"]["leaks"] for x in res["cells"].values())
+    words = sum(1 for r in rows["corpus-1"] + rows["corpus-2"] if r["variant"] == gate_rows.VARIANT and (r["real_survival"] or 0) > 0)
+    check(leaks == 0 and words == 0 and len(res["cells"]) == 10, f"browser check: 0 pages leaking and 0 rows with any real word, all {len(res['cells'])} pipelines")
+    check(all(x["both"]["n"] == v11[f"{NEW}/{p}/L3-browser"]["n"] for p, x in res["cells"].items()),
+          "browser check: n per pipeline equals the level-3 table's n (same pages, same unprotected reference)")
+    text = open(os.path.join(HERE, "README.md"), encoding="utf-8").read()
+    md = "\n".join(res["markdown"])
+    for doc in DOCS:
+        if not os.path.exists(doc):
+            continue
+        m = BLOCK5.search(open(doc, encoding="utf-8").read())
+        if doc.endswith(os.path.join("lab", "README.md")) or m:
+            check(bool(m) and m.group(1) == md, f"browser-check block in {os.path.relpath(doc, ROOT)} matches data/v1.2/gate/*/results.csv")
+    # the browser-check clients (lab/gate/README.md): what the README says against the result files
+    hard = json.load(open(os.path.join(GATE_DIR, "results-hardened.json"), encoding="utf-8"))
+    cl = json.load(open(os.path.join(GATE_DIR, "results-clients-hardened.json"), encoding="utf-8"))
+    cont = json.load(open(os.path.join(GATE_DIR, "results-continue.json"), encoding="utf-8"))
+    real = hard["real_browsers"]
+    ms = sorted(b["signals"]["ms"] for b in real)
+    check(all(b["verdict"] == "human" and b["layout"]["ok"] for b in real) and f"{ms[0]}-{ms[-1]} ms" in text,
+          f"README browser check: {len(real)} real browsers passed as people, layout answer right, {ms[0]}-{ms[-1]} ms")
+    heads = hard["headless_checks"] + list(cl["checks"])
+    check(all(h["verdict"] == "automation" and h["layout"]["ok"] for h in heads),
+          f"README browser check: {len(heads)} headless Chrome checks answered the layout and were judged automation")
+    by = {r["client"]: r for r in cl["results"]}
+    check(by["requests"]["first_page"] == "challenge" and by["puppeteer-like"]["first_page"] == "decoy-only"
+          and by["stealth"]["crawl"] == {"decoy-only": {"pages": 150, "first": 1}},
+          "README browser check: requests got the check page, Puppeteer-style the decoy, stealth the decoy on all 150 pages")
+    s, first = cont["summary"], cont["summary"]["real_pages_first_pass"]
+    check(not cont["continue_before_wait"]["pass_issued"] and first == 20
+          and f"{s['real_pages']} level-3 pages in {s['passes_used']} passes" in text,
+          f"README Continue client: no pass before the wait, {first} pages on the first pass, {s['real_pages']} in {s['passes_used']} passes")
+
+
 def write():
     md = stats.markdown(stats.compute(os.path.join(DATA, "results.csv")))
     for doc in DOCS:
@@ -355,6 +421,15 @@ def write():
             if new != text:
                 open(doc, "w", encoding="utf-8", newline="\n").write(new)
                 print("updated the version 1.1 blocks in", os.path.relpath(doc, ROOT))
+    if os.path.isdir(V12):
+        md = "\n".join(gate_rows.compute(v12_rows())["markdown"])
+        for doc in DOCS:
+            if os.path.exists(doc):
+                text = open(doc, encoding="utf-8").read()
+                new = BLOCK5.sub(lambda m: START5 + md + END5, text)
+                if new != text:
+                    open(doc, "w", encoding="utf-8", newline="\n").write(new)
+                    print("updated the version 1.2 block in", os.path.relpath(doc, ROOT))
     return 0
 
 

@@ -1,0 +1,627 @@
+{
+ "variant": "L3-gate-noscript",
+ "method": {
+  "confidence": 0.95,
+  "leak": "real_survival > 0",
+  "leak_interval": "Wilson score",
+  "real_text_interval": "page-level percentile bootstrap"
+ },
+ "cells": {
+  "fineweb": {
+   "both": {
+    "n": 1732,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002213
+    ],
+    "real_words": 1953907,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher repetition": 1732
+    }
+   },
+   "corpus-1": {
+    "n": 402,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.009465
+    ],
+    "real_words": 599877,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher repetition": 402
+    }
+   },
+   "corpus-2": {
+    "n": 1330,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.00288
+    ],
+    "real_words": 1354030,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher repetition": 1330
+    }
+   }
+  },
+  "dclm": {
+   "both": {
+    "n": 1793,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002138
+    ],
+    "real_words": 3032362,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 1793
+    }
+   },
+   "corpus-1": {
+    "n": 436,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.008734
+    ],
+    "real_words": 797753,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 436
+    }
+   },
+   "corpus-2": {
+    "n": 1357,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002823
+    ],
+    "real_words": 2234609,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 1357
+    }
+   }
+  },
+  "c4": {
+   "both": {
+    "n": 2450,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.001565
+    ],
+    "real_words": 2156567,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 2450,
+    "words_collected": 75950,
+    "dropped_by": {}
+   },
+   "corpus-1": {
+    "n": 592,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.006447
+    ],
+    "real_words": 531114,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 592,
+    "words_collected": 18352,
+    "dropped_by": {}
+   },
+   "corpus-2": {
+    "n": 1858,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002063
+    ],
+    "real_words": 1625453,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 1858,
+    "words_collected": 57598,
+    "dropped_by": {}
+   }
+  },
+  "nemotron": {
+   "both": {
+    "n": 1914,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002003
+    ],
+    "real_words": 2785395,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "no text extracted": 1914
+    }
+   },
+   "corpus-1": {
+    "n": 481,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.007923
+    ],
+    "real_words": 822017,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "no text extracted": 481
+    }
+   },
+   "corpus-2": {
+    "n": 1433,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002674
+    ],
+    "real_words": 1963378,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "no text extracted": 1433
+    }
+   }
+  },
+  "markdown+filters": {
+   "both": {
+    "n": 378,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.01006
+    ],
+    "real_words": 956871,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 378
+    }
+   },
+   "corpus-1": {
+    "n": 89,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.041377
+    ],
+    "real_words": 309747,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 89
+    }
+   },
+   "corpus-2": {
+    "n": 289,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.013118
+    ],
+    "real_words": 647124,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 289
+    }
+   }
+  },
+  "reader": {
+   "both": {
+    "n": 3507,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.001094
+    ],
+    "real_words": 4227441,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 3507,
+    "words_collected": 108717,
+    "dropped_by": {}
+   },
+   "corpus-1": {
+    "n": 947,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.00404
+    ],
+    "real_words": 998521,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 947,
+    "words_collected": 29357,
+    "dropped_by": {}
+   },
+   "corpus-2": {
+    "n": 2560,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.001498
+    ],
+    "real_words": 3228920,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 2560,
+    "words_collected": 79360,
+    "dropped_by": {}
+   }
+  },
+  "pilecc": {
+   "both": {
+    "n": 2732,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.001404
+    ],
+    "real_words": 4685614,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "no text extracted": 2732
+    }
+   },
+   "corpus-1": {
+    "n": 664,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.005752
+    ],
+    "real_words": 1068584,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "no text extracted": 664
+    }
+   },
+   "corpus-2": {
+    "n": 2068,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.001854
+    ],
+    "real_words": 3617030,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "no text extracted": 2068
+    }
+   }
+  },
+  "markdown": {
+   "both": {
+    "n": 3629,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.001057
+    ],
+    "real_words": 8423690,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 3629,
+    "words_collected": 116128,
+    "dropped_by": {}
+   },
+   "corpus-1": {
+    "n": 996,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.003842
+    ],
+    "real_words": 2167423,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 996,
+    "words_collected": 31872,
+    "dropped_by": {}
+   },
+   "corpus-2": {
+    "n": 2633,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.001457
+    ],
+    "real_words": 6256267,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 2633,
+    "words_collected": 84256,
+    "dropped_by": {}
+   }
+  },
+  "trafilatura-default": {
+   "both": {
+    "n": 1805,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002124
+    ],
+    "real_words": 2199500,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 1805
+    }
+   },
+   "corpus-1": {
+    "n": 408,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.009328
+    ],
+    "real_words": 641254,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 408
+    }
+   },
+   "corpus-2": {
+    "n": 1397,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002742
+    ],
+    "real_words": 1558246,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 1397
+    }
+   }
+  },
+  "trafilatura-recall": {
+   "both": {
+    "n": 1774,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002161
+    ],
+    "real_words": 2042874,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 1774
+    }
+   },
+   "corpus-1": {
+    "n": 398,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.00956
+    ],
+    "real_words": 582150,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 398
+    }
+   },
+   "corpus-2": {
+    "n": 1376,
+    "leaks": 0,
+    "leak_rate": 0.0,
+    "leak_ci": [
+     0.0,
+     0.002784
+    ],
+    "real_words": 1460724,
+    "real_text": 0.0,
+    "real_text_ci": [
+     0.0,
+     0.0
+    ],
+    "pages_kept_by_pipeline": 0,
+    "words_collected": 0,
+    "dropped_by": {
+     "Gopher quality": 1376
+    }
+   }
+  }
+ },
+ "markdown": [
+  "| Pipeline | n | Pages leaking, both corpora | Real text reaching training | Corpus 1 | Corpus 2 | What the pipeline is left with |",
+  "|---|---|---|---|---|---|---|",
+  "| FineWeb | 1732 | 0 of 1732 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 402 | 0 of 1330 | nothing: Gopher repetition (1732) |",
+  "| DCLM-style | 1793 | 0 of 1793 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 436 | 0 of 1357 | nothing: Gopher quality (1793) |",
+  "| C4 | 2450 | 0 of 2450 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 592 | 0 of 1858 | the check page's own words (31 per page) |",
+  "| Nemotron-CC-style | 1914 | 0 of 1914 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 481 | 0 of 1433 | nothing: no text extracted (1914) |",
+  "| HTML to markdown + FineWeb filters | 378 | 0 of 378 (at most 1.0%) | 0.00% (no spread: every page 0.00%) | 0 of 89 | 0 of 289 | nothing: Gopher quality (378) |",
+  "| Reader, no filters | 3507 | 0 of 3507 (at most 0.1%) | 0.00% (no spread: every page 0.00%) | 0 of 947 | 0 of 2560 | the check page's own words (31 per page) |",
+  "| Pile-CC-style, no filters | 2732 | 0 of 2732 (at most 0.1%) | 0.00% (no spread: every page 0.00%) | 0 of 664 | 0 of 2068 | nothing: no text extracted (2732) |",
+  "| HTML to markdown, no filters | 3629 | 0 of 3629 (at most 0.1%) | 0.00% (no spread: every page 0.00%) | 0 of 996 | 0 of 2633 | the check page's own words (32 per page) |",
+  "| trafilatura default + FineWeb filters | 1805 | 0 of 1805 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 408 | 0 of 1397 | nothing: Gopher quality (1805) |",
+  "| trafilatura favor_recall + FineWeb filters | 1774 | 0 of 1774 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 398 | 0 of 1376 | nothing: Gopher quality (1774) |"
+ ]
+}

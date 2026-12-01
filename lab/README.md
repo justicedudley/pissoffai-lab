@@ -53,6 +53,78 @@ what they collect. The 10 pages still leaking:
   returns the page's `<title>` (no block in the body can remove a title); six are in corpus 1, one in corpus 2. The
   eighth is a corpus-1 GitHub Pages page where 12% of 555 words get through. All eight leak the same way with step 7.
 
+## Level 3 with the browser check (Gate): a scraper that runs no page scripts (version 1.2, 2026-12-01)
+
+The numbers above are for a site at level 3 without the browser check. This is one more visitor, **L3-gate-noscript**: the
+same scraper (it fetches HTML and runs no page script) on a site with the browser check on, which is the default from
+level 3 since 1 December 2026 (`edge/gate.ts`, hardened; rules in `METHODOLOGY.md` section 2, lab notes in
+`lab/gate/README.md`). What it receives is not a guess: `lab/bench/gate_variant.mjs` builds it with the edge's own
+functions. A page load without a valid pass is answered with the check page (`edge/proxy.ts`, `gateStep`), and a pass is
+only issued after that page's script has solved its puzzle, laid out the visit's hidden boxes and reported their widths,
+or after a person presses Continue (below). A client that runs no script and does not press Continue therefore gets a
+check page of about 4.5 KB for every URL and never the site's HTML.
+
+All 10 pipelines, both corpora (3,641 pages), same method and intervals as the table above (generated from
+`data/v1.2/gate/` by `python lab/reproduce.py write`, checked by `verify`):
+
+<!-- stats:v1.2-gate -->
+| Pipeline | n | Pages leaking, both corpora | Real text reaching training | Corpus 1 | Corpus 2 | What the pipeline is left with |
+|---|---|---|---|---|---|---|
+| FineWeb | 1732 | 0 of 1732 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 402 | 0 of 1330 | nothing: Gopher repetition (1732) |
+| DCLM-style | 1793 | 0 of 1793 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 436 | 0 of 1357 | nothing: Gopher quality (1793) |
+| C4 | 2450 | 0 of 2450 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 592 | 0 of 1858 | the check page's own words (31 per page) |
+| Nemotron-CC-style | 1914 | 0 of 1914 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 481 | 0 of 1433 | nothing: no text extracted (1914) |
+| HTML to markdown + FineWeb filters | 378 | 0 of 378 (at most 1.0%) | 0.00% (no spread: every page 0.00%) | 0 of 89 | 0 of 289 | nothing: Gopher quality (378) |
+| Reader, no filters | 3507 | 0 of 3507 (at most 0.1%) | 0.00% (no spread: every page 0.00%) | 0 of 947 | 0 of 2560 | the check page's own words (31 per page) |
+| Pile-CC-style, no filters | 2732 | 0 of 2732 (at most 0.1%) | 0.00% (no spread: every page 0.00%) | 0 of 664 | 0 of 2068 | nothing: no text extracted (2732) |
+| HTML to markdown, no filters | 3629 | 0 of 3629 (at most 0.1%) | 0.00% (no spread: every page 0.00%) | 0 of 996 | 0 of 2633 | the check page's own words (32 per page) |
+| trafilatura default + FineWeb filters | 1805 | 0 of 1805 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 408 | 0 of 1397 | nothing: Gopher quality (1805) |
+| trafilatura favor_recall + FineWeb filters | 1774 | 0 of 1774 (at most 0.2%) | 0.00% (no spread: every page 0.00%) | 0 of 398 | 0 of 1376 | nothing: Gopher quality (1774) |
+<!-- /stats:v1.2-gate -->
+
+In plain words: level 3 with the browser check, on by default: a scraper that doesn't run page scripts gets only the
+check page, so 0 real words reached any of the 10 tools on 3,641 pages, including the two that keep everything (Pile-CC-style
+jusText and plain HTML to markdown, which keep 99.9% and 99.8% of the words at level 3 without the check). True by
+construction: it is never sent the page. C4, Reader and plain markdown are left with the check page's own
+31 or 32 words; the other seven are left with nothing. Files: `lab/results-bench-gate-corpus-1.json`, `lab/results-bench-gate-corpus-2.json`,
+`lab/results-stats-gate.json`, `data/v1.2/gate/`. Rebuild (`<g1>`, `<g2>` = output folders, `<c2>` = corpus 2 HTML):
+```
+node lab/bench/gate_variant.mjs D:/tmp/pissoffai-lab/corpus <g1>          # and <c2> <g2>
+python lab/bench/bench.py <g1> lab/results-bench-gate-corpus-1.json --corpus D:/tmp/pissoffai-lab/corpus --workers 8   --variants L0,L3-gate-noscript --rows rows1.jsonl --pipes (the ten)   # and <g2>, --corpus <c2>, rows2.jsonl
+python lab/bench/gate_rows.py rows1.jsonl rows2.jsonl --out lab/results-stats-gate.json
+python lab/export_data.py --manifest "" --rows-old "" --rows-new "" --rows-traf "" --label-rows gate=rows1.jsonl --results-only --out data/v1.2/gate/corpus-1   # and rows2, corpus-2
+```
+
+Read this row for what it is:
+
+- **It is true by construction.** The client is never sent the page, so the result does not depend on the pages or on the
+  engine. The intervals only say how many pages were run. The benchmark confirms that no pipeline finds text in the check
+  page worth keeping; it does not test the check against a scraper that tries to get past it. The clients below do.
+- **Where the check is shown.** By default ("all") every page load without a pass, from level 3 up: every new visitor
+  about once an hour. Verified search engines are never checked; link previews get only the page's `<head>`. Owners can
+  switch to "only visitors that look automated" (a datacenter network, no `Accept-Language`, a Chrome user agent without
+  `Sec-Fetch-Mode`, or a bot user agent); in that mode a scraper with complete browser headers on a home network is not
+  checked and gets the level-3 page of the table above. Or they can turn it off.
+- **Who the check catches** (`lab/gate/results-clients-hardened.json`, re-run on the hardened commit, Chrome 158,
+  Windows 11): Python `requests` with complete Chrome headers gets the check page only; headless Chrome driven like
+  Puppeteer/Playwright answers the layout but is caught by its signals and gets the decoy; headless Chrome in "stealth"
+  mode answers the layout too, is caught (software GL, 0x0 window, 800x600 screen) and gets the decoy on all 150 pages of
+  a crawl. **Who passes:** real Chrome, Edge and Firefox windows, no flags, layout answered exactly, the check taking
+  65-86 ms (`lab/gate/results-hardened.json`, 30 November).
+- **Continue, without JavaScript** (`lab/gate/results-continue.json`): people without JavaScript can press Continue and
+  read 20 pages every 10 minutes. A scraper can do the same. Pressed before the 3-second wait it gets no pass; after it,
+  the normal level-3 page, 20 pages per pass, then a 429. By starting new passes, one address read
+  143 level-3 pages in 9 passes before the cap of 150 per address held (every request with a pass counts, capped ones
+  included). So the
+  no-JavaScript path is a rate of up to 150 level-3 pages per address every 10 minutes, and collectors that keep
+  everything keep the real words on those.
+- **Who it does not stop:** a robot driving a real browser with every sign of automation hidden (Patchright, Camoufox
+  and the like), on rotating home internet addresses. It is then held by the caps: 40 pages per session and 150 per
+  internet address every 10 minutes, counted per edge isolate. A person can always copy what they see.
+- **The cost falls on some real people:** everyone waits for the check about once an hour; without JavaScript, the
+  Continue pass is limited to 20 pages per 10 minutes. Phones, screen readers, privacy browsers and VPN users have not
+  been tested.
+
 ## Benchmark 2: fresh crawl, one page per site (2026-11-29)
 
 Does the level-3 result hold on pages the engine was never tuned on? Same pipelines, same filters, new pages. First

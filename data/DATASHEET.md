@@ -1,6 +1,7 @@
-# Datasheet: pissoffAI lab text benchmark, version 1.1.0
+# Datasheet: pissoffAI lab text benchmark, version 1.2.0
 
-Version 1.0.0 released 29 November 2026, version 1.1.0 (`data/v1.1/`, below) 30 November 2026 (measured 29 November), by pissoffAI (Justice McCracken, hello@pissoffai.com). Method: `lab/METHODOLOGY.md`.
+Version 1.0.0 released 29 November 2026, version 1.1.0 (`data/v1.1/`, below) 30 November 2026 (measured 29 November),
+version 1.2.0 (`data/v1.2/gate/`, below) 1 December 2026, by pissoffAI (Justice McCracken, hello@pissoffai.com). Method: `lab/METHODOLOGY.md`.
 
 ## What it is
 
@@ -88,6 +89,21 @@ together on `step8`, `lab/results-stats-v1.1-combined.json`), the weight and ren
 (`lab/results-weights-*.json`, `lab/results-render-2026-11.json`, `lab/results-render-v1.1-corpus-*.json`), and the
 three version 1.1 tables in `lab/README.md`. Method: version 1.1.0
 of `lab/METHODOLOGY.md`. Cargo has only 15 pages in corpus 2.
+
+## Version 1.2: `data/v1.2/gate/` (measured 1 December 2026)
+
+Level 3 with pissoffAI's browser check on (the default from level 3), for a scraper that fetches HTML and runs no page
+script (visitor `L3-gate-noscript`): such a client receives the check page for every URL, never the page. Same fields
+as `results.csv` above, engine label `gate` (the engine plays no part: the check page is the same for every page), ten
+pipelines, visitors `L0` (the untouched page, the reference) and `L3-gate-noscript`. No `pages.csv`: the pages are
+those of `data/pages.csv` (`corpus-1/`, 999 pages) and `data/v1.1/corpus-2/pages.csv` (`corpus-2/`, 2,642 pages).
+
+- `data/v1.2/gate/corpus-1/results.csv`, `data/v1.2/gate/corpus-2/results.csv`: one row per page x pipeline x visitor.
+
+`python lab/reproduce.py verify` recomputes `lab/results-bench-gate-corpus-1.json`, `lab/results-bench-gate-corpus-2.json`,
+`lab/results-stats-gate.json` and the browser-check table in `lab/README.md` from these files alone, and checks that no
+row of `L3-gate-noscript` carries any real word. The result is true by construction (the client is never sent the page);
+the intervals only say how many pages were run. Method: version 1.2.0 of `lab/METHODOLOGY.md`, section 2.
 
 ## Licence and terms
 

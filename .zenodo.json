@@ -1,9 +1,9 @@
 {
   "title": "pissoffAI lab: What reaches AI training data from creators' websites",
-  "version": "1.1.0",
-  "publication_date": "2026-11-30",
+  "version": "1.2.0",
+  "publication_date": "2026-12-01",
   "upload_type": "dataset",
-  "description": "3,641 artist, photography and writing pages from two Common Crawl snapshots (999 from CC-MAIN-2026-43 and 2,642 from CC-MAIN-2026-47, one page per site), run through open-source replicas of ten AI training-data pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style, a reader-mode tool, HTML-to-markdown with and without filters, and trafilatura at its default and recall settings), with and without pissoffAI's protection engine. Measures how much of each page's own text reaches training text, with sample sizes and 95% confidence intervals for each corpus and both together. Version 1.1.0 adds the second corpus and engine step 8; the 1.0.0 numbers are kept. No page HTML or extracted text is included. Every published number can be recomputed with python lab/reproduce.py verify.",
+  "description": "3,641 artist, photography and writing pages from two Common Crawl snapshots (999 from CC-MAIN-2026-43 and 2,642 from CC-MAIN-2026-47, one page per site), run through open-source replicas of ten AI training-data pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style, a reader-mode tool, HTML-to-markdown with and without filters, and trafilatura at its default and recall settings), with and without pissoffAI's protection engine. Measures how much of each page's own text reaches training text, with sample sizes and 95% confidence intervals for each corpus and both together. Version 1.1.0 added the second corpus and engine step 8. Version 1.2.0 adds pissoffAI's browser check, on by default from level 3: a scraper that runs no page scripts receives only the check page (0 real words through all ten pipelines on both corpora, true by construction), with the check's rules, page caps, client runs and limits. Earlier numbers are kept. No page HTML or extracted text is included. Every published number can be recomputed with python lab/reproduce.py verify.",
   "creators": [
     {
       "name": "McCracken, Justice",
@@ -17,7 +17,8 @@
     "Common Crawl",
     "data filtering",
     "FineWeb",
-    "creators"
+    "creators",
+    "bot detection"
   ],
   "related_identifiers": [
     {

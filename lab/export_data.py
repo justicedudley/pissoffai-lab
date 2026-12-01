@@ -13,6 +13,9 @@ Usage:
 Defaults point at D:/tmp/pissoffai-lab (the 2026-11-26 runs). Only the standard library is needed.
 Version 1.1 (data/v1.1/corpus-1/, data/v1.1/corpus-2/): every file carries an engine column, filled from LABEL=PATH
 arguments, which may repeat. Pass --manifest "" to skip pages.csv (corpus 1: same pages as data/pages.csv).
+Version 1.2 (data/v1.2/gate/corpus-1/, data/v1.2/gate/corpus-2/): the browser-check rows, results.csv only (pages as in
+data/pages.csv and data/v1.1/corpus-2/pages.csv):
+  python lab/export_data.py --manifest "" --rows-old "" --rows-new "" --rows-traf "" --label-rows gate=<rows.jsonl> --results-only --out data/v1.2/gate/corpus-1
   python lab/export_data.py --manifest lab/corpus-2/manifest.jsonl --rows-old "" --rows-new "" --rows-traf ""     --label-rows step7=<rows> --label-rows step8=<rows> --label-variants step7=<dir> --label-variants step8=<dir>     --label-render step7=lab/results-render-2026-11.json --label-render step8=<render.json> --out data/v1.1/corpus-2
 """
 
@@ -81,7 +84,7 @@ def results(engine, path):
                     "extracted_words": r["extracted_words"], "final_words": r["final_words"], "base_words": r["base_words"],
                     "real_survival": num(r["real_survival"]), "payload_share": num(r["payload_share"]), "drop": r["drop"],
                     "ms": num(r["ms"])})
-    order = {v: i for i, v in enumerate(VARIANTS)}
+    order = {v: i for i, v in enumerate(VARIANTS + ["L3-gate-noscript"])}
     out.sort(key=lambda r: (r["page_id"], r["pipeline"], order[r["variant"]]))
     return out
 
@@ -130,6 +133,7 @@ def main():
     ap.add_argument("--label-rows", action="append", default=[], help="LABEL=rows.jsonl (version 1.1)")
     ap.add_argument("--label-variants", action="append", default=[], help="LABEL=variants-dir (version 1.1)")
     ap.add_argument("--label-render", action="append", default=[], help="LABEL=render.json (version 1.1)")
+    ap.add_argument("--results-only", action="store_true", help="write results.csv only (version 1.2, the browser-check rows)")
     a = ap.parse_args()
     pairs = lambda xs: [x.split("=", 1) for x in xs]  # noqa: E731
     if a.manifest:
@@ -138,6 +142,8 @@ def main():
     for label, path in pairs(a.label_rows):
         res += results(label, path)
     write(os.path.join(a.out, "results.csv"), RESULT_FIELDS, res)
+    if a.results_only:
+        return
     if a.label_variants:
         write(os.path.join(a.out, "weights.csv"), ["engine"] + WEIGHT_FIELDS,
               [{"engine": label, **r} for label, d in pairs(a.label_variants) for r in weights(d)])

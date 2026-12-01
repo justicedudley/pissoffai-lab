@@ -1,9 +1,11 @@
 # pissoffAI lab: methodology
 
-**Version 1.1.0, 30 November 2026.** Author: Justice McCracken, pissoffAI. Contact: hello@pissoffai.com.
+**Version 1.2.0, 1 December 2026.** Author: Justice McCracken, pissoffAI. Contact: hello@pissoffai.com.
 This document is versioned with semantic versioning (see the version history at the end). Cite the version you used.
-Version 1.1.0 adds a second corpus (2,642 pages from a newer crawl, one page per site) and engine step 8, and re-runs
-both corpora on step 8. Everything version 1.0.0 published is kept and still checked.
+Version 1.2.0 adds the browser check (the "Gate"), hardened and on by default from level 3: what a scraper that runs no
+page scripts receives, through all ten tool chains on both corpora, and what real clients got when pointed at it.
+Version 1.1.0 added a second corpus (2,642 pages from a newer crawl, one page per site) and engine step 8, and re-ran
+both corpora on step 8. Everything versions 1.0.0 and 1.1.0 published is kept and still checked.
 
 ## In plain words
 
@@ -22,7 +24,16 @@ of 1,793 and the reader tool on 8 of 3,507. Two kinds of tool chain still get al
 in a page can stop them: ones with no quality filter, and scrapers that run a real browser. All numbers below come with
 how many pages they rest on and a 95% confidence interval, and every one of them can be recomputed with one command.
 
-## What version 1.1.0 covers
+Version 1.2.0 adds pissoffAI's browser check, on by default from level 3. With it, a scraper that doesn't run page
+scripts gets only the check page, so 0 real words reached any of the 10 tool chains on 3,641 pages, including the two
+that keep everything. That is true by construction: it is never sent the page. People without JavaScript can press
+Continue and read 20 pages every 10 minutes; a scraper can do the same, and by starting new passes it reaches the cap of
+150 pages per internet address every 10 minutes, and collectors that keep everything keep the real words on those pages.
+Headless Chrome, stealth setups included, gets the decoy. A robot driving a real browser with every sign of automation
+hidden, on rotating home internet addresses, still gets through and is then held by the caps (40 pages per session and
+150 per address every 10 minutes).
+
+## What version 1.2.0 covers
 
 | Part | In the public dataset | Recomputed by `python lab/reproduce.py verify` |
 |---|---|---|
@@ -34,8 +45,11 @@ how many pages they rest on and a 95% confidence interval, and every one of them
 | **1.1.0** Text benchmark, corpus 1, engine `step8` | `data/v1.1/corpus-1/results.csv` (pages as in `data/pages.csv`) | every cell of `lab/results-bench-v1.1-corpus-1.json`, `lab/results-stats-v1.1-corpus-1.json`, the README block |
 | **1.1.0** Both corpora together, step 8 (the figures on pissoffai.com/lab) | the two files above | `lab/results-stats-v1.1-combined.json`, the both-corpora block below and in the README, the figures quoted in plain words |
 | **1.1.0** Weight and false harm, both corpora, each engine | `data/v1.1/*/weights.csv`, `data/v1.1/*/render.csv` | `lab/results-weights-*.json`, `lab/results-render-2026-11.json`, `lab/results-render-v1.1-corpus-*.json` |
+| **1.2.0** Level 3 with the browser check, a scraper that runs no page scripts (visitor `L3-gate-noscript`), both corpora, all ten pipelines | `data/v1.2/gate/corpus-1/results.csv`, `data/v1.2/gate/corpus-2/results.csv` (pages as in `data/pages.csv` and `data/v1.1/corpus-2/pages.csv`) | every cell of `lab/results-bench-gate-corpus-1.json` and `-corpus-2.json`, `lab/results-stats-gate.json`, the browser-check block in `lab/README.md`, 0 leaking pages, the same n per pipeline as the level-3 table |
+| **1.2.0** Browser-check clients: headless Chrome, a script that presses Continue, real browsers | `lab/gate/results-clients-hardened.json`, `lab/gate/results-continue.json`, `lab/gate/results-hardened.json` | the client figures quoted in `lab/README.md` against those files |
 
-Not covered by this version: the image studies (Stamp, edge header, Shuffle), the browser Gate (`lab/gate/`), the
+Not covered by this version: the image studies (Stamp, edge header, Shuffle), the browser check's own code and its edge
+tests (part of the pissoffAI service, not of this repository; section 2 states the rules they enforce), the
 original six-page study, the corpus-wide MinHash dedup figures (they need the extracted text, which we do not publish),
 and the gain listed for each step in the engine changelog (those were measured on intermediate engines, steps 1-4 on the
 398 pages the corpus had at the time; only the totals line equals the published tables).
@@ -103,6 +117,56 @@ and saves what each visitor would receive:
 
 The text benchmark runs L0, L2-browser, L3-browser, L3-search and L5-bot (L1 changes only tags in `<head>`, which no
 pipeline reads; it is in the weight and render checks).
+
+### The browser check (added in version 1.2.0)
+
+pissoffAI's browser check (the "Gate") runs at the edge before the engine, from level 3 up, and is on by default. Its
+code is part of the pissoffAI service; these are the rules it enforces (service commit `12f1a3b`, 30 November 2026):
+
+- **Who is checked.** In the default mode ("all"), every page load without a valid pass, so every new visitor about
+  once an hour. Verified search engines are never checked; link-preview fetchers get only the page's `<head>`. Site
+  owners can choose "only visitors that look automated" (a datacenter network, no `Accept-Language`, a Chrome user agent
+  without `Sec-Fetch-Mode`, or a bot user agent) or turn it off.
+- **The check page** (about 4.5 KB, no third party). Its script solves a light SHA-256 puzzle (14 leading zero bits),
+  lays out nested boxes generated for that visit from a server secret and the visit's token (widths in px, % and
+  `calc()`, some set through CSS custom properties, each with an earlier rule that a later one overrides), and reports
+  their rendered widths with a set of automation signals. The edge recomputes the expected widths from the secret; the
+  answer is never in the page. Every width is a whole number of CSS pixels and no `em` unit is used, so zoom and
+  minimum font settings cannot change it.
+- **An answer is accepted only** with the browser's own `Origin` for the site, the solved puzzle and the right layout
+  answer, from the same /24 (IPv4) or /48 (IPv6) network and user agent the token was issued to, between 20 ms and 5
+  minutes after the token was issued. Refused in the service's tests: replayed signals without the layout answer, a
+  layout answer of 0 (what a JavaScript runtime without a layout engine, such as jsdom, reports), a wrong guess, a missing
+  or foreign `Origin`, an instant answer, a token older than 5 minutes, a token used from another network, a tampered
+  token and an edited cookie.
+- **The pass** is an HMAC-signed cookie, valid one hour, bound to that network and user agent: "human" (the normal page
+  at the site's level), "automation" (the decoy-only page, as at level 5) or "limited" (Continue, below). Strong signals
+  decide alone (`navigator.webdriver`, "HeadlessChrome" in the user agent or client-hint brands, a DevTools-protocol
+  tripwire); weak ones count only in pairs (software WebGL, a 0x0 window in a visible tab, an 800x600 screen, a page
+  wider than its screen, no languages, Chrome without plugins).
+- **Continue, for people without JavaScript.** Pressed at least 3 seconds after the check page was served, it gives a
+  "limited" pass: the normal level-3 page, 20 pages per 10 minutes per pass.
+- **Page caps** (HTML page views only; pictures, styles, scripts and files never count): 40 per pass and 150 per IP
+  address (per /64 for IPv6) across all passes, per 10 minutes. Over either cap the edge answers 429 with a short "slow
+  down" page and `Retry-After`, never the content. Every page request with a pass counts, a capped one included. The
+  counters live in each edge isolate's memory, not across the whole network.
+
+**Visitor L3-gate-noscript.** A scraper at level 3 that fetches HTML and runs no page script. Without a pass, every page
+load is answered with the check page, so `lab/bench/gate_variant.mjs` writes, for every corpus page, the check page as
+the edge's own functions build it (a fresh token and layout per page, with a lab-only secret). The engine plays no part
+in that answer. The bench runs L0 and L3-gate-noscript through all ten pipelines on both corpora, and
+`lab/bench/gate_rows.py` computes the same statistics as section 5. **The result is true by construction**: the client
+is never sent the page, so it depends neither on the pages nor on the engine, and the intervals only say how many pages
+were run. The run shows that no pipeline finds text in the check page worth keeping; it does not test the check against
+a scraper that tries to get past it. That is what the client runs are for.
+
+**Client runs** (`lab/gate/`; the edge with the check in "all" mode in front of a fixed test page on localhost, Chrome
+158, Windows 11): on 1 December 2026, Python `requests` with complete Chrome headers, headless Chrome driven like
+Puppeteer (`--enable-automation`, DevTools Runtime domain on) and in "stealth" mode
+(`--disable-blink-features=AutomationControlled`, a normal user agent, no Runtime domain) crawling 150 pages
+(`clients.py`), and a `requests` client that presses Continue and starts a new pass each time it is capped
+(`continue_client.py`, one address, one 10-minute window); on 30 November 2026, real Chrome, Edge and Firefox windows
+with fresh profiles (`results-hardened.json`; not re-run for 1.2.0, as it needs a visible desktop).
 
 Two engines were measured on the same pages:
 
@@ -267,9 +331,18 @@ blocks); Reader returns the `<title>` of 7 Cargo pages with 2 to 13 words, and p
 - **Pipelines we cannot beat.** A pipeline with no quality filter that keeps every paragraph (Pile-CC-style jusText,
   raw HTML to markdown) gets the real text whenever it can see it: about 99.9% and 99.8% of the words on both corpora.
   Our payload then makes up 37-52% of what it collects from protected pages, which costs the collector but does not take
-  the real words away.
-- **Scrapers that render pages in a real browser** see what people see, so they get the real text at levels 1-4. Level 2
-  and up still turn away AI crawlers that give their name, and level 5 gives unverified bots only the decoy.
+  the real words away. With the browser check on (the default from level 3), a scraper that runs no page script is sent
+  the check page instead of the page: 0 of 2,732 and 0 of 3,629 pages (visitor L3-gate-noscript). That is the check
+  refusing the client, not the engine beating the pipeline. Such a scraper can still press Continue: 20 level-3 pages
+  per pass, and by starting new passes up to the cap of 150 per address every 10 minutes (143 measured in one window);
+  a no-filter collector keeps the real words on those pages.
+- **Scrapers that render pages in a real browser** see what people see, so they get the real text at levels 1 and 2.
+  From level 3 the browser check sends headless Chrome, stealth setups included, the decoy. A real browser driven by a
+  robot with every sign of automation hidden, on rotating home internet addresses, still gets through, and is then held
+  by the caps: 40 pages per session and 150 per address every 10 minutes, counted per edge isolate. The layout answer
+  proves that a layout engine ran, not that a person is there; the verdict rests on the signals the page reports. Level
+  2 and up still turn away AI crawlers that give their name, and level 5 gives unverified bots only the decoy.
+- **The browser check is not tested on phones, screen readers, privacy browsers (Brave, Tor) or VPN users at scale.**
 - **Private pipelines are unknown.** We ran public, open-source tools only. AI companies do not publish their own
   extractors, classifiers or rendering setups, and we did not test them.
 - **Parts of public recipes were not run**: DCLM's, Pile-CC's and Nemotron's model-based quality classifiers and C4's
@@ -281,17 +354,18 @@ blocks); Reader returns the `<title>` of 7 Cargo pages with 2 to 13 words, and p
 - **The render check ran offline with page scripts off.** It shows what our markup and stylesheet change. Content that
   page scripts build, and scripts on a live site that look for `article`, `h1` or `.post-content`, are not covered.
 - **Results are for these engine versions.** A later engine needs a new run. Version 1.1.0 keeps the 1.0.0 numbers
-  (engine step 7, corpus 1) unchanged and adds the step-8 runs next to them.
+  (engine step 7, corpus 1) unchanged and adds the step-8 runs next to them; version 1.2.0 changes neither.
 
 ## 7. Reproducing
 
 ```
-python lab/reproduce.py verify      # standard library only; reads data/*.csv and data/v1.1/*/*.csv; a few minutes
+python lab/reproduce.py verify      # standard library only; reads data/*.csv, data/v1.1/*/*.csv, data/v1.2/gate/*/*.csv
 python lab/reproduce.py full        # rebuild from the pages: needs the pinned packages, Node.js 23+ and engine/hostile.ts
 python lab/reproduce.py full --limit 20   # the same for the first 20 pages, a quick check
 ```
 
-`verify` recomputes every number listed in "What version 1.1.0 covers" from `data/*.csv` and `data/v1.1/*/*.csv` alone
+`verify` recomputes every number listed in "What version 1.2.0 covers" from `data/*.csv`, `data/v1.1/*/*.csv` and
+`data/v1.2/gate/*/*.csv` alone (and the browser-check client figures from `lab/gate/results-*.json`)
 and compares it with the published results files, the tables and figures in `lab/README.md`, and the blocks above. It
 exits with an error (status 1) on any mismatch.
 
@@ -302,7 +376,10 @@ rebuilt rows with `data/v1.1/corpus-1/results.csv` (engine step 8; every field e
 does not rebuild corpus 2 (`lab/corpus-2/build.py`, then the same steps), the old
 engine's rows (check out commit `5036706` and pass `--engine`), the five Wikipedia sample pages (Wikipedia changes; the
 saved copies can be supplied through `PA_SAMPLES`), or the render check (needs Chrome:
-`python lab/bench/render_check.py <variants> out.json --per-platform 25 --no-js`).
+`python lab/bench/render_check.py <variants> out.json --per-platform 25 --no-js`). The browser-check rows
+(`data/v1.2/gate/`) are rebuilt with `lab/bench/gate_variant.mjs`, which needs the check page's builder from the
+pissoffAI service (`edge/gate.ts`, not in this repository), then `bench.py --variants L0,L3-gate-noscript` and
+`gate_rows.py`; the client runs need that service's edge as well.
 
 Setup for `full`:
 
@@ -323,30 +400,33 @@ MIT licence.
 
 ## 9. How to cite
 
-McCracken, J. (2026). *pissoffAI lab: what reaches AI training data from creators' websites* (Version 1.1.0)
-[Methodology and dataset]. pissoffAI. https://doi.org/10.5281/zenodo.24667609
+McCracken, J. (2026). *pissoffAI lab: what reaches AI training data from creators' websites* (Version 1.2.0)
+[Methodology and dataset]. pissoffAI. https://doi.org/10.5281/zenodo.24667608
 
 ```
 @misc{mccracken2026pissoffailab,
   author       = {McCracken, Justice},
   title        = {pissoffAI lab: what reaches AI training data from creators' websites},
   year         = {2026},
-  version      = {1.1.0},
+  version      = {1.2.0},
   publisher    = {pissoffAI},
   howpublished = {Methodology and dataset},
-  doi          = {10.5281/zenodo.24667609},
+  doi          = {10.5281/zenodo.24667608},
   url          = {https://pissoffai.com/research}
 }
 ```
 
-DOI: version 1.1.0 https://doi.org/10.5281/zenodo.24667609; all versions https://doi.org/10.5281/zenodo.24667608. Cite version 1.0.0 only for the 999-page results with engine step 7.
+DOI: all versions https://doi.org/10.5281/zenodo.24667608 (resolves to the newest); version 1.1.0
+https://doi.org/10.5281/zenodo.24667609; version 1.2.0 gets its own DOI when Zenodo archives the release. Cite version
+1.0.0 only for the 999-page results with engine step 7.
 
 ## Version history
 
 | Version | Date | Changes |
 |---|---|---|
+| 1.2.0 | 2026-12-01 | Adds the browser check (Gate), hardened and on by default from level 3: visitor L3-gate-noscript (a scraper that runs no page scripts) on both corpora through all ten pipelines (`data/v1.2/gate/`; 0 pages leaking, true by construction), the check's rules, caps and Continue path, client runs (headless Chrome, Continue without JavaScript, real browsers) and their limits; `verify` covers 1.0.0, 1.1.0 and 1.2.0. No 1.0.0 or 1.1.0 number changed. |
 | 1.1.0 | 2026-11-30 | Adds corpus 2 (CC-MAIN-2026-47, 2,642 pages, one per site) and engine step 8 (structure-aware insertion points); both corpora re-run on step 8 (`data/v1.1/`); corpus 2 also with step 7; intervals for each corpus and both together, and the five targeted pipelines combined; render check and weight for both corpora; `verify` covers 1.0.0 and 1.1.0. No 1.0.0 number changed. |
 | 1.0.0 | 2026-11-29 | First versioned release: 999-page text benchmark (engine runs of 26 November 2026), sample sizes and 95% confidence intervals for every headline number, public dataset (`data/`), one-command verification. |
 
 Earlier, unversioned lab notes (the six-page study of 20 November 2026 and the first 999-page results of 26 November
-2026) are kept in `lab/README.md`. Their numbers are unchanged in 1.0.0 and 1.1.0.
+2026) are kept in `lab/README.md`. Their numbers are unchanged in 1.0.0, 1.1.0 and 1.2.0.

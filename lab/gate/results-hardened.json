@@ -1,0 +1,186 @@
+{
+ "note": "Hardened Gate (layout challenge + Origin + puzzle), lab/gate harness, Windows 11, 2026-12-01. 'layout' = rendered widths reported by the browser vs the edge's expected answer.",
+ "headless_clients": [
+  {
+   "client": "requests",
+   "first_page": "challenge",
+   "note": "no JavaScript: the check page is all it can ever get"
+  },
+  {
+   "client": "puppeteer-like",
+   "flags": [
+    "--enable-automation"
+   ],
+   "runtime_domain": true,
+   "first_page": "decoy-only",
+   "seconds_to_pass": 0.51
+  },
+  {
+   "client": "stealth",
+   "flags": [
+    "--disable-blink-features=AutomationControlled",
+    "--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36"
+   ],
+   "runtime_domain": false,
+   "first_page": "other",
+   "seconds_to_pass": 0.51,
+   "crawl": {
+    "decoy-only": {
+     "pages": 150,
+     "first": 1
+    }
+   }
+  }
+ ],
+ "headless_checks": [
+  {
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+   "verdict": "automation",
+   "layout": {
+    "reported": 480,
+    "expected": 480,
+    "ok": true
+   },
+   "signals": {
+    "ms": 86,
+    "webdriver": true,
+    "cdp": false,
+    "headlessUa": true,
+    "softwareGl": true,
+    "noLanguages": false,
+    "zeroWindow": true,
+    "noPlugins": false,
+    "defaultScreen": true,
+    "innerBeyondScreen": false
+   }
+  },
+  {
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36",
+   "verdict": "automation",
+   "layout": {
+    "reported": 936,
+    "expected": 936,
+    "ok": true
+   },
+   "signals": {
+    "ms": 54,
+    "webdriver": false,
+    "cdp": false,
+    "headlessUa": false,
+    "softwareGl": true,
+    "noLanguages": false,
+    "zeroWindow": true,
+    "noPlugins": false,
+    "defaultScreen": true,
+    "innerBeyondScreen": false
+   }
+  },
+  {
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36",
+   "verdict": "automation",
+   "layout": {
+    "reported": 634,
+    "expected": 634,
+    "ok": true
+   },
+   "signals": {
+    "ms": 5,
+    "webdriver": false,
+    "cdp": false,
+    "headlessUa": false,
+    "softwareGl": true,
+    "noLanguages": false,
+    "zeroWindow": true,
+    "noPlugins": false,
+    "defaultScreen": true,
+    "innerBeyondScreen": false
+   }
+  },
+  {
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36",
+   "verdict": "automation",
+   "layout": {
+    "reported": 796,
+    "expected": 796,
+    "ok": true
+   },
+   "signals": {
+    "ms": 129,
+    "webdriver": false,
+    "cdp": false,
+    "headlessUa": false,
+    "softwareGl": true,
+    "noLanguages": false,
+    "zeroWindow": true,
+    "noPlugins": false,
+    "defaultScreen": true,
+    "innerBeyondScreen": false
+   }
+  }
+ ],
+ "real_browsers": [
+  {
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+   "verdict": "human",
+   "layout": {
+    "reported": 606,
+    "expected": 606,
+    "ok": true
+   },
+   "signals": {
+    "ms": 86,
+    "webdriver": false,
+    "cdp": false,
+    "headlessUa": false,
+    "softwareGl": false,
+    "noLanguages": false,
+    "zeroWindow": false,
+    "noPlugins": false,
+    "defaultScreen": false,
+    "innerBeyondScreen": false
+   }
+  },
+  {
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+   "verdict": "human",
+   "layout": {
+    "reported": 629,
+    "expected": 629,
+    "ok": true
+   },
+   "signals": {
+    "ms": 86,
+    "webdriver": false,
+    "cdp": false,
+    "headlessUa": false,
+    "softwareGl": false,
+    "noLanguages": false,
+    "zeroWindow": false,
+    "noPlugins": false,
+    "defaultScreen": false,
+    "innerBeyondScreen": false
+   }
+  },
+  {
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0",
+   "verdict": "human",
+   "layout": {
+    "reported": 502,
+    "expected": 502,
+    "ok": true
+   },
+   "signals": {
+    "ms": 65,
+    "webdriver": false,
+    "cdp": false,
+    "headlessUa": false,
+    "softwareGl": false,
+    "noLanguages": false,
+    "zeroWindow": false,
+    "noPlugins": false,
+    "defaultScreen": false,
+    "innerBeyondScreen": false
+   }
+  }
+ ]
+}

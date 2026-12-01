@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use this methodology or dataset, please cite it as below."
 type: dataset
 title: "pissoffAI lab: What reaches AI training data from creators' websites"
-version: 1.1.0
-date-released: 2026-11-30
-doi: 10.5281/zenodo.24667609
+version: 1.2.0
+date-released: 2026-12-01
+doi: 10.5281/zenodo.24667608
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.24667609
-    description: "This version (1.1.0)"
   - type: doi
     value: 10.5281/zenodo.24667608
     description: "All versions (resolves to the newest)"
+  - type: doi
+    value: 10.5281/zenodo.24667609
+    description: "Version 1.1.0"
 authors:
   - family-names: McCracken
     given-names: Justice
@@ -30,8 +30,10 @@ abstract: >-
   pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style, a reader-mode tool, HTML-to-markdown with
   and without filters, and trafilatura at its default and recall settings), with and without pissoffAI's protection
   engine. Measures how much of each page's own text reaches training text, with sample sizes and 95% confidence
-  intervals for each corpus and both together. Version 1.1.0 adds the second corpus and engine step 8; the 1.0.0
-  numbers are kept. No page HTML or extracted text is included.
+  intervals for each corpus and both together. Version 1.1.0 added the second corpus and engine step 8. Version
+  1.2.0 adds pissoffAI's browser check, on by default from level 3: a scraper that runs no page scripts receives only
+  the check page (0 real words through all ten pipelines on both corpora, true by construction), with the check's
+  rules, page caps, client runs and limits. Earlier numbers are kept. No page HTML or extracted text is included.
 keywords:
   - AI training data
   - web scraping

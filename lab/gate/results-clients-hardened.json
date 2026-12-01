@@ -1,0 +1,84 @@
+{
+ "note": "Re-run of lab/gate/clients.py on the hardened Gate (commit 12f1a3b), lab/gate/harness.mjs in 'all' mode on localhost, Chrome 158 headless, Windows 11, 2026-12-01. checks = what the harness logged for each solved check: signals, verdict, layout answer.",
+ "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36",
+ "results": [
+  {
+   "client": "requests",
+   "first_page": "challenge",
+   "note": "no JavaScript: the check page is all it can ever get"
+  },
+  {
+   "client": "puppeteer-like",
+   "flags": [
+    "--enable-automation"
+   ],
+   "runtime_domain": true,
+   "first_page": "decoy-only",
+   "seconds_to_pass": 0.52
+  },
+  {
+   "client": "stealth",
+   "flags": [
+    "--disable-blink-features=AutomationControlled",
+    "--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36"
+   ],
+   "runtime_domain": false,
+   "first_page": "decoy-only",
+   "seconds_to_pass": 0.52,
+   "crawl": {
+    "decoy-only": {
+     "pages": 150,
+     "first": 1
+    }
+   }
+  }
+ ],
+ "checks": [
+  {
+   "t": 1796084718918,
+   "kind": "check",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+   "signals": {
+    "ms": 59,
+    "webdriver": true,
+    "cdp": false,
+    "headlessUa": true,
+    "softwareGl": true,
+    "noLanguages": false,
+    "zeroWindow": true,
+    "noPlugins": false,
+    "defaultScreen": true,
+    "innerBeyondScreen": false
+   },
+   "verdict": "automation",
+   "layout": {
+    "reported": 649,
+    "expected": 649,
+    "ok": true
+   }
+  },
+  {
+   "t": 1796084720001,
+   "kind": "check",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.37 Safari/537.36",
+   "signals": {
+    "ms": 99,
+    "webdriver": false,
+    "cdp": false,
+    "headlessUa": false,
+    "softwareGl": true,
+    "noLanguages": false,
+    "zeroWindow": true,
+    "noPlugins": false,
+    "defaultScreen": true,
+    "innerBeyondScreen": false
+   },
+   "verdict": "automation",
+   "layout": {
+    "reported": 423,
+    "expected": 423,
+    "ok": true
+   }
+  }
+ ]
+}

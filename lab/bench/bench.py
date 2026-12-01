@@ -6,6 +6,7 @@ and what share of the training text is our injected payload. Then a corpus-level
 FineWeb's parameters (5-grams, 14 buckets x 8 hashes) shows what survives near-duplicate removal.
 
 Usage: python lab/bench/bench.py <variants-dir> <out.json> [--workers N] [--limit N] [--rows rows.jsonl]
+       [--variants L0,L3-gate-noscript]   (the first is the unprotected reference)
 """
 
 import argparse
@@ -56,13 +57,13 @@ def low_priority():
 
 
 def page_task(args):
-    vdir, pid, pipes = args
+    vdir, pid, pipes, variants = args
     from pipelines import run_pipeline
 
     rows = []
     for pipe in pipes:
         base = None
-        for v in VARIANTS:
+        for v in variants:
             path = os.path.join(vdir, v, pid + ".html")
             html = open(path, encoding="utf-8", errors="replace").read()
             t0 = time.perf_counter()
@@ -70,7 +71,7 @@ def page_task(args):
             ms = (time.perf_counter() - t0) * 1000
             final_list = shingle_list(r["final"])
             final_sh = set(final_list)
-            if v == "L0":
+            if v == variants[0]:
                 base = (shingles(r["extracted"]), final_sh, len(r["final"].split()))
             ref_all, ref_final, base_words = base
             # payload share counts repeats: a decoy line said 200 times is 200 lines of training text
@@ -177,13 +178,14 @@ def versions():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("variants")
+    ap.add_argument("variants_dir", metavar="variants")
     ap.add_argument("out")
     ap.add_argument("--corpus", default=os.environ.get("PA_CORPUS", "D:/tmp/pissoffai-lab/corpus"))
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--rows", default="")
     ap.add_argument("--pipes", default="", help="comma-separated subset of pipelines")
+    ap.add_argument("--variants", default="", help="comma-separated visitors to run, the unprotected page first")
     a = ap.parse_args()
     meta = {}
     for m in ["manifest.jsonl"]:
@@ -193,17 +195,19 @@ def main():
                 if l.strip():
                     r = json.loads(l)
                     meta[r["id"]] = r
-    ids = sorted(i for i in meta if os.path.exists(os.path.join(a.variants, "L0", i + ".html")))
+    ids = sorted(i for i in meta if os.path.exists(os.path.join(a.variants_dir, VARIANTS[0], i + ".html")))
     if a.limit:
         ids = ids[: a.limit]
     if a.pipes:
         global PIPES
         PIPES[:] = a.pipes.split(",")
+    if a.variants:
+        VARIANTS[:] = a.variants.split(",")
     low_priority()
     t0 = time.time()
     rows = []
     with Pool(a.workers, initializer=low_priority) as pool:
-        for i, rs in enumerate(pool.imap_unordered(page_task, [(a.variants, pid, list(PIPES)) for pid in ids], chunksize=2)):
+        for i, rs in enumerate(pool.imap_unordered(page_task, [(a.variants_dir, pid, list(PIPES), list(VARIANTS)) for pid in ids], chunksize=2)):
             rows += rs
             if (i + 1) % 100 == 0:
                 print(f"  {i + 1}/{len(ids)} pages, {time.time() - t0:.0f}s", flush=True)

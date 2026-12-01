@@ -1,0 +1,116 @@
+{
+ "note": "lab/gate/continue_client.py on the hardened Gate (commit 12f1a3b), lab/gate/harness.mjs in 'all' mode on localhost, 2026-12-01. One address (127.0.0.1), one 10-minute window. served: what each pass got until the edge answered 429; 'slow-down' counts the 429 itself. Every request, 429s included, counts toward the 150-per-address cap, so 7 capped answers leave 143 real pages.",
+ "client": "requests, complete Chrome headers, no JavaScript, presses Continue",
+ "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+ "passes": [
+  {
+   "pass": 1,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 20,
+    "slow-down": 1,
+    "retry_after_s": 600
+   }
+  },
+  {
+   "pass": 2,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 20,
+    "slow-down": 1,
+    "retry_after_s": 600
+   }
+  },
+  {
+   "pass": 3,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 20,
+    "slow-down": 1,
+    "retry_after_s": 600
+   }
+  },
+  {
+   "pass": 4,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 20,
+    "slow-down": 1,
+    "retry_after_s": 600
+   }
+  },
+  {
+   "pass": 5,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 20,
+    "slow-down": 1,
+    "retry_after_s": 600
+   }
+  },
+  {
+   "pass": 6,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 20,
+    "slow-down": 1,
+    "retry_after_s": 600
+   }
+  },
+  {
+   "pass": 7,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 20,
+    "slow-down": 1,
+    "retry_after_s": 600
+   }
+  },
+  {
+   "pass": 8,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "real": 3,
+    "slow-down": 1,
+    "retry_after_s": 578
+   }
+  },
+  {
+   "pass": 9,
+   "check_page": "challenge",
+   "continue_status": 303,
+   "pass_issued": true,
+   "served": {
+    "slow-down": 1,
+    "retry_after_s": 575
+   }
+  }
+ ],
+ "first_page": "challenge",
+ "continue_before_wait": {
+  "status": 303,
+  "pass_issued": false
+ },
+ "summary": {
+  "real_pages": 143,
+  "passes_used": 9,
+  "seconds": 29.2,
+  "real_pages_first_pass": 20
+ }
+}
