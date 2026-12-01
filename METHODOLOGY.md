@@ -457,7 +457,7 @@ McCracken, J. (2026). *pissoffAI lab: what reaches AI training data from creator
 ```
 
 DOI: all versions https://doi.org/10.5281/zenodo.24667608 (resolves to the newest); version 1.1.0
-https://doi.org/10.5281/zenodo.24667609; version 1.2.0 gets its own DOI when Zenodo archives the release. Cite version
+https://doi.org/10.5281/zenodo.24667609; version 1.2.0 https://doi.org/10.5281/zenodo.24703845. Cite version
 1.0.0 only for the 999-page results with engine step 7.
 
 ## 10. The opt-out study (added in version 1.2.0)

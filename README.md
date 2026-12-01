@@ -250,7 +250,7 @@ McCracken, J. (2026). *pissoffAI lab: What reaches AI training data from creator
 ```
 
 All versions (always the newest): https://doi.org/10.5281/zenodo.24667608. Version 1.1.0:
-https://doi.org/10.5281/zenodo.24667609. Version 1.2.0 gets its own DOI when Zenodo archives the release.
+https://doi.org/10.5281/zenodo.24667609. Version 1.2.0: https://doi.org/10.5281/zenodo.24703845.
 Archived on Zenodo. `CITATION.cff` has the same details for GitHub's "Cite this repository" button. Please cite the
 version you used: 1.0.0 for the first 999-page results with engine step 7, 1.1.0 for both batches with step 8, 1.2.0
 for the browser-check results, the network defence or the opt-out study.
