@@ -1,7 +1,8 @@
 # Datasheet: pissoffAI lab text benchmark, version 1.2.0
 
 Version 1.0.0 released 29 November 2026, version 1.1.0 (`data/v1.1/`, below) 30 November 2026 (measured 29 November),
-version 1.2.0 (`data/v1.2/gate/`, below) 1 December 2026, by pissoffAI (Justice McCracken, hello@pissoffai.com). Method: `lab/METHODOLOGY.md`.
+version 1.2.0 (`data/v1.2/gate/`, below) 1 December 2026, by pissoffAI (Justice McCracken, hello@pissoffai.com). Method: `METHODOLOGY.md`. The opt-out study (`lab/optout/`, below) is
+a separate dataset in the same release.
 
 ## What it is
 
@@ -103,7 +104,32 @@ those of `data/pages.csv` (`corpus-1/`, 999 pages) and `data/v1.1/corpus-2/pages
 `python lab/reproduce.py verify` recomputes `lab/results-bench-gate-corpus-1.json`, `lab/results-bench-gate-corpus-2.json`,
 `lab/results-stats-gate.json` and the browser-check table in `lab/README.md` from these files alone, and checks that no
 row of `L3-gate-noscript` carries any real word. The result is true by construction (the client is never sent the page);
-the intervals only say how many pages were run. Method: version 1.2.0 of `lab/METHODOLOGY.md`, section 2.
+the intervals only say how many pages were run. Method: version 1.2.0 of `METHODOLOGY.md`, section 2.
+
+## Version 1.2: the opt-out study, `lab/optout/` (measured 6 to 30 November 2026)
+
+A separate dataset: whether websites on 13 website builders, and random websites as the general web, ask AI training
+crawlers to stay out (robots.txt rules, `Content-Signal`, `noai`/`noimageai` tags and headers, TDMRep, ai.txt). Method:
+`METHODOLOGY.md`, section 10, and `lab/optout/PLAN.md`.
+
+- `lab/optout/results-phaseA.json`, `results-phaseA.md`: the Common Crawl part (CC-MAIN-2026-47, robots.txt fetched 6
+  to 13 November 2026, plus home-page copies where Common Crawl has one). Totals and Wilson intervals per builder, the
+  general-web baseline (38,091 sites), the platform templates found, and one row per sampled site (11,907): its builder
+  stratum, robots.txt status and the signals found.
+- `lab/optout/results-phaseB.json`, `results-phaseB.md`: the live check of 3,749 sites (29 and 30 November 2026, at most 4
+  requests per site): totals and intervals per builder, signal counts, what could not be measured and why, and one row
+  per site.
+- **No host names and no page text.** Each row names its site only by `sha256("pissoffai-optout-2026:" + host)`. The
+  signals are public robots.txt and header facts. The raw host list is kept outside this repository and is not
+  published.
+- Produced by `phase_a.py` (with `cc.py`, `signals.py`) and `phase_b_frame.py`, `scan_live.py`, `phase_b_report.py`.
+  `python lab/reproduce.py verify` does not recompute these files: rerunning them needs Common Crawl (part A) or live
+  sites (part B), and live sites change.
+- Licence: CC BY 4.0, like the rest of the data. Credit "pissoffAI lab" and the version. To have a site's row removed,
+  write to hello@pissoffai.com with its address; we remove the row whose code matches.
+- Limits: asking is a request, not a lock (we measure whether a site asks, not whether any crawler obeys); all kinds of
+  sites, not only artists; builders not weighted by size; WordPress.com not measurable (429 in Common Crawl, 403 live);
+  one snapshot in time.
 
 ## Licence and terms
 

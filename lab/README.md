@@ -112,17 +112,21 @@ Read this row for what it is:
   a crawl. **Who passes:** real Chrome, Edge and Firefox windows, no flags, layout answered exactly, the check taking
   65-86 ms (`lab/gate/results-hardened.json`, 30 November).
 - **Continue, without JavaScript** (`lab/gate/results-continue.json`): people without JavaScript can press Continue and
-  read 20 pages every 10 minutes. A scraper can do the same. Pressed before the 3-second wait it gets no pass; after it,
-  the normal level-3 page, 20 pages per pass, then a 429. By starting new passes, one address read
+  read 40 pages every 10 minutes. A scraper can do the same. Pressed before the 3-second wait it gets no pass; after it,
+  the normal level-3 page, 20 pages per pass (at the time of the run), then a 429. By starting new passes, one address read
   143 level-3 pages in 9 passes before the cap of 150 per address held (every request with a pass counts, capped ones
-  included). So the
-  no-JavaScript path is a rate of up to 150 level-3 pages per address every 10 minutes, and collectors that keep
+  included). That run was made before the network defence. Since then the Continue allowance is 40 pages per 10 minutes
+  and also a budget per address across all passes and all sites, so pressing Continue again no longer resets it; going
+  over closes Continue for that address for 6 hours (checked by the edge's own tests, not re-run here). So the
+  no-JavaScript path is a rate of about 40 level-3 pages per address every 10 minutes, and collectors that keep
   everything keep the real words on those.
 - **Who it does not stop:** a robot driving a real browser with every sign of automation hidden (Patchright, Camoufox
   and the like), on rotating home internet addresses. It is then held by the caps: 40 pages per session and 150 per
-  internet address every 10 minutes, counted per edge isolate. A person can always copy what they see.
+  internet address every 10 minutes (the 150 counted across all our sites; caps halved or quartered once the address
+  has strikes, see the network defence in METHODOLOGY.md, section 2). A person can always copy what they see.
 - **The cost falls on some real people:** everyone waits for the check about once an hour; without JavaScript, the
-  Continue pass is limited to 20 pages per 10 minutes. Phones, screen readers, privacy browsers and VPN users have not
+  Continue pass is limited to 40 pages per 10 minutes, and a shared address with strikes (rare: see the safety valve in
+  METHODOLOGY.md, section 2) loses Continue for up to 6 hours. Phones, screen readers, privacy browsers and VPN users have not
   been tested.
 
 ## Benchmark 2: fresh crawl, one page per site (2026-11-29)

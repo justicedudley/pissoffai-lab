@@ -27,11 +27,16 @@ how many pages they rest on and a 95% confidence interval, and every one of them
 Version 1.2.0 adds pissoffAI's browser check, on by default from level 3. With it, a scraper that doesn't run page
 scripts gets only the check page, so 0 real words reached any of the 10 tool chains on 3,641 pages, including the two
 that keep everything. That is true by construction: it is never sent the page. People without JavaScript can press
-Continue and read 20 pages every 10 minutes; a scraper can do the same, and by starting new passes it reaches the cap of
-150 pages per internet address every 10 minutes, and collectors that keep everything keep the real words on those pages.
-Headless Chrome, stealth setups included, gets the decoy. A robot driving a real browser with every sign of automation
-hidden, on rotating home internet addresses, still gets through and is then held by the caps (40 pages per session and
-150 per address every 10 minutes).
+Continue and read about 40 pages every 10 minutes; a scraper can do the same, about 40 level-3 pages every 10 minutes
+per internet address across all our sites (pressing Continue again does not reset it, and going over closes Continue
+for that address for 6 hours), and collectors that keep everything keep the real words on those pages. Headless
+Chrome, stealth setups included, gets the decoy. A robot driving a real browser with every sign of automation hidden,
+on rotating home internet addresses, still gets through and is then held by the caps (40 pages per session and 150 per
+address every 10 minutes).
+
+Version 1.2.0 also describes the network defence (sites linked through our edge share strikes against an address) and
+adds a separate opt-out study: how many websites on 13 website builders ask AI training crawlers to stay out (section
+10).
 
 ## What version 1.2.0 covers
 
@@ -48,7 +53,9 @@ hidden, on rotating home internet addresses, still gets through and is then held
 | **1.2.0** Level 3 with the browser check, a scraper that runs no page scripts (visitor `L3-gate-noscript`), both corpora, all ten pipelines | `data/v1.2/gate/corpus-1/results.csv`, `data/v1.2/gate/corpus-2/results.csv` (pages as in `data/pages.csv` and `data/v1.1/corpus-2/pages.csv`) | every cell of `lab/results-bench-gate-corpus-1.json` and `-corpus-2.json`, `lab/results-stats-gate.json`, the browser-check block in `lab/README.md`, 0 leaking pages, the same n per pipeline as the level-3 table |
 | **1.2.0** Browser-check clients: headless Chrome, a script that presses Continue, real browsers | `lab/gate/results-clients-hardened.json`, `lab/gate/results-continue.json`, `lab/gate/results-hardened.json` | the client figures quoted in `lab/README.md` against those files |
 
-Not covered by this version: the image studies (Stamp, edge header, Shuffle), the browser check's own code and its edge
+Not covered by `verify`: the opt-out study (section 10; its numbers come from `lab/optout/phase_a.py` and
+`lab/optout/phase_b_report.py`, and its results files are published as they came out). Not covered by this version: the
+image studies (Stamp, edge header, Shuffle), the browser check's own code and its edge
 tests (part of the pissoffAI service, not of this repository; section 2 states the rules they enforce), the
 original six-page study, the corpus-wide MinHash dedup figures (they need the extracted text, which we do not publish),
 and the gain listed for each step in the engine changelog (those were measured on intermediate engines, steps 1-4 on the
@@ -145,11 +152,39 @@ code is part of the pissoffAI service; these are the rules it enforces (service 
   tripwire); weak ones count only in pairs (software WebGL, a 0x0 window in a visible tab, an 800x600 screen, a page
   wider than its screen, no languages, Chrome without plugins).
 - **Continue, for people without JavaScript.** Pressed at least 3 seconds after the check page was served, it gives a
-  "limited" pass: the normal level-3 page, 20 pages per 10 minutes per pass.
-- **Page caps** (HTML page views only; pictures, styles, scripts and files never count): 40 per pass and 150 per IP
-  address (per /64 for IPv6) across all passes, per 10 minutes. Over either cap the edge answers 429 with a short "slow
-  down" page and `Retry-After`, never the content. Every page request with a pass counts, a capped one included. The
-  counters live in each edge isolate's memory, not across the whole network.
+  "limited" pass: the normal level-3 page, 40 pages per 10 minutes. Since the network defence (below), that 40 is also a
+  budget per IP address (per /64 for IPv6) across all passes and all sites, so pressing Continue again does not reset it.
+- **Page caps** (HTML page views only; pictures, styles, scripts and files never count): 40 per pass, counted on each
+  edge server, and 150 per IP address (per /64 for IPv6) per 10 minutes across all passes and all sites, counted in a
+  shared store. Over any cap the edge answers 429 with a short "slow down" page and `Retry-After`, never the content.
+  Every page request with a pass counts, a capped one included. Each edge server reads the shared counts in the
+  background, so a fast burst can go a few pages over a budget. If the shared store cannot be reached, the edge falls
+  back to per-pass and per-server counting (before the network defence, that was the only counting: a client could
+  press Continue again for a new pass, see the client runs below).
+
+### The network defence (added in version 1.2.0)
+
+Every site linked through our edge with the browser check on shares what it catches (`edge/reputation.ts`,
+`edge/proxy.ts`). A **strike** is recorded against a visitor's address when, on any such site, it fails or fakes the
+browser check (wrong layout answer, bad puzzle, wrong origin, stale or foreign token), the check's signals say
+"automated browser", it goes over a page budget, or it follows the hidden maze link (pissoffai.com's trap page reports
+it). Named AI robots that say who they are, verified search engines and link previews never get strikes: the robots are
+simply refused. Strikes count for 6 hours each. With 1 or 2 live strikes an address gets no Continue pass, is checked on
+every first visit (even on sites set to check only automated-looking visitors), and has its page caps halved (20 per
+pass, 75 per address); with 3 or more, a quarter (10 and 37) and passes that last 10 minutes instead of an hour. The
+check itself is never closed.
+
+What is stored: keyed hashes (HMAC-SHA256 with a secret key) of the address, and of the address together with the
+browser family and major version, the TLS cipher-list hash and the HTTP version; counts and times. Never the address,
+the user agent, or which sites or pages were visited. Strikes are kept 6 hours, page counters 10 minutes.
+
+Limits: a robot on fresh residential addresses starts with a clean record on each one, and a first visit from a new
+address is judged on its own. Addresses many people share (phone networks, campuses, VPN exits) where 8 or more
+visitors passed the check as people in the last hour never go past the first level, and people can always pass the
+JavaScript check. Only sites linked through our edge with the check on enforce any of this; sites using the plugin,
+snippet or Cloudflare kit only report maze-link hits. The network budgets are verified by the edge's own tests (two
+sites on two edge instances sharing one budget), not by a lab client run. The edge code (`edge/*.ts`) is part of the
+pissoffAI service, not of this repository.
 
 **Visitor L3-gate-noscript.** A scraper at level 3 that fetches HTML and runs no page script. Without a pass, every page
 load is answered with the check page, so `lab/bench/gate_variant.mjs` writes, for every corpus page, the check page as
@@ -165,7 +200,9 @@ a scraper that tries to get past it. That is what the client runs are for.
 Puppeteer (`--enable-automation`, DevTools Runtime domain on) and in "stealth" mode
 (`--disable-blink-features=AutomationControlled`, a normal user agent, no Runtime domain) crawling 150 pages
 (`clients.py`), and a `requests` client that presses Continue and starts a new pass each time it is capped
-(`continue_client.py`, one address, one 10-minute window); on 30 November 2026, real Chrome, Edge and Firefox windows
+(`continue_client.py`, one address, one 10-minute window; run before the network defence, when Continue was 20 pages per
+pass: it collected 143 level-3 pages in 9 passes before the 150-per-address cap; the shared Continue budget now stops
+this at about 40); on 30 November 2026, real Chrome, Edge and Firefox windows
 with fresh profiles (`results-hardened.json`; not re-run for 1.2.0, as it needs a visible desktop).
 
 Two engines were measured on the same pages:
@@ -333,13 +370,15 @@ blocks); Reader returns the `<title>` of 7 Cargo pages with 2 to 13 words, and p
   Our payload then makes up 37-52% of what it collects from protected pages, which costs the collector but does not take
   the real words away. With the browser check on (the default from level 3), a scraper that runs no page script is sent
   the check page instead of the page: 0 of 2,732 and 0 of 3,629 pages (visitor L3-gate-noscript). That is the check
-  refusing the client, not the engine beating the pipeline. Such a scraper can still press Continue: 20 level-3 pages
-  per pass, and by starting new passes up to the cap of 150 per address every 10 minutes (143 measured in one window);
-  a no-filter collector keeps the real words on those pages.
+  refusing the client, not the engine beating the pipeline. Such a scraper can still press Continue: about 40 level-3
+  pages per address every 10 minutes across all sites linked through our edge (before the network defence, 20 per pass
+  and new passes up to the cap of 150 per address; 143 measured in one window); a no-filter collector keeps the real
+  words on those pages.
 - **Scrapers that render pages in a real browser** see what people see, so they get the real text at levels 1 and 2.
   From level 3 the browser check sends headless Chrome, stealth setups included, the decoy. A real browser driven by a
   robot with every sign of automation hidden, on rotating home internet addresses, still gets through, and is then held
-  by the caps: 40 pages per session and 150 per address every 10 minutes, counted per edge isolate. The layout answer
+  by the caps: 40 pages per session and 150 per address every 10 minutes (the 150 counted across all our sites; caps
+  halved or quartered once the address has strikes, see the network defence in section 2). The layout answer
   proves that a layout engine ran, not that a person is there; the verdict rests on the signals the page reports. Level
   2 and up still turn away AI crawlers that give their name, and level 5 gives unverified bots only the decoy.
 - **The browser check is not tested on phones, screen readers, privacy browsers (Brave, Tor) or VPN users at scale.**
@@ -396,7 +435,8 @@ curl -o models/lid.176.bin https://dl.fbaipublicfiles.com/fasttext/supervised-mo
 The dataset (`data/`, described in `data/DATASHEET.md`) holds no page HTML and no extracted text: only where each page
 lives in Common Crawl, its hash, labels and our measurements. The pages themselves belong to their authors; anyone can
 fetch them from Common Crawl under Common Crawl's terms of use. Our data is released under CC BY 4.0, our code under the
-MIT licence.
+MIT licence. The opt-out study's results files (`lab/optout/results-*.json`, `results-*.md`) are data under CC BY 4.0 as
+well; they hold no host names, only one-way codes (section 10).
 
 ## 9. How to cite
 
@@ -420,11 +460,80 @@ DOI: all versions https://doi.org/10.5281/zenodo.24667608 (resolves to the newes
 https://doi.org/10.5281/zenodo.24667609; version 1.2.0 gets its own DOI when Zenodo archives the release. Cite version
 1.0.0 only for the 999-page results with engine step 7.
 
+## 10. The opt-out study (added in version 1.2.0)
+
+A separate question from sections 1 to 6: how many websites ask AI training crawlers to stay out at all? Code, plan and
+results are in `lab/optout/` (`PLAN.md` has every detail); the plain-words write-up is
+https://pissoffai.com/research/opt-out. Results files: `results-phaseA.json` and `.md` (Common Crawl part),
+`results-phaseB.json` and `.md` (live check). Per-site rows carry only a one-way code for the site's name,
+`sha256("pissoffai-optout-2026:" + host)`; no host list is published.
+
+**What counts as asking** (`signals.py`; bot names and kinds from `shared/bots.json`):
+
+- robots.txt shuts out at least one named AI training crawler (GPTBot, ClaudeBot, CCBot, Google-Extended and others)
+  from the whole site, matched as RFC 9309 says (the bot's own group, exact product token, case-insensitive, groups
+  merged, longest rule wins, Allow wins ties; "whole site" = `/` and a deep probe path both disallowed);
+- robots.txt lets search engines in by name and shuts everyone else out (an allowlist, as SmugMug's default does);
+- a `Content-Signal:` line with `ai-train=no`;
+- a `noai` or `noimageai` tag on the home page, or the same in an `X-Robots-Tag` header;
+- a TDMRep reservation (`tdm-reservation: 1`) on the home page, in a header or in `/.well-known/tdmrep.json`;
+- an `/ai.txt` file with a non-empty `Disallow` (live check only).
+
+A site that hides from every crawler, search engines included (`User-agent: *` with `Disallow: /`), is counted apart,
+not as an AI opt-out: that is a different choice, common on unfinished and test sites. Blocks of answer bots
+(ChatGPT-User, PerplexityBot and the like) and partial blocks are reported, not counted. Each opt-out is also sorted by
+where it comes from: a platform or CDN setting (known markers, such as Squarespace's generated file, Pixpa's, SmugMug's,
+Cloudflare's managed robots.txt, and robots.txt bodies found unchanged on 5 or more sites of one builder, each listed
+with its count), a tag in the page, or written by hand. That split is a lower bound on platform settings.
+
+**Frame and sample (Common Crawl part, `cc.py`, `phase_a.py`).** Common Crawl fetches `/robots.txt` for every site it
+plans to crawl and keeps the answer, including for sites that then shut it out, so a frame built from those fetches
+does not leave out the sites that opt out (a frame built from page copies would). Crawl CC-MAIN-2026-47 (fetched 6 to
+13 November 2026). Strata: about 1,200 random sites per builder address (`name.squarespace.com`, `wixsite.com`,
+`carrd.co`, `cargo.site`, `webflow.io`, `neocities.org`, `github.io`, `blogspot.com`, `wordpress.com`, Adobe Portfolio,
+SmugMug, Pixpa; all sites when a builder has fewer), read from random blocks of the URL index with a cap per block; up
+to 700 sites per builder on their own domain names (Squarespace, Wix, WordPress), recognised by the builder's robots.txt
+pattern in 60 random robotstxt files; and every site in those files, 38,091, as the general web. Fixed random seeds. No
+site was visited for this part. 11,907 builder sites in all.
+
+**Live check (`phase_b_frame.py`, `scan_live.py`, `phase_b_report.py`, 29 and 30 November 2026).** 3,749 of those
+sites, about 250 per builder (seed 20261129), visited for what Common Crawl cannot see: ai.txt, TDMRep files, current
+headers and the live home page (also used to sort sites by kind with the lab's strict art, photography and writing rule,
+`lab/corpus/finalize.py: strict_genre`).
+
+**Statistics.** Shares with 95% Wilson intervals, per builder and pooled. Builders are not weighted by how many sites they
+host. Index blocks are contiguous ranges, so the sample is clustered; hosts per block are capped and many blocks are
+read to keep that effect small.
+
+**Ethics.** The Common Crawl part touched no one's site, only Common Crawl's public bucket at 2 to 4 requests per second
+in total. The live check used our own robot name with a contact address,
+`pissoffAI-research/1.0 (+https://pissoffai.com/lab; hello@pissoffai.com)`, at most 4 requests per site (robots.txt,
+home page, `/ai.txt`, `/.well-known/tdmrep.json`; 13,721 in all), 1 request every 2 seconds across the whole scan, at most
+one retry, small byte limits, no forms, logins or images, and each site's robots.txt respected for our robot name. We
+keep signals per site, not page text, and publish only hashed site names. A reader can still test a site they already
+know, since the signals are public robots.txt facts; we never publish a host list.
+
+**Results, in short.** Squarespace, Wix and Carrd: 5 of 4,760 sites ask AI training crawlers to stay out (0.1%; 99.9%
+do not, 95% range 99.75% to 99.96%). General web: 4.8% of 38,091 (4.6% to 5.0%). Live check: 1 of 1,245 Squarespace, Wix
+and Carrd sites (0.08%, 0.01% to 0.45%); ai.txt on 1 site and TDMRep files on none of the 3,749. SmugMug's default
+makes 76% of its sites opt out (850 of 1,120); Pixpa 49% (20 of 41), from its setting. Artists only (live home pages
+passing the strict rule): 11 of 231 ask, 10 of them on Pixpa; on the other builders, 1 of 218 (0.5%). Per builder:
+`results-phaseA.md` and `results-phaseB.md`.
+
+**Limits.** Asking is a request, not a lock: we measure whether a site asks, not whether any crawler obeys. These are
+all kinds of sites (shops, restaurants, blogs, unfinished sites and artists), not only artists. The artist-only sample
+is small and the rule is strict: it misses most portfolios built by page scripts, and Common Crawl's own page copies
+cannot answer it, since it only saves pages from sites that let its robot in. WordPress.com could not be measured:
+Common Crawl's requests there were rate limited (429 on all 1,200), and the live check was turned away (403) on all 250
+sites tried. Builder addresses include trial and unfinished sites; the own-domain rows show the same picture. Common
+Crawl's frontier is its own view of the web, not the whole web. English keywords in the genre rule. One snapshot in
+time; settings change.
+
 ## Version history
 
 | Version | Date | Changes |
 |---|---|---|
-| 1.2.0 | 2026-12-01 | Adds the browser check (Gate), hardened and on by default from level 3: visitor L3-gate-noscript (a scraper that runs no page scripts) on both corpora through all ten pipelines (`data/v1.2/gate/`; 0 pages leaking, true by construction), the check's rules, caps and Continue path, client runs (headless Chrome, Continue without JavaScript, real browsers) and their limits; `verify` covers 1.0.0, 1.1.0 and 1.2.0. No 1.0.0 or 1.1.0 number changed. |
+| 1.2.0 | 2026-12-01 | Adds the browser check (Gate), hardened and on by default from level 3: visitor L3-gate-noscript (a scraper that runs no page scripts) on both corpora through all ten pipelines (`data/v1.2/gate/`; 0 pages leaking, true by construction), the check's rules, caps and Continue path, client runs (headless Chrome, Continue without JavaScript, real browsers) and their limits; the network defence (strikes shared across all sites linked through our edge; Continue becomes about 40 pages per address every 10 minutes across all sites); the opt-out study (section 10, `lab/optout/`); `verify` covers 1.0.0, 1.1.0 and 1.2.0. No 1.0.0 or 1.1.0 number changed. |
 | 1.1.0 | 2026-11-30 | Adds corpus 2 (CC-MAIN-2026-47, 2,642 pages, one per site) and engine step 8 (structure-aware insertion points); both corpora re-run on step 8 (`data/v1.1/`); corpus 2 also with step 7; intervals for each corpus and both together, and the five targeted pipelines combined; render check and weight for both corpora; `verify` covers 1.0.0 and 1.1.0. No 1.0.0 number changed. |
 | 1.0.0 | 2026-11-29 | First versioned release: 999-page text benchmark (engine runs of 26 November 2026), sample sizes and 95% confidence intervals for every headline number, public dataset (`data/`), one-command verification. |
 

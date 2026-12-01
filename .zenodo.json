@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "publication_date": "2026-12-01",
   "upload_type": "dataset",
-  "description": "3,641 artist, photography and writing pages from two Common Crawl snapshots (999 from CC-MAIN-2026-43 and 2,642 from CC-MAIN-2026-47, one page per site), run through open-source replicas of ten AI training-data pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style, a reader-mode tool, HTML-to-markdown with and without filters, and trafilatura at its default and recall settings), with and without pissoffAI's protection engine. Measures how much of each page's own text reaches training text, with sample sizes and 95% confidence intervals for each corpus and both together. Version 1.1.0 added the second corpus and engine step 8. Version 1.2.0 adds pissoffAI's browser check, on by default from level 3: a scraper that runs no page scripts receives only the check page (0 real words through all ten pipelines on both corpora, true by construction), with the check's rules, page caps, client runs and limits. Earlier numbers are kept. No page HTML or extracted text is included. Every published number can be recomputed with python lab/reproduce.py verify.",
+  "description": "3,641 artist, photography and writing pages from two Common Crawl snapshots (999 from CC-MAIN-2026-43 and 2,642 from CC-MAIN-2026-47, one page per site), run through open-source replicas of ten AI training-data pipelines (FineWeb, DCLM-style, C4, Pile-CC-style, Nemotron-CC-style, a reader-mode tool, HTML-to-markdown with and without filters, and trafilatura at its default and recall settings), with and without pissoffAI's protection engine. Measures how much of each page's own text reaches training text, with sample sizes and 95% confidence intervals for each corpus and both together. Version 1.1.0 added the second corpus and engine step 8. Version 1.2.0 adds pissoffAI's browser check, on by default from level 3: a scraper that runs no page scripts receives only the check page (0 real words through all ten pipelines on both corpora, true by construction), with the check's rules, page caps, client runs and limits, and the network defence (sites linked through pissoffAI's edge share strikes against an address; Continue without JavaScript is about 40 pages per address every 10 minutes across all sites). It also adds an opt-out study: of 4,760 Squarespace, Wix and Carrd sites in CC-MAIN-2026-47, 5 ask AI training crawlers to stay out (general web 4.8% of 38,091; live check 1 of 1,245), with hashed host names only. Earlier numbers are kept. No page HTML or extracted text is included. Every published number of the benchmark can be recomputed with python lab/reproduce.py verify.",
   "creators": [
     {
       "name": "McCracken, Justice",
@@ -18,7 +18,9 @@
     "data filtering",
     "FineWeb",
     "creators",
-    "bot detection"
+    "bot detection",
+    "robots.txt",
+    "AI opt-out"
   ],
   "related_identifiers": [
     {

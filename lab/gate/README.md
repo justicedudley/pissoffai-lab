@@ -20,13 +20,15 @@ localhost and need it to run. The real-browser run opens visible windows and was
 
 What this shows and does not show:
 
-- A client that runs no page script never receives the page unless it presses Continue. Continue is a rate, not a wall:
-  20 pages per pass and, by starting new passes, up to 150 pages per address every 10 minutes (every request with a pass
-  counts toward that cap, capped ones included, so 7 capped answers left 143). A collector that keeps everything keeps
-  the real words on those pages.
+- A client that runs no page script never receives the page unless it presses Continue. Continue is a rate, not a wall.
+  At the time of this run it was 20 pages per pass and, by starting new passes, up to 150 pages per address every 10
+  minutes (every request with a pass counts toward that cap, capped ones included, so 7 capped answers left 143). Since
+  the network defence (`METHODOLOGY.md`, section 2) it is about 40 pages per address every 10 minutes across all passes
+  and all sites linked through our edge, and going over closes Continue for that address for 6 hours (checked by the
+  edge's own tests, not re-run here). A collector that keeps everything keeps the real words on those pages.
 - Headless Chrome lays the page out and answers the layout challenge; it is caught by its automation signals, not by
   the layout.
 - A robot driving a real browser with every sign of automation hidden, on rotating home internet addresses, still gets
-  through. It is then held by the caps: 40 pages per session and 150 per internet address every 10 minutes, counted per
-  edge isolate.
+  through. It is then held by the caps: 40 pages per session and 150 per internet address every 10 minutes (the 150
+  counted across all our sites; caps halved or quartered once the address has strikes).
 - Not tested: phones, screen readers, privacy browsers (Brave, Tor), VPN users at scale.
